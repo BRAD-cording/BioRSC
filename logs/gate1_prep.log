@@ -1,0 +1,31 @@
+read nnz 362199631 of 362199631
+dims 33694 111668
+genes (33694, 2) [['ENSG00000243485', 'RP11-34P13.3'], ['ENSG00000237613', 'FAM138A']]
+barcodes 111668 <ArrowStringArray>
+['AAACCTGAGAAGAAGC-1', 'AAACCTGAGGCATGTG-1']
+Length: 2, dtype: str
+ci (111445, 8) ['cell_barcode', 'guide_identity', 'read_count', 'UMI_count', 'coverage', 'gemgroup', 'good_coverage', 'number_of_cells']
+X shape (111668, 33694) nnz 362199631
+normalized
+saved norman_norm.npz
+ptype counts:
+ ptype
+single    57831
+multi     41759
+ctrl      11855
+ctrl cells 11855
+ctrl mean (33694,)
+single-gene perturbations: 105 
+ pgene
+KLF1       1960
+BAK1       1457
+CEBPE      1233
+UBASH3B    1202
+ETS2       1201
+OSR2       1003
+SLC4A1     1000
+SET         986
+ELMSAN1     937
+MAP2K6      878
+kept perturbations (>=20 cells): 105
+saved /home/ubuntu/bior/work/norman_gate1.npz (105, 33694)
