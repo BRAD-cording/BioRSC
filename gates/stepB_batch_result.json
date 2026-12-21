@@ -1,0 +1,10 @@
+{
+  "base_acc": 0.08698412698412698,
+  "gemgroup_centered_acc": 0.08698412698412697,
+  "within_gemgroup_acc": 0.03872793872793873,
+  "within_gemgroup": 1,
+  "within_gemgroup_classes": 105,
+  "mean_majority_gemgroup_fraction": 0.22095238095238098,
+  "n_classes_majority_gt_half": 0,
+  "gemgroup_classification_acc": 0.2819047619047619
+}
