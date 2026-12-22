@@ -195,6 +195,15 @@ gemgroup 中心化后 GF 各条件几乎不变：base 0.0667→0.0670；rand_hea
 ### 逐类地板效应确认
 scF bottom-5 类（BAK1/BCL2L11/C3orf72/CBFA2T3/CBL）逐类准确率 = 0.0；top 类 CEBPA/MAPK1 = 0.5。centroid 总准确率由强表型类驱动 → 后续主指标改用 **strong-20 子集准确率 + 逐类分布**，centroid 总准确率降为辅助。
 
+## Step 5 可达源 novelty 复查（2026-12-22，收窄主张后）
+
+检索式：weight-ablation sensitivity / head-FFN removal / perturbation / cross-model benchmark（arXiv+OpenAlex+Crossref+Europe PMC；Semantic Scholar 限流≠零结果；Scopus/WoS/CNKI 不可达——覆盖边界声明保留）。
+
+**结论：收窄后的 delta（结构移除敏感性 × 扰动任务 × 跨模型对照）仍无直接撞车。** 新增应引邻近工作：
+1. **Zo-1（arXiv 2612.04139，2026）**：0.52M 参数闭式 retrieval 算子在全部扰动预测任务上超过预训练 FM → 直接支撑本文"无 FM 基线高于 FM"的发现方向，作为负结果链的第三方佐证引用。
+2. **Study Provenance and Evaluation Sensitivity in scFM Benchmarks（Adv Sci 2026, 10.1002/advs.79375）**：评测选择如何塑造 scFM 比较 → 引入 Related Work 的"评测敏感性"段。
+3. 已知必须回应：2610.00373（置零消融方法学）、2606.09607（closure-validated circuit discovery）、Kendiukhov 系列、2604.14838、AuditCell niche。
+
 ## 已知局限（诚实声明）
 - 置零 ≠ 物理移除（无重训练）；幅度消融有"权重范数代理"偏差。
 - Norman 扰动类间生物学距离不均；质心探针是线性弱探针（保守）。
