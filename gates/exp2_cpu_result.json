@@ -1,0 +1,57 @@
+{
+  "gf_base": {
+    "raw": 0.06666666666666667,
+    "gemgroup_centered": 0.06698412698412698
+  },
+  "gf_rand_head_50": {
+    "raw": 0.0473015873015873,
+    "gemgroup_centered": 0.04825396825396826
+  },
+  "gf_rand_head_90": {
+    "raw": 0.04,
+    "gemgroup_centered": 0.04
+  },
+  "scf_base_probes": {
+    "centroid": 0.08888888888888889,
+    "logistic": 0.17936507936507937
+  },
+  "scf_perclass_top20": {
+    "CEBPA": 0.5,
+    "MAPK1": 0.5,
+    "COL1A1": 0.433,
+    "FEV": 0.433,
+    "SET": 0.4,
+    "TP73": 0.367,
+    "FOXO4": 0.333,
+    "IRF1": 0.333,
+    "NIT1": 0.3,
+    "CKS1B": 0.267,
+    "CEBPE": 0.233,
+    "IKZF3": 0.233,
+    "MAP2K3": 0.233,
+    "NCL": 0.233,
+    "COL2A1": 0.2,
+    "HES7": 0.2,
+    "RHOXF2": 0.2,
+    "CNN1": 0.167,
+    "DUSP9": 0.167,
+    "EGR1": 0.167
+  },
+  "scf_perclass_bottom5": {
+    "BAK1": 0.0,
+    "BCL2L11": 0.0,
+    "C3orf72": 0.0,
+    "CBFA2T3": 0.0,
+    "CBL": 0.0
+  },
+  "scf_strong20_acc": 0.295,
+  "gf_base_probes": {
+    "centroid": 0.06666666666666667,
+    "logistic": 0.09015873015873016
+  },
+  "gf_strong20_acc": 0.225,
+  "nofm_raw_expression": {
+    "centroid_svd256": 0.16634920634920636
+  },
+  "nofm_strong20_acc": 0.45
+}
