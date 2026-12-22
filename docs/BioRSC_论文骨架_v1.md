@@ -1,16 +1,17 @@
 # 论文骨架 v1（draft，待 Devil's Advocate 评审后修订）
 
-**工作标题**：Structural redundancy of perturbation information in single-cell foundation models is model-dependent
-**中文**：单细胞基础模型中扰动信息的结构冗余度是模型依赖的
-**目标 venue（初判）**：bioRxiv → Bioinformatics / Bioinformatics 应用节；备选 workshop（ML for Genomics）
+**工作标题**：Weight-ablation sensitivity of perturbation information in single-cell foundation models is model-dependent
+**中文**：单细胞基础模型中扰动信息的权重消融敏感性是模型依赖的
+**措辞纪律（评审后锁定）**：全文用 "weight-ablation sensitivity / structural removal sensitivity"，**不用 "compression"**（置零≠物理移除，无延迟/显存实测）。
+**目标 venue（评审判决）**：workshop 过（补实验 1 后）；bioRxiv 边缘（需实验 1–4 + 物理移除锚点）；顶会不过。
 
 ---
 
 ## Abstract（要点，~200 词）
 - 痛点：scFM 部署需要压缩，但"压缩会损失哪些生物信息"缺乏 perturbation-level 的实测。
 - 方法：扰动可分性探针（105 类单基因扰动，Norman 2019）+ 结构权重移除扫描（head/FFN × 50/70/90% × 随机/幅度）× 两个 backbone（scFoundation、Geneformer V2-104M）。
-- 结果：scFoundation 高度弥散（≤70% 移除保留 ≥85%）；Geneformer 明显更局部化（50% 移除损失 ~1/3）。细胞类型指标在 scFoundation 同样弥散。
-- 结论：压缩预算不可跨模型外推；给出逐模型实测协议。
+- 结果：原始表达本身的扰动可分信号高于两个 FM（0.166 vs 0.089/0.067）——FM 表示已有损；在 FM 内部，scFoundation 对 ≤70% 结构移除稳健（相对自身 base 保留 ≥85%），Geneformer 在 ≥90% head 移除下稳定损失 ~1/3（50% 条件跨种子符号翻转，已收窄）。
+- 结论：结构消融敏感性不可跨模型外推；给出逐模型实测协议；扰动信息的"存在性"问题另文（负结果链）。
 
 ## 1. Introduction（四段式）
 1. scFM 规模与部署成本 → 压缩需求（引 scPACK/MicroSC/量化工作）。
@@ -35,9 +36,10 @@
 ## 4. Results
 4.1 scFoundation：扰动可分性 base 0.0889（9.3× chance）；≤70% 移除 Δ≤0.012；90%/幅度移除 −0.008~−0.027（表 1 + 图 1 曲线）。
 4.2 细胞类型：base 0.969；≤70% Δ≤0.005；90% −0.041~−0.066（种子复现）（表 2 + 图 2）。
-4.3 Geneformer：base 0.0667（7.0× chance）；rand_head_50 即 −0.019（保留 66%）；90% 保留 53%（表 3 + 图 3 两模型对照）。
-4.4 任务×模型交互：保留率排序（图 4 热力图：模型 × 任务 × 移除率）。
-4.5 负结果链（附录）：held-out Δ 预测三次 FAIL（Ridge/条件化 Adapter/scFoundation gene-id）→ 说明"可解码≠可预测"。
+4.3 Geneformer：base 0.0667（7.0× chance）；**≥90% head 移除稳定损失 ~1/3**（3 种子 −0.022~−0.027）；50% 条件跨种子符号翻转（−0.033/+0.011）→ 种子扩展（exp1）裁决（表 3 + 图 3 两模型对照）。
+4.4 无 FM 基线：原始表达质心 0.1663 > scF 0.0889 > GF 0.0667；strong-20 子集 0.45 vs 0.295/0.225 → FM 表示在扰动维度有损（图 5）。
+4.5 任务×模型交互：保留率排序（图 4 热力图：模型 × 任务 × 移除率）；GF 细胞类型臂（exp3b）补任务轴。
+4.6 负结果链（附录）：held-out Δ 预测三次 FAIL + FM 表示有损 → "可解码≠可预测≠表达保留"。
 
 ## 5. Discussion
 - 为什么模型依赖：训练目标/语料/架构差异（Geneformer rank-token + 细胞级对比 vs scFoundation 全基因谱 MAE）——机制假设，标注为推测。
