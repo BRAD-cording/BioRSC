@@ -286,6 +286,18 @@ scF bottom-5 类（BAK1/BCL2L11/C3orf72/CBFA2T3/CBL）逐类准确率 = 0.0；to
 2. **Study Provenance and Evaluation Sensitivity in scFM Benchmarks（Adv Sci 2026, 10.1002/advs.79375）**：评测选择如何塑造 scFM 比较 → 引入 Related Work 的"评测敏感性"段。
 3. 已知必须回应：2610.00373（置零消融方法学）、2606.09607（closure-validated circuit discovery）、Kendiukhov 系列、2604.14838、AuditCell niche。
 
+## Step 7 exp5 scGPT 第三模型臂（2026-12-23，**外部依赖阻塞——诚实标注，不计入研究**）
+
+**目的**：把 n=2 的模型依赖主张升级为 n=3（消解 Kendiukhov 2026 撞车的"独立复现+扩展"路径）。
+
+**尝试**：scGPT 0.2.4（PyPI，--no-deps 保护现有环境）。官方 whole-human checkpoint 在 Google Drive（bowang-lab model zoo），研究主机网络不可达。替代源探测：hustscgyx/scGPT 不存在；hf-mirror.com 链上找到 MohamedMabrouk/scGPT（best_model.pt，207.9 MB，d_model 512/12 层/8 头）与 tdc/scGPT 的 scgpt_gh_repo_original_model.bin 权重逐位一致（max abs diff 0.0）；modelscope 无此模型（404）；Zenodo 仅有无关微调记录；GitHub README 无直链。
+
+**退化证据（5 轮诊断，脚本保留）**：base 准确率 0.0092 [0.0069, 0.0119] ≈ chance（0.0095）；细胞间余弦相似度 ≈ 0.9997（fp16/fp32、CLS/mean-pool 全同）；合成极端细胞（housekeeping vs Ig）与**随机初始化对照**不可分（cos 0.889 vs 0.891）；嵌入与任何协变量相关 max |r| = 0.076；扰动类 eta² 平坦（max 0.041）而输入表达有结构（eta² max 0.26）——探针若能找到信号就能找到，模型没有编码任何可分结构。偏置非零（训练过一次）但功能行为 ≈ 随机。管线本身已验证忠实：官方 tokenization（<cls>@0、51-bin 分位、max_len 1200）、官方 CLS readout、权重逐位加载、29,900/33,694 基因匹配（88.8%）、0 全零细胞。
+
+**判定**：该镜像 checkpoint 为退化/未充分训练快照，**不计入研究**；11 条件扫描结果全部在 chance 水平，无消融梯度可谈（结果 JSON 与嵌入 npy 归档为证据，非研究结论）。不用替代模型凑数（简报预设）。
+
+**重跑路径**：若获得官方 whole-human checkpoint（需从可达 Google Drive 的网络下载后上传至研究主机），`exp5_scgpt_sweep.py` 无需修改即可重跑（~4 min GPU/条件），surgery 路径已文档化（transformer_encoder.layers.{li}.self_attn.in_proj_weight/bias 行切片 + out_proj 列切片；linear1/linear2）。
+
 ## 已知局限（诚实声明）
 - 置零 ≠ 物理移除（无重训练）；幅度消融有"权重范数代理"偏差。
 - Norman 扰动类间生物学距离不均；质心探针是线性弱探针（保守）。
