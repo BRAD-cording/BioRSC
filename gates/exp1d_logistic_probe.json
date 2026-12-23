@@ -1,0 +1,7 @@
+{
+  "rand_head_50_logistic": 0.1711111111111111,
+  "rand_head_70_logistic": 0.16158730158730158,
+  "rand_head_90_logistic": 0.15587301587301589,
+  "rand_ffn_90_logistic": 0.15174603174603174,
+  "mag_ffn_70_logistic": 0.1365079365079365
+}
