@@ -110,6 +110,16 @@ Several limitations bound these findings. **Zeroing is not physical removal**: a
 
 ---
 
+## Data / Code Availability
+
+**Data**: All analyses use three public GEO datasets — GSE133344 (Norman et al. 2019, ref 11), GSE131907 (Kim et al. 2020, ref 12), GSE161824 (Ursu et al. 2022, ref 13). No new data were generated. Exact cell subsets (sampling random states, per-class counts, group structure) are documented in the pre-registration and subset manifests (`step2_subset_labels.csv`, `exp4_subset_labels.csv`, `exp4_kras_matrix.npz`), enabling exact reconstruction of every evaluation set.
+
+**Code**: All analysis scripts (embedding pipelines, ablation surgery, probes, statistics), pre-registration versions with the deviations log, and every result JSON are archived in the BioRSC repository: `docs/` (pre-registration v6.2, manuscript drafts, figures), `scripts/` (all sweep implementations incl. `compress_sweep.py`, `geneformer_sweep.py`, `exp1b_scf_fix.py`, `exp1c_magffn.py`, `exp1d_logistic_probe.py`, `make_figures.py`, `make_fig1.py`), `gates/` (all result JSONs). Model checkpoints are public: scFoundation (Hao et al. 2024, ref 14) and Geneformer V2-104M (ref 20) via Hugging Face.
+
+**Pre-registration**: The protocol was frozen before each step's read-out; all post-hoc revisions (v1 → v6.2), including two judgment reversals and one invalidated run, are disclosed in the deviations log and are considered part of the contribution.
+
+---
+
 ## References (verified 2026-12-23 against OpenAlex/Crossref/arXiv/Europe PMC/PubMed unless noted)
 
 1. Kendiukhov I. (2026). Systematic evaluation of single-cell foundation model interpretability: attention-derived edge scores add no incremental value over gene-level features for perturbation-target prediction. *BMC Genomics*. doi:10.1186/s12864-026-12965-8 (PMID 42482180).
