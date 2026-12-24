@@ -1,0 +1,59 @@
+{
+  "seed123_reference_from_exp3b": {
+    "base": 0.9674285714285714,
+    "rand_head_50": 0.836,
+    "rand_head_90": 0.7822857142857143
+  },
+  "456": {
+    "base": [
+      0.9674285714285714,
+      0.95195,
+      0.985
+    ],
+    "rand_head_50": [
+      0.8902857142857142,
+      0.86,
+      0.923
+    ],
+    "rand_head_90": [
+      0.8525714285714285,
+      0.813,
+      0.898
+    ]
+  },
+  "789": {
+    "base": [
+      0.9674285714285714,
+      0.95195,
+      0.985
+    ],
+    "rand_head_50": [
+      0.9697142857142858,
+      0.954825,
+      0.9848
+    ],
+    "rand_head_90": [
+      0.7091428571428572,
+      0.614,
+      0.781
+    ]
+  },
+  "101": {
+    "base": [
+      0.9674285714285714,
+      0.95195,
+      0.985
+    ],
+    "rand_head_50": [
+      0.884,
+      0.838,
+      0.9294
+    ],
+    "rand_head_90": [
+      0.9291428571428572,
+      0.898,
+      0.9724166666666666
+    ]
+  },
+  "note": "GF cell-type weak centroid probe; selection seed varies head zeroing only, CV StratifiedGroupKFold(5, shuffle, rs=0) fixed; CI = 500x class-level bootstrap rs=0; base is seed-independent (no ablation)"
+}

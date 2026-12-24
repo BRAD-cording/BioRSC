@@ -1,0 +1,69 @@
+{
+  "exp1d_seed123_reference": {
+    "rand_head_50": 0.1711111111111111,
+    "rand_head_70": 0.16158730158730158,
+    "rand_head_90": 0.15587301587301589,
+    "mag_ffn_70": 0.1365079365079365,
+    "note": "cv_seed=123, from exp1d_logistic_probe.json (base was skipped: NO EMB IN NPZ branch)",
+    "base": 0.18126984126984128,
+    "base_ci": [
+      0.15742660984848483,
+      0.20441596365996106
+    ]
+  },
+  "456": {
+    "base": 0.1784126984126984,
+    "base_ci": [
+      0.15478442028985506,
+      0.2005014699231117
+    ],
+    "rand_head_50": 0.17174603174603176,
+    "rand_head_50_ci": [
+      0.14759912634408603,
+      0.19541043203371972
+    ],
+    "rand_head_70": 0.15142857142857144,
+    "rand_head_70_ci": [
+      0.12974358974358974,
+      0.17180003156565657
+    ],
+    "rand_head_90": 0.15619047619047619,
+    "rand_head_90_ci": [
+      0.13333333333333333,
+      0.17870194482134782
+    ],
+    "mag_ffn_70": 0.13174603174603175,
+    "mag_ffn_70_ci": [
+      0.11084915865384615,
+      0.15185987903225803
+    ]
+  },
+  "789": {
+    "base": 0.18031746031746032,
+    "base_ci": [
+      0.15770276292335114,
+      0.20341343765524092
+    ],
+    "rand_head_50": 0.15873015873015872,
+    "rand_head_50_ci": [
+      0.1362310606060606,
+      0.1812219575143935
+    ],
+    "rand_head_70": 0.15714285714285714,
+    "rand_head_70_ci": [
+      0.13385794044665011,
+      0.17970488466757123
+    ],
+    "rand_head_90": 0.15333333333333332,
+    "rand_head_90_ci": [
+      0.13099101307189542,
+      0.17500440107156526
+    ],
+    "mag_ffn_70": 0.13428571428571429,
+    "mag_ffn_70_ci": [
+      0.11616038602941177,
+      0.1566299019607843
+    ]
+  },
+  "note": "logistic strong probe mirrors exp1d (scaler+PCA-256 rs0 on all cells, LR C=1.0 max_iter=2000, no internal scaler); selection seed s also used as CV seed (seed_robust.py pattern); base/mag_ffn_70 embeddings seed-independent (cached); CI 500x class-level bootstrap rs=0"
+}

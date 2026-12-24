@@ -1,0 +1,32 @@
+{
+  "scf_perturbation_base": {
+    "out_of_fold": 0.088889,
+    "out_of_fold_ci": [
+      0.073333,
+      0.105486
+    ],
+    "in_fold": 0.086984,
+    "in_fold_ci": [
+      0.071351,
+      0.103183
+    ],
+    "delta_infold_minus_outoffold": -0.001905,
+    "sanity_anchor": 0.08888888888888889,
+    "protocol": "weak centroid probe, 5-fold StratifiedKFold(shuffle, rs=0); out-of-fold = scaler+PCA-256(rs0) fit on all 3650 cells then split (current); in-fold = Pipeline(StandardScaler, PCA-256) fit on each fold's train perturbation cells only"
+  },
+  "gf_celltype_base": {
+    "out_of_fold": 0.967429,
+    "out_of_fold_ci": [
+      0.95195,
+      0.985
+    ],
+    "in_fold": 0.966857,
+    "in_fold_ci": [
+      0.95095,
+      0.984
+    ],
+    "delta_infold_minus_outoffold": -0.000571,
+    "sanity_anchor": 0.9674285714285714,
+    "protocol": "GF cell-type weak centroid probe, StratifiedGroupKFold(5, shuffle, rs=0) by Sample; out-of-fold = exp3b protocol (scaler+PCA-256 fit on all 1750 cells then split); in-fold = Pipeline fit on each fold's train cells only; embeddings from gf_celltype_base_emb.npy (seed-123-independent base pass)"
+  }
+}

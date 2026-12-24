@@ -1,0 +1,34 @@
+{
+  "raw_weak_centroid": 0.16634920634920636,
+  "raw_weak_centroid_ci": [
+    0.14353121516164993,
+    0.18955223880597014
+  ],
+  "raw_weak_centroid_sanity_anchor": 0.16634920634920636,
+  "raw_logistic_strong": {
+    "acc": 0.15619047619047619,
+    "ci": [
+      0.1247457757296467,
+      0.18816480017566972
+    ],
+    "cv_seed": 0,
+    "probe": "LogisticRegression C=1.0 max_iter=2000, no internal scaler, on exp2 SVD-256 L2-normalized features"
+  },
+  "raw_logistic_anchor_variant": {
+    "acc": 0.17047619047619048,
+    "ci": [
+      0.14382762046696473,
+      0.1956856343283582
+    ],
+    "cv_seed": 0,
+    "probe": "exp2 pipeline: internal StandardScaler + LR C=1.0 max_iter=1000 (same pipeline that produced scF base 0.1794)"
+  },
+  "scf_logistic_base_anchor": 0.17936507936507937,
+  "judgment_raw_logistic_ge_scf_base": {
+    "primary_mi2000": false,
+    "anchor_variant_mi1000": false,
+    "margin_primary": -0.023175,
+    "margin_anchor_variant": -0.008889
+  },
+  "runtime_sec": 46.4
+}

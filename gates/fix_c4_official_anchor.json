@@ -1,0 +1,10 @@
+{
+  "status": "skipped",
+  "reason": "skipped - official GF pipeline not cheaply runnable",
+  "evidence": {
+    "no_local_h5ad": "find /home/ubuntu/bior -maxdepth 3 -iname '*.h5ad' returned no files",
+    "geneformer_package_not_installed": "python -c 'import geneformer' -> ModuleNotFoundError; only the source tree at /home/ubuntu/bior/geneformer_hf/geneformer/ (emb_extractor.py, tokenizer.py, pretrainer.py) is present",
+    "required_setup": "Official Geneformer inference requires (1) downloading the target H5AD from cellxgene, (2) running the official Create_data_sets rank-gene transformation, (3) official tokenization on the H5AD gene ordering, then emb_extractor; the study's cell-type subset matrix (step2_scf_matrix.npz) is in scFoundation gene ordering and would need re-derivation from the official H5AD",
+    "decision": "per the task's explicit limit (do not spend GPU time fighting setup), skipped; no GPU time spent"
+  }
+}
