@@ -395,7 +395,7 @@ pristine prospective registration:
   failed to reproduce the gain, we judged the anomaly to be
   selection/probe noise. The corrected exp1b run reversed this judgment:
   all 7/7 new selection seeds showed positive deltas at 50\% and 70\%
-  random head removal (sign test p \(\approx\) 2⁻⁷ \(\approx\) 0.008), so we reclassified
+  random head removal (sign test p \(\approx\) 2\(^{-7}\) \(\approx\) 0.008), so we reclassified
   the effect as a real mean-level mild improvement. The arc completed
   with a third beat in v6.2: the logistic strong probe, run on the same
   seed-123 embeddings, adjudicated the effect as a
@@ -480,7 +480,7 @@ both probes; the apparent 50--70\% head-removal gain is a weak-probe
 artifact}\label{scfoundation-perturbation-identity-is-diffuse-under-both-probes-the-apparent-5070-head-removal-gain-is-a-weak-probe-artifact}
 
 Across seven selection seeds, the scFoundation baseline perturbation
-accuracy was 0.0899 (σ = 0.0038; \(\approx\) 9.4× chance, canonical single-seed
+accuracy was 0.0899 (\(\sigma\) = 0.0038; \(\approx\) 9.4× chance, canonical single-seed
 value 0.0889). Random removal of 50\% of attention heads produced a mean
 delta of \textbf{+0.0185} (7/7 seeds positive, range +0.005 to +0.028),
 and 70\% removal \textbf{+0.0188} (7/7 seeds positive, range +0.004 to
@@ -637,7 +637,7 @@ of any arm's accuracy: the 20 perturbation classes with the highest
 total target-gene expression. On that unbiased subset the weak-probe
 ordering is preserved (raw expression 0.188; scFoundation 0.120;
 Geneformer 0.067), and per-class accuracies correlate across arms
-(Spearman ρ 0.56--0.71), so the ordering is not merely a selection
+(Spearman \(\rho\) 0.56--0.71), so the ordering is not merely a selection
 artifact. Per-class inspection confirmed a floor effect: scFoundation's
 five worst classes (BAK1, BCL2L11, C3orf72, CBFA2T3, CBL) had zero
 per-class accuracy while top classes (CEBPA, MAPK1) reached 0.5, so
