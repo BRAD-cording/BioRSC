@@ -313,6 +313,15 @@ scF bottom-5 类（BAK1/BCL2L11/C3orf72/CBFA2T3/CBL）逐类准确率 = 0.0；to
 
 **对主张的影响**：以上全部整合入稿件 v2.0（IMRaD 重排：Discussion→§5、新增 Conclusion→§6；C1→§4.4+Fig 4；C2→§4.4；exp3b→§4.3/§4.6/§4.7+摘要；R3→§3.4）。核心结论（scF 扰动弥散 / GF head 敏感 / 探针条件性 / 负结果链）不变；唯一实质降调为 exp3b head_50（见上）。一致性机检干净（90 锚点可溯源、撤回披露外禁语 0）。
 
+## Step 9: v3.0 重定位记录（2026-12-26，诚实事后标注）
+
+- **触发**：2026-12-23 五席评审闭合全部 CRITICAL/RED（4C+7R，fix_* 产物对账吻合）；2026-12-25 重构蓝图批准（③(b) 重定位稿）。
+- **动作**：探针条件性升为头条方法学贡献（Probe-Conditional Ablation Validation 框架 V1–V5：双探针读出/弱探针增益裁决/种子稳健复现/外部表达参考/探针限定主张）；n=2 诊断降为框架证据。**无新实验，证据基础不变。**
+- **关联决定（n=3→n=2 重锚）**：第三模型臂（scGPT）因官方 checkpoint 可得性受阻（Step 7）→ 维持 n=2；框架只解决探针稳健性，不解决模型归因 confound；scope 纪律保留（within the pairs examined）。
+- **稿件同步**：assembly v3.0（md5 ADC7A46066D687428B35FC4DFF9A090D）；新增引文 21–23（Jiang arXiv:2606.00926；Heredia-Aguado arXiv:2612.38964/2612.38976，元数据已核验）。
+- **N 系修复**：N-1 贡献(2)种子复验措辞对齐；N-5 GSE161824 99 标签簿记（97 单变异 + multiple + WT；2,970 细胞）；N-4 工具链句重加权至可核验锚（scHLC）。
+- **清单归档**：step2_subset_labels.csv / exp4_subset_labels.csv / exp4_kras_matrix.npz → docs/manifests/（Data Availability 声明自此为真）。
+
 ## 已知局限（诚实声明）
 - 置零 ≠ 物理移除（无重训练）；幅度消融有"权重范数代理"偏差。
 - Norman 扰动类间生物学距离不均；质心探针是线性弱探针（保守）。

@@ -1,0 +1,1751 @@
+Index,Sample,Cell_type.refined,Cell_subtype,Sample_Origin
+CGAACATCACAGGAGT_BRONCHO_11,BRONCHO_11,B lymphocytes,Follicular B cells,mLN
+CGAGAAGAGAGGTTAT_BRONCHO_58,BRONCHO_58,B lymphocytes,Follicular B cells,tL/B
+GTGGGTCGTAGGCTGA_EBUS_06,EBUS_06,B lymphocytes,Follicular B cells,tL/B
+CGTCAGGTCAAAGTAG_EBUS_10,EBUS_10,B lymphocytes,Follicular B cells,mLN
+TTAGGACCATCACGTA_EBUS_12,EBUS_12,B lymphocytes,Follicular B cells,mLN
+GCATGATGTTGGTGGA_EBUS_13,EBUS_13,B lymphocytes,Follicular B cells,mLN
+CCTACACAGACAGAGA_EBUS_15,EBUS_15,B lymphocytes,Follicular B cells,mLN
+GAATGAAAGCGATAGC_EBUS_19,EBUS_19,B lymphocytes,Plasma cells,mLN
+CATATGGAGAGAACAG_EBUS_28,EBUS_28,B lymphocytes,Follicular B cells,tL/B
+AACTGGTTCAGTACGT_EBUS_49,EBUS_49,B lymphocytes,Follicular B cells,tL/B
+ATCCACCAGTAGGTGC_EBUS_51,EBUS_51,B lymphocytes,Follicular B cells,mLN
+GAGTCCGCACGGTGTC_EFFUSION_06,EFFUSION_06,B lymphocytes,Follicular B cells,PE
+CCTTCGACATCAGTAC_EFFUSION_11,EFFUSION_11,B lymphocytes,Follicular B cells,PE
+GGCTCGACACGGCGTT_EFFUSION_12,EFFUSION_12,B lymphocytes,Follicular B cells,PE
+ACTGATGCAGCCACCA_EFFUSION_13,EFFUSION_13,B lymphocytes,Follicular B cells,PE
+AGAATAGTCGAGCCCA_EFFUSION_64,EFFUSION_64,B lymphocytes,Undetermined,PE
+CGGCTAGGTAAGAGAG_LN_01,LN_01,B lymphocytes,Plasma cells,nLN
+CGAGCCACAAGCCGCT_LN_02,LN_02,B lymphocytes,Follicular B cells,nLN
+CGGGTCACATGCAACT_LN_03,LN_03,B lymphocytes,Follicular B cells,nLN
+CAGTCCTCAACGATCT_LN_04,LN_04,B lymphocytes,Follicular B cells,nLN
+CAGTCCTAGTCAATAG_LN_05,LN_05,B lymphocytes,Follicular B cells,nLN
+TGCACCTAGACCGGAT_LN_06,LN_06,B lymphocytes,Follicular B cells,nLN
+GACTACAAGTAGATGT_LN_07,LN_07,B lymphocytes,MALT B cells,nLN
+CACATAGCATGGGAAC_LN_08,LN_08,B lymphocytes,Follicular B cells,nLN
+CTCTGGTTCCAGAGGA_LN_11,LN_11,B lymphocytes,Follicular B cells,nLN
+GAAATGACACTGTGTA_LN_12,LN_12,B lymphocytes,Follicular B cells,nLN
+TCCACACGTAAGCACG_LUNG_N01,LUNG_N01,B lymphocytes,Follicular B cells,nLung
+GCTTGAACATCACCCT_LUNG_N06,LUNG_N06,B lymphocytes,GrB-secreting B cells,nLung
+CTGCTGTAGATCCCAT_LUNG_N08,LUNG_N08,B lymphocytes,Follicular B cells,nLung
+ATCATCTGTACAGTGG_LUNG_N09,LUNG_N09,B lymphocytes,Follicular B cells,nLung
+GAGCAGACAGCTCGAC_LUNG_N18,LUNG_N18,B lymphocytes,GrB-secreting B cells,nLung
+GGCAATTAGTTCGCGC_LUNG_N19,LUNG_N19,B lymphocytes,GrB-secreting B cells,nLung
+TGGCCAGTCAACGCTA_LUNG_N20,LUNG_N20,B lymphocytes,Follicular B cells,nLung
+TTAGGACTCAACACGT_LUNG_N28,LUNG_N28,B lymphocytes,Follicular B cells,nLung
+TAAGCGTTCCTGCCAT_LUNG_N30,LUNG_N30,B lymphocytes,GrB-secreting B cells,nLung
+CGCTATCTCTCTTATG_LUNG_N31,LUNG_N31,B lymphocytes,GrB-secreting B cells,nLung
+ACACCCTGTTACTGAC_LUNG_N34,LUNG_N34,B lymphocytes,Follicular B cells,nLung
+AAGGAGCTCTGAGGGA_LUNG_T06,LUNG_T06,B lymphocytes,Follicular B cells,tLung
+CTGAAGTCAGACAGGT_LUNG_T08,LUNG_T08,B lymphocytes,MALT B cells,tLung
+CACACCTCAAGAAGAG_LUNG_T09,LUNG_T09,B lymphocytes,Follicular B cells,tLung
+TCATTACCAATGTTGC_LUNG_T18,LUNG_T18,B lymphocytes,Follicular B cells,tLung
+CAAGAAACAAGCCCAC_LUNG_T19,LUNG_T19,B lymphocytes,Follicular B cells,tLung
+CTAAGACTCCACGCAG_LUNG_T20,LUNG_T20,B lymphocytes,Follicular B cells,tLung
+ATTATCCAGATCCCAT_LUNG_T25,LUNG_T25,B lymphocytes,MALT B cells,tLung
+ATGAGGGCACAGAGGT_LUNG_T28,LUNG_T28,B lymphocytes,Follicular B cells,tLung
+CCTATTAGTACTCTCC_LUNG_T30,LUNG_T30,B lymphocytes,Follicular B cells,tLung
+TGGGAAGGTCGGCATC_LUNG_T31,LUNG_T31,B lymphocytes,MALT B cells,tLung
+GTTTCTAAGCGCTCCA_LUNG_T34,LUNG_T34,B lymphocytes,Follicular B cells,tLung
+CTGTTTAGTTTGACTG_NS_02,NS_02,B lymphocytes,Follicular B cells,mBrain
+CTTAGGAAGACCACGA_NS_03,NS_03,B lymphocytes,Follicular B cells,mBrain
+ATGGGAGAGGCTCTTA_NS_04,NS_04,B lymphocytes,Follicular B cells,mBrain
+CGTAGGCTCACAACGT_NS_06,NS_06,B lymphocytes,MALT B cells,mBrain
+GAAACTCAGAATTGTG_NS_07,NS_07,B lymphocytes,MALT B cells,mBrain
+CAGAGAGCAAGCCATT_NS_12,NS_12,B lymphocytes,Follicular B cells,mBrain
+TAGACCAAGACTACAA_NS_13,NS_13,B lymphocytes,Follicular B cells,mBrain
+TAGAGCTAGCTGATAA_NS_16,NS_16,B lymphocytes,MALT B cells,mBrain
+ACAGCCGTCTCTGCTG_NS_17,NS_17,B lymphocytes,Follicular B cells,mBrain
+CGTTCTGAGAGCTTCT_NS_19,NS_19,B lymphocytes,MALT B cells,mBrain
+GTTCGGGGTCAGAATA_BRONCHO_11,BRONCHO_11,B lymphocytes,Follicular B cells,mLN
+CACACTCAGCTGAACG_BRONCHO_58,BRONCHO_58,B lymphocytes,Follicular B cells,tL/B
+TAGTTGGAGCCGATTT_EBUS_06,EBUS_06,B lymphocytes,Follicular B cells,tL/B
+GCTCTGTTCGAATGGG_EBUS_10,EBUS_10,B lymphocytes,Follicular B cells,mLN
+GCTCTGTTCAGTTAGC_EBUS_12,EBUS_12,B lymphocytes,Follicular B cells,mLN
+CGACTTCCACCGGAAA_EBUS_13,EBUS_13,B lymphocytes,Follicular B cells,mLN
+ATTACTCCACCAACCG_EBUS_15,EBUS_15,B lymphocytes,Plasma cells,mLN
+GGATTACAGGCCCGTT_EBUS_19,EBUS_19,B lymphocytes,Follicular B cells,mLN
+GACGTTACATGCAATC_EBUS_28,EBUS_28,B lymphocytes,Follicular B cells,tL/B
+TGGGAAGAGTGGGCTA_EBUS_49,EBUS_49,B lymphocytes,Follicular B cells,tL/B
+GGGCATCTCCCAAGAT_EBUS_51,EBUS_51,B lymphocytes,Follicular B cells,mLN
+AGCTCTCCATCTCGCT_EFFUSION_06,EFFUSION_06,B lymphocytes,Follicular B cells,PE
+CAGTAACAGCTACCGC_EFFUSION_11,EFFUSION_11,B lymphocytes,Follicular B cells,PE
+GGACAGACACTAGTAC_EFFUSION_12,EFFUSION_12,B lymphocytes,Follicular B cells,PE
+TCCACACCAGCCAATT_EFFUSION_13,EFFUSION_13,B lymphocytes,Follicular B cells,PE
+GAAACTCGTACCAGTT_EFFUSION_64,EFFUSION_64,B lymphocytes,Follicular B cells,PE
+CTGTGCTGTCATCGGC_LN_01,LN_01,B lymphocytes,GrB-secreting B cells,nLN
+GAGTCCGAGATCGATA_LN_02,LN_02,B lymphocytes,Follicular B cells,nLN
+TGCACCTTCTAAGCCA_LN_03,LN_03,B lymphocytes,Follicular B cells,nLN
+CTACCCAAGAGTAATC_LN_04,LN_04,B lymphocytes,Follicular B cells,nLN
+CACACAACACCACGTG_LN_05,LN_05,B lymphocytes,Follicular B cells,nLN
+CTCTACGCACTCAGGC_LN_06,LN_06,B lymphocytes,Follicular B cells,nLN
+GTCATTTGTTCTGTTT_LN_07,LN_07,B lymphocytes,Undetermined,nLN
+AAGGAGCAGGATTCGG_LN_08,LN_08,B lymphocytes,Follicular B cells,nLN
+CGAGAAGTCACCGTAA_LN_11,LN_11,B lymphocytes,Follicular B cells,nLN
+GCATGTAGTACTCTCC_LN_12,LN_12,B lymphocytes,Follicular B cells,nLN
+CCGGTAGCATGTAGTC_LUNG_N01,LUNG_N01,B lymphocytes,MALT B cells,nLung
+GCCTCTAAGACAGAGA_LUNG_N06,LUNG_N06,B lymphocytes,Follicular B cells,nLung
+CATTCGCAGTGGTAAT_LUNG_N08,LUNG_N08,B lymphocytes,Follicular B cells,nLung
+GAGCAGAAGGCCCTTG_LUNG_N09,LUNG_N09,B lymphocytes,MALT B cells,nLung
+CATGGCGGTCGAAAGC_LUNG_N18,LUNG_N18,B lymphocytes,Follicular B cells,nLung
+GTGTTAGGTCAAGCGA_LUNG_N19,LUNG_N19,B lymphocytes,GrB-secreting B cells,nLung
+CACCTTGTCCTGCTTG_LUNG_N20,LUNG_N20,B lymphocytes,GrB-secreting B cells,nLung
+CCTTCCCTCTGCGACG_LUNG_N28,LUNG_N28,B lymphocytes,GrB-secreting B cells,nLung
+GTCGGGTGTAAGGGAA_LUNG_N30,LUNG_N30,B lymphocytes,GrB-secreting B cells,nLung
+GATGCTAGTATGAAAC_LUNG_N31,LUNG_N31,B lymphocytes,GrB-secreting B cells,nLung
+ACGGGCTCACGTAAGG_LUNG_N34,LUNG_N34,B lymphocytes,GrB-secreting B cells,nLung
+GATGAGGTCGCGATCG_LUNG_T06,LUNG_T06,B lymphocytes,Follicular B cells,tLung
+GTGGGTCTCGTCTGAA_LUNG_T08,LUNG_T08,B lymphocytes,Follicular B cells,tLung
+GTGGGTCTCATTGCCC_LUNG_T09,LUNG_T09,B lymphocytes,Follicular B cells,tLung
+GTTCATTTCACATGCA_LUNG_T18,LUNG_T18,B lymphocytes,Follicular B cells,tLung
+GATCGCGTCGGTGTCG_LUNG_T19,LUNG_T19,B lymphocytes,Follicular B cells,tLung
+GAAGCAGAGTCCGTAT_LUNG_T20,LUNG_T20,B lymphocytes,Follicular B cells,tLung
+ATTTCTGCAATACGCT_LUNG_T25,LUNG_T25,B lymphocytes,Follicular B cells,tLung
+GACGCGTAGTAGCCGA_LUNG_T28,LUNG_T28,B lymphocytes,MALT B cells,tLung
+GTGGGTCGTCCAGTTA_LUNG_T30,LUNG_T30,B lymphocytes,Follicular B cells,tLung
+TGCGCAGCAGGTGGAT_LUNG_T31,LUNG_T31,B lymphocytes,MALT B cells,tLung
+ACTGAACGTACGCTGC_LUNG_T34,LUNG_T34,B lymphocytes,MALT B cells,tLung
+ATTGGACCATTGGCGC_NS_02,NS_02,B lymphocytes,Follicular B cells,mBrain
+CATCAAGTCCGGCACA_NS_03,NS_03,B lymphocytes,Follicular B cells,mBrain
+ACGATACCAGCGTCCA_NS_04,NS_04,B lymphocytes,Follicular B cells,mBrain
+ATTCTACTCTGAGTGT_NS_06,NS_06,B lymphocytes,Follicular B cells,mBrain
+GGCCGATAGCTTTGGT_NS_07,NS_07,B lymphocytes,MALT B cells,mBrain
+TGACAACGTAGATTAG_NS_12,NS_12,B lymphocytes,Follicular B cells,mBrain
+CTCTAATCAAACTGCT_NS_13,NS_13,B lymphocytes,Follicular B cells,mBrain
+TGGGAAGCATCTCCCA_NS_16,NS_16,B lymphocytes,Follicular B cells,mBrain
+AAGACCTAGACAGAGA_NS_17,NS_17,B lymphocytes,MALT B cells,mBrain
+CTCGGAGAGGCCATAG_NS_19,NS_19,B lymphocytes,MALT B cells,mBrain
+CTGCTGTAGGCGACAT_BRONCHO_11,BRONCHO_11,B lymphocytes,Follicular B cells,mLN
+CATGCCTGTTGTACAC_BRONCHO_58,BRONCHO_58,B lymphocytes,Plasma cells,tL/B
+TACACGATCACGATGT_EBUS_06,EBUS_06,B lymphocytes,Follicular B cells,tL/B
+TTGGCAAGTAATCACC_EBUS_10,EBUS_10,B lymphocytes,MALT B cells,mLN
+GGCTGGTTCACCCTCA_EBUS_12,EBUS_12,B lymphocytes,Follicular B cells,mLN
+CTTGGCTAGCGTCTAT_EBUS_13,EBUS_13,B lymphocytes,Follicular B cells,mLN
+CGATGTACAGGAACGT_EBUS_15,EBUS_15,B lymphocytes,Follicular B cells,mLN
+GTTAAGCGTCACTGGC_EBUS_19,EBUS_19,B lymphocytes,Follicular B cells,mLN
+ACACCAAGTGGAAAGA_EBUS_28,EBUS_28,B lymphocytes,MALT B cells,tL/B
+AGCATACTCCTTCAAT_EBUS_49,EBUS_49,B lymphocytes,Follicular B cells,tL/B
+GTCATTTCATGCCTAA_EBUS_51,EBUS_51,B lymphocytes,Follicular B cells,mLN
+AACTGGTTCGTTACAG_EFFUSION_06,EFFUSION_06,B lymphocytes,Follicular B cells,PE
+GTCATTTGTCGCTTTC_EFFUSION_11,EFFUSION_11,B lymphocytes,Follicular B cells,PE
+TATCTCAGTTACGCGC_EFFUSION_12,EFFUSION_12,B lymphocytes,Follicular B cells,PE
+TCTCATACACCTTGTC_EFFUSION_13,EFFUSION_13,B lymphocytes,Follicular B cells,PE
+ACGCCGACACGGTGTC_EFFUSION_64,EFFUSION_64,B lymphocytes,Follicular B cells,PE
+GCGCAGTTCTCCGGTT_LN_01,LN_01,B lymphocytes,Follicular B cells,nLN
+CAGAGAGTCTCTGAGA_LN_02,LN_02,B lymphocytes,Follicular B cells,nLN
+GGAACTTGTTGATTGC_LN_03,LN_03,B lymphocytes,Follicular B cells,nLN
+CACAGGCCAATGAATG_LN_04,LN_04,B lymphocytes,Follicular B cells,nLN
+AAAGTAGTCACAGTAC_LN_05,LN_05,B lymphocytes,Follicular B cells,nLN
+GTCTTCGAGCCAGGAT_LN_06,LN_06,B lymphocytes,Follicular B cells,nLN
+CATCCACGTGCGAAAC_LN_07,LN_07,B lymphocytes,Plasma cells,nLN
+CCTTCCCAGAACTGTA_LN_08,LN_08,B lymphocytes,GC B cells in the LZ,nLN
+ATTCTACTCCAGGGCT_LN_11,LN_11,B lymphocytes,Follicular B cells,nLN
+ATCATCTAGATCCGAG_LN_12,LN_12,B lymphocytes,Follicular B cells,nLN
+CTGGTCTTCAGATAAG_LUNG_N01,LUNG_N01,B lymphocytes,Follicular B cells,nLung
+ACACCCTAGGCCATAG_LUNG_N06,LUNG_N06,B lymphocytes,GrB-secreting B cells,nLung
+TGATTTCTCAGAGGTG_LUNG_N08,LUNG_N08,B lymphocytes,Undetermined,nLung
+TACTCATAGCCAACAG_LUNG_N09,LUNG_N09,B lymphocytes,MALT B cells,nLung
+TAAGAGAGTAAGTAGT_LUNG_N18,LUNG_N18,B lymphocytes,GrB-secreting B cells,nLung
+CATGGCGAGTCGATAA_LUNG_N19,LUNG_N19,B lymphocytes,MALT B cells,nLung
+GGTGCGTGTCTCTTTA_LUNG_N20,LUNG_N20,B lymphocytes,Follicular B cells,nLung
+CGTTGGGAGCCAGTTT_LUNG_N28,LUNG_N28,B lymphocytes,Follicular B cells,nLung
+ACACCAAGTAGGGACT_LUNG_N30,LUNG_N30,B lymphocytes,Follicular B cells,nLung
+TGGCCAGCACGAAATA_LUNG_N31,LUNG_N31,B lymphocytes,GrB-secreting B cells,nLung
+CTCTGGTTCAACACAC_LUNG_N34,LUNG_N34,B lymphocytes,Follicular B cells,nLung
+GTCGTAACATCCGGGT_LUNG_T06,LUNG_T06,B lymphocytes,Follicular B cells,tLung
+GGAAAGCAGCGTGAGT_LUNG_T08,LUNG_T08,B lymphocytes,Follicular B cells,tLung
+TCCACACTCGTTACAG_LUNG_T09,LUNG_T09,B lymphocytes,MALT B cells,tLung
+GATGCTAAGATGGCGT_LUNG_T18,LUNG_T18,B lymphocytes,Follicular B cells,tLung
+GAAACTCAGTAACCCT_LUNG_T19,LUNG_T19,B lymphocytes,Follicular B cells,tLung
+GGCAATTTCGGATGTT_LUNG_T20,LUNG_T20,B lymphocytes,Follicular B cells,tLung
+ATGGGAGCATGACGGA_LUNG_T25,LUNG_T25,B lymphocytes,Follicular B cells,tLung
+AGAGCGAAGCCCTAAT_LUNG_T28,LUNG_T28,B lymphocytes,Follicular B cells,tLung
+ACACCAAGTGTCAATC_LUNG_T30,LUNG_T30,B lymphocytes,Follicular B cells,tLung
+CAGCCGACAGCTGCTG_LUNG_T31,LUNG_T31,B lymphocytes,MALT B cells,tLung
+CGCGGTAAGATACACA_LUNG_T34,LUNG_T34,B lymphocytes,Follicular B cells,tLung
+TCTCATACATGGATGG_NS_02,NS_02,B lymphocytes,Follicular B cells,mBrain
+GCAATCACATTGAGCT_NS_03,NS_03,B lymphocytes,Follicular B cells,mBrain
+ACTTACTAGCAGACTG_NS_04,NS_04,B lymphocytes,MALT B cells,mBrain
+CGCTATCAGCCTCGTG_NS_06,NS_06,B lymphocytes,MALT B cells,mBrain
+TACACGACAAGCCGTC_NS_07,NS_07,B lymphocytes,MALT B cells,mBrain
+CGTAGCGGTGATAAGT_NS_12,NS_12,B lymphocytes,MALT B cells,mBrain
+GGACATTCAATGGATA_NS_13,NS_13,B lymphocytes,Plasma cells,mBrain
+TCAGCTCAGGACAGCT_NS_16,NS_16,B lymphocytes,MALT B cells,mBrain
+GTAGTCATCCGCAAGC_NS_17,NS_17,B lymphocytes,Follicular B cells,mBrain
+ATGTGTGTCTCACATT_NS_19,NS_19,B lymphocytes,Follicular B cells,mBrain
+TTCTACACAGGAACGT_BRONCHO_11,BRONCHO_11,B lymphocytes,Follicular B cells,mLN
+GAGGTGATCCCGGATG_BRONCHO_58,BRONCHO_58,B lymphocytes,Follicular B cells,tL/B
+TCTTTCCGTCTTCGTC_EBUS_06,EBUS_06,B lymphocytes,Follicular B cells,tL/B
+TCTCTAATCGCGTAGC_EBUS_10,EBUS_10,B lymphocytes,Follicular B cells,mLN
+CTGATAGAGCGTAATA_EBUS_12,EBUS_12,B lymphocytes,Follicular B cells,mLN
+CGTGTCTGTATATCCG_EBUS_13,EBUS_13,B lymphocytes,Follicular B cells,mLN
+GCACATAAGTATCGAA_EBUS_15,EBUS_15,B lymphocytes,Plasma cells,mLN
+GAATGAAAGACACTAA_EBUS_19,EBUS_19,B lymphocytes,Follicular B cells,mLN
+GCTCCTATCCAACCAA_EBUS_28,EBUS_28,B lymphocytes,Follicular B cells,tL/B
+ATTTCTGAGGAGTTGC_EBUS_49,EBUS_49,B lymphocytes,Follicular B cells,tL/B
+GCGCGATAGAGGGATA_EBUS_51,EBUS_51,B lymphocytes,Follicular B cells,mLN
+TCGCGAGCAGATGGGT_EFFUSION_06,EFFUSION_06,B lymphocytes,Follicular B cells,PE
+TGGCTGGTCTAACCGA_EFFUSION_11,EFFUSION_11,B lymphocytes,Follicular B cells,PE
+TACGGGCTCTCTGCTG_EFFUSION_12,EFFUSION_12,B lymphocytes,Follicular B cells,PE
+GACCAATTCTAGAGTC_EFFUSION_13,EFFUSION_13,B lymphocytes,Follicular B cells,PE
+GTTAAGCTCACTATTC_EFFUSION_64,EFFUSION_64,B lymphocytes,MALT B cells,PE
+TTGAACGGTGTAATGA_LN_01,LN_01,B lymphocytes,Follicular B cells,nLN
+CCTTACGGTAAACACA_LN_02,LN_02,B lymphocytes,MALT B cells,nLN
+CCACGGAAGACAATAC_LN_03,LN_03,B lymphocytes,Follicular B cells,nLN
+TTCTCCTCATCCTTGC_LN_04,LN_04,B lymphocytes,Follicular B cells,nLN
+ATTGGTGGTGTAAGTA_LN_05,LN_05,B lymphocytes,Follicular B cells,nLN
+TACCTTAAGTTATCGC_LN_06,LN_06,B lymphocytes,Follicular B cells,nLN
+CTGGTCTGTTTCCACC_LN_07,LN_07,B lymphocytes,Follicular B cells,nLN
+GGACATTTCCAAACAC_LN_08,LN_08,B lymphocytes,Follicular B cells,nLN
+AAACCTGTCGGCGGTT_LN_11,LN_11,B lymphocytes,Follicular B cells,nLN
+GCAAACTCACATTCGA_LN_12,LN_12,B lymphocytes,Follicular B cells,nLN
+GACACGCAGACACGAC_LUNG_N01,LUNG_N01,B lymphocytes,GrB-secreting B cells,nLung
+AAGTCTGCATTACCTT_LUNG_N06,LUNG_N06,B lymphocytes,Follicular B cells,nLung
+ACGGCCAGTCTAACGT_LUNG_N08,LUNG_N08,B lymphocytes,Follicular B cells,nLung
+ACGGAGACAATGTAAG_LUNG_N09,LUNG_N09,B lymphocytes,Follicular B cells,nLung
+TGCGCAGTCTAGAGTC_LUNG_N18,LUNG_N18,B lymphocytes,GrB-secreting B cells,nLung
+CAACCAAGTCCATGAT_LUNG_N19,LUNG_N19,B lymphocytes,Follicular B cells,nLung
+ATTACTCAGTCCTCCT_LUNG_N20,LUNG_N20,B lymphocytes,GrB-secreting B cells,nLung
+AGGGATGTCCTACAGA_LUNG_N28,LUNG_N28,B lymphocytes,GrB-secreting B cells,nLung
+CTCACACCACTTCGAA_LUNG_N30,LUNG_N30,B lymphocytes,GrB-secreting B cells,nLung
+CTCGAAACAAACGTGG_LUNG_N31,LUNG_N31,B lymphocytes,Follicular B cells,nLung
+TCTCTAAGTTACAGAA_LUNG_N34,LUNG_N34,B lymphocytes,Follicular B cells,nLung
+ACTGATGTCTCCCTGA_LUNG_T06,LUNG_T06,B lymphocytes,Follicular B cells,tLung
+CGACTTCAGACTTGAA_LUNG_T08,LUNG_T08,B lymphocytes,Follicular B cells,tLung
+CATCCACAGAAACCGC_LUNG_T09,LUNG_T09,B lymphocytes,MALT B cells,tLung
+GGCCGATGTAGATTAG_LUNG_T18,LUNG_T18,B lymphocytes,Follicular B cells,tLung
+GGCGACTAGTGTTGAA_LUNG_T19,LUNG_T19,B lymphocytes,Follicular B cells,tLung
+CCAATCCTCTTATCTG_LUNG_T20,LUNG_T20,B lymphocytes,Follicular B cells,tLung
+CACAAACGTCGATTGT_LUNG_T25,LUNG_T25,B lymphocytes,Follicular B cells,tLung
+CGAACATTCTTTCCTC_LUNG_T28,LUNG_T28,B lymphocytes,MALT B cells,tLung
+CGCTATCGTTGTCGCG_LUNG_T30,LUNG_T30,B lymphocytes,MALT B cells,tLung
+GACTGCGGTAAGGATT_LUNG_T31,LUNG_T31,B lymphocytes,Plasma cells,tLung
+ACGAGGATCAGAGGTG_LUNG_T34,LUNG_T34,B lymphocytes,MALT B cells,tLung
+ATTGGTGTCTGAGGGA_NS_02,NS_02,B lymphocytes,Follicular B cells,mBrain
+CGTGTCTGTAGGCATG_NS_03,NS_03,B lymphocytes,Plasma cells,mBrain
+GTCCTCACAAGGCTCC_NS_04,NS_04,B lymphocytes,Follicular B cells,mBrain
+TTCCCAGTCGCCGTGA_NS_06,NS_06,B lymphocytes,MALT B cells,mBrain
+CATCAGACATGACGGA_NS_07,NS_07,B lymphocytes,MALT B cells,mBrain
+TGCTGCTCATGGATGG_NS_12,NS_12,B lymphocytes,Follicular B cells,mBrain
+TGTGTTTTCCTAGTGA_NS_13,NS_13,B lymphocytes,Plasma cells,mBrain
+AGCCTAACAGCTTAAC_NS_16,NS_16,B lymphocytes,MALT B cells,mBrain
+ATTACTCAGGGTGTGT_NS_17,NS_17,B lymphocytes,Follicular B cells,mBrain
+CACACAAGTGTTTGGT_NS_19,NS_19,B lymphocytes,MALT B cells,mBrain
+TGCGCAGCACCCATGG_BRONCHO_11,BRONCHO_11,B lymphocytes,Follicular B cells,mLN
+ACGGAGATCACCATAG_BRONCHO_58,BRONCHO_58,B lymphocytes,Follicular B cells,tL/B
+GTTTCTATCGTAGGTT_EBUS_06,EBUS_06,B lymphocytes,Follicular B cells,tL/B
+GAATGAACATACGCCG_EBUS_10,EBUS_10,B lymphocytes,Follicular B cells,mLN
+GCACTCTCAAGAGTCG_EBUS_12,EBUS_12,B lymphocytes,Plasma cells,mLN
+ATTGGTGGTAGCGTGA_EBUS_13,EBUS_13,B lymphocytes,Follicular B cells,mLN
+ACGTCAAAGAAGCCCA_EBUS_15,EBUS_15,B lymphocytes,Follicular B cells,mLN
+CCATTCGGTGAACCTT_EBUS_19,EBUS_19,B lymphocytes,Undetermined,mLN
+CGAACATAGGCTAGAC_EBUS_28,EBUS_28,B lymphocytes,Follicular B cells,tL/B
+AAGCCGCCAGCGTCCA_EBUS_49,EBUS_49,B lymphocytes,Follicular B cells,tL/B
+TTAGGCAGTTGAACTC_EBUS_51,EBUS_51,B lymphocytes,Follicular B cells,mLN
+CCATGTCCACGGTTTA_EFFUSION_06,EFFUSION_06,B lymphocytes,Follicular B cells,PE
+CTTACCGAGAGGTACC_EFFUSION_11,EFFUSION_11,B lymphocytes,Follicular B cells,PE
+CGATTGACACTTCTGC_EFFUSION_12,EFFUSION_12,B lymphocytes,Follicular B cells,PE
+GAAACTCCAGACGCCT_EFFUSION_13,EFFUSION_13,B lymphocytes,Follicular B cells,PE
+TTGCCGTAGCTAGGCA_EFFUSION_64,EFFUSION_64,B lymphocytes,Follicular B cells,PE
+TCAGGTACACATCTTT_LN_01,LN_01,B lymphocytes,Follicular B cells,nLN
+TCATTTGTCGTTACAG_LN_02,LN_02,B lymphocytes,Follicular B cells,nLN
+ACGCCAGTCAGTGCAT_BRONCHO_11,BRONCHO_11,Endothelial cells,Lymphatic ECs,mLN
+TTCCCAGAGAGGTAGA_BRONCHO_58,BRONCHO_58,Endothelial cells,Tumor ECs,tL/B
+ACTATCTCAATGCCAT_EBUS_06,EBUS_06,Endothelial cells,Tumor ECs,tL/B
+CAGCGACCATCTCGCT_EBUS_10,EBUS_10,Endothelial cells,Lymphatic ECs,mLN
+CGTAGCGAGGGATCTG_EBUS_28,EBUS_28,Endothelial cells,Tumor ECs,tL/B
+CACAAACAGAAGGCCT_LUNG_N01,LUNG_N01,Endothelial cells,Tip-like ECs,nLung
+CGTCCATTCGTCCAGG_LUNG_N06,LUNG_N06,Endothelial cells,Tip-like ECs,nLung
+TCTTCGGAGACTAAGT_LUNG_N08,LUNG_N08,Endothelial cells,Tip-like ECs,nLung
+TCATTTGTCCCTCAGT_LUNG_N09,LUNG_N09,Endothelial cells,Tip-like ECs,nLung
+TGATTTCGTTGAGGTG_LUNG_N18,LUNG_N18,Endothelial cells,EPCs,nLung
+TGACAACGTACCGTAT_LUNG_N19,LUNG_N19,Endothelial cells,Tip-like ECs,nLung
+AACTCAGCAGCCAATT_LUNG_N20,LUNG_N20,Endothelial cells,Stalk-like ECs,nLung
+TCTCATATCTGGCGTG_LUNG_N28,LUNG_N28,Endothelial cells,Lymphatic ECs,nLung
+CATTCGCCACGAGAGT_LUNG_N30,LUNG_N30,Endothelial cells,Lymphatic ECs,nLung
+TCTGAGACATACGCTA_LUNG_N31,LUNG_N31,Endothelial cells,Tip-like ECs,nLung
+CACTCCAGTATAGGTA_LUNG_N34,LUNG_N34,Endothelial cells,Tip-like ECs,nLung
+ACACTGATCACGACTA_LUNG_T06,LUNG_T06,Endothelial cells,Tip-like ECs,tLung
+CTCCTAGTCCTTTACA_LUNG_T08,LUNG_T08,Endothelial cells,Stalk-like ECs,tLung
+AGCTTGACAGTAGAGC_LUNG_T09,LUNG_T09,Endothelial cells,Tumor ECs,tLung
+GTGCAGCCACATTTCT_LUNG_T18,LUNG_T18,Endothelial cells,Stalk-like ECs,tLung
+GCATGTATCAGGCGAA_LUNG_T19,LUNG_T19,Endothelial cells,Tip-like ECs,tLung
+TCAACGACAGCGATCC_LUNG_T20,LUNG_T20,Endothelial cells,Tumor ECs,tLung
+AGCGTATAGGGTCTCC_LUNG_T25,LUNG_T25,Endothelial cells,Tumor ECs,tLung
+ATCACGAGTCCATCCT_LUNG_T28,LUNG_T28,Endothelial cells,Tumor ECs,tLung
+GCGAGAATCTTCGAGA_LUNG_T30,LUNG_T30,Endothelial cells,Tumor ECs,tLung
+TTTATGCAGATGCCAG_LUNG_T31,LUNG_T31,Endothelial cells,Lymphatic ECs,tLung
+AGCCTAATCACCTCGT_LUNG_T34,LUNG_T34,Endothelial cells,Tumor ECs,tLung
+CGTGAGCCATCACGTA_NS_03,NS_03,Endothelial cells,Tumor ECs,mBrain
+GATCTAGTCATAACCG_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+CCCAGTTCAGATTGCT_NS_06,NS_06,Endothelial cells,Tumor ECs,mBrain
+AAAGTAGTCCATGCTC_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+CTGCCTATCACTTCAT_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+AGCAGCCAGTTCGATC_NS_13,NS_13,Endothelial cells,Tumor ECs,mBrain
+TTGGAACGTTCGTTGA_NS_16,NS_16,Endothelial cells,Tumor ECs,mBrain
+ACGATACCAAGCGATG_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+ATCTACTAGTTCGATC_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+GTTACAGAGTTTCCTT_BRONCHO_11,BRONCHO_11,Endothelial cells,Tumor ECs,mLN
+ATTCTACAGATGTCGG_BRONCHO_58,BRONCHO_58,Endothelial cells,EPCs,tL/B
+ACTGCTCCATTGGCGC_EBUS_06,EBUS_06,Endothelial cells,Tumor ECs,tL/B
+CAGCATATCATGTCCC_EBUS_10,EBUS_10,Endothelial cells,Lymphatic ECs,mLN
+CCTCTGAAGTTAGGTA_EBUS_28,EBUS_28,Endothelial cells,Tumor ECs,tL/B
+GCCTCTAAGTATGACA_LUNG_N01,LUNG_N01,Endothelial cells,Stalk-like ECs,nLung
+ATTACTCCATGGTCAT_LUNG_N06,LUNG_N06,Endothelial cells,Stalk-like ECs,nLung
+TTCTCAATCGAACGGA_LUNG_N08,LUNG_N08,Endothelial cells,Tip-like ECs,nLung
+CGATGGCAGAGACTAT_LUNG_N09,LUNG_N09,Endothelial cells,Stalk-like ECs,nLung
+GGGTTGCCAGCGTCCA_LUNG_N18,LUNG_N18,Endothelial cells,Lymphatic ECs,nLung
+CGAACATGTTCCACTC_LUNG_N19,LUNG_N19,Endothelial cells,Stalk-like ECs,nLung
+GGAGCAACACGCGAAA_LUNG_N20,LUNG_N20,Endothelial cells,Stalk-like ECs,nLung
+AACTGGTAGATTACCC_LUNG_N28,LUNG_N28,Endothelial cells,Stalk-like ECs,nLung
+CTCTAATCAACACCTA_LUNG_N30,LUNG_N30,Endothelial cells,Tip-like ECs,nLung
+AGATTGCAGATCCCGC_LUNG_N31,LUNG_N31,Endothelial cells,Lymphatic ECs,nLung
+GTTTCTAAGTATTGGA_LUNG_N34,LUNG_N34,Endothelial cells,Stalk-like ECs,nLung
+TGCCCTACACCACGTG_LUNG_T06,LUNG_T06,Endothelial cells,Tumor ECs,tLung
+GACACGCCACCACGTG_LUNG_T08,LUNG_T08,Endothelial cells,Lymphatic ECs,tLung
+CCGGTAGTCTGCTTGC_LUNG_T09,LUNG_T09,Endothelial cells,Tumor ECs,tLung
+TGGACGCAGCCAGAAC_LUNG_T18,LUNG_T18,Endothelial cells,Tumor ECs,tLung
+CGAGCACAGTATCGAA_LUNG_T19,LUNG_T19,Endothelial cells,Stalk-like ECs,tLung
+TGGTTCCTCTTGCAAG_LUNG_T20,LUNG_T20,Endothelial cells,Tumor ECs,tLung
+TTGCCGTCAAAGCAAT_LUNG_T25,LUNG_T25,Endothelial cells,Tumor ECs,tLung
+TAGGCATGTATTACCG_LUNG_T28,LUNG_T28,Endothelial cells,Tip-like ECs,tLung
+GGCAATTAGTGGTAGC_LUNG_T30,LUNG_T30,Endothelial cells,Stalk-like ECs,tLung
+CGACTTCGTGTGACCC_LUNG_T31,LUNG_T31,Endothelial cells,Lymphatic ECs,tLung
+ATAACGCGTTATCGGT_LUNG_T34,LUNG_T34,Endothelial cells,Tumor ECs,tLung
+TGGGAAGGTTATGCGT_NS_03,NS_03,Endothelial cells,Tumor ECs,mBrain
+GGAATAATCAAGAAGT_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+CATGCCTCAAACCCAT_NS_06,NS_06,Endothelial cells,Tumor ECs,mBrain
+AGGTCATAGGGCACTA_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+TAAACCGCACAGCGTC_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+GGTGAAGGTCTCTCTG_NS_13,NS_13,Endothelial cells,Tumor ECs,mBrain
+TGAGCCGGTAAGTAGT_NS_16,NS_16,Endothelial cells,Tumor ECs,mBrain
+TGCTGCTCAGACAAAT_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+CTGAAACGTCTCCATC_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+GAGCAGACATTGAGCT_BRONCHO_11,BRONCHO_11,Endothelial cells,Tumor ECs,mLN
+GCTCTGTAGGTGCTAG_BRONCHO_58,BRONCHO_58,Endothelial cells,Tumor ECs,tL/B
+AACGTTGCAGCGTCCA_EBUS_10,EBUS_10,Endothelial cells,Lymphatic ECs,mLN
+ATCCACCAGATCACGG_EBUS_28,EBUS_28,Endothelial cells,Tumor ECs,tL/B
+ATCACGACAAGCGCTC_LUNG_N01,LUNG_N01,Endothelial cells,Tip-like ECs,nLung
+AACTCAGCAAGTAGTA_LUNG_N06,LUNG_N06,Endothelial cells,Tip-like ECs,nLung
+TGCTACCAGATGTGGC_LUNG_N08,LUNG_N08,Endothelial cells,Tip-like ECs,nLung
+TGGGAAGGTCCGTTAA_LUNG_N09,LUNG_N09,Endothelial cells,Tip-like ECs,nLung
+CTTACCGGTAGCCTAT_LUNG_N18,LUNG_N18,Endothelial cells,Stalk-like ECs,nLung
+GTGCATAGTCTCTCTG_LUNG_N19,LUNG_N19,Endothelial cells,Tip-like ECs,nLung
+GTAACGTAGGATGGAA_LUNG_N20,LUNG_N20,Endothelial cells,EPCs,nLung
+AGAATAGAGAGCCCAA_LUNG_N28,LUNG_N28,Endothelial cells,Tip-like ECs,nLung
+TCTTCGGCACGAGAGT_LUNG_N30,LUNG_N30,Endothelial cells,Lymphatic ECs,nLung
+CCTTACGTCCCATTAT_LUNG_N31,LUNG_N31,Endothelial cells,Lymphatic ECs,nLung
+CGAACATAGTTACCCA_LUNG_N34,LUNG_N34,Endothelial cells,Tip-like ECs,nLung
+CACACTCTCTCTGAGA_LUNG_T06,LUNG_T06,Endothelial cells,Tumor ECs,tLung
+CCTACCAGTACATGTC_LUNG_T08,LUNG_T08,Endothelial cells,Tumor ECs,tLung
+ACGTCAACATCACGTA_LUNG_T09,LUNG_T09,Endothelial cells,Tumor ECs,tLung
+GTAGTCATCTTGCAAG_LUNG_T18,LUNG_T18,Endothelial cells,Lymphatic ECs,tLung
+TCGGGACGTTGAACTC_LUNG_T19,LUNG_T19,Endothelial cells,Tumor ECs,tLung
+ACTTGTTAGTGTCTCA_LUNG_T25,LUNG_T25,Endothelial cells,Tumor ECs,tLung
+ACTTGTTAGATGTAAC_LUNG_T28,LUNG_T28,Endothelial cells,Tumor ECs,tLung
+AGAGCTTCAAGACACG_LUNG_T30,LUNG_T30,Endothelial cells,Tip-like ECs,tLung
+AGTGTCAGTTCACCTC_LUNG_T31,LUNG_T31,Endothelial cells,Lymphatic ECs,tLung
+GCCTCTACATCAGTAC_LUNG_T34,LUNG_T34,Endothelial cells,Tumor ECs,tLung
+AGTGGGAAGTCCGGTC_NS_03,NS_03,Endothelial cells,Tumor ECs,mBrain
+GCGACCAGTCTAGTGT_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+ATGTGTGCAGATAATG_NS_06,NS_06,Endothelial cells,Tumor ECs,mBrain
+CTACACCCATCGGAAG_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+ATTCTACAGTACGTTC_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+GGACAGAGTTACCAGT_NS_13,NS_13,Endothelial cells,Tumor ECs,mBrain
+CACACAATCGTAGGAG_NS_16,NS_16,Endothelial cells,Tumor ECs,mBrain
+ACTATCTAGACCTAGG_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+AGGTCATAGCTGTTCA_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+CTACATTTCGAGAGCA_BRONCHO_11,BRONCHO_11,Endothelial cells,Lymphatic ECs,mLN
+TTAGGACGTATGCTTG_BRONCHO_58,BRONCHO_58,Endothelial cells,Tumor ECs,tL/B
+CGCTGGAGTATGCTTG_EBUS_10,EBUS_10,Endothelial cells,Lymphatic ECs,mLN
+GGCGTGTCAGGTCCAC_EBUS_28,EBUS_28,Endothelial cells,Tumor ECs,tL/B
+GACGGCTTCCTATTCA_LUNG_N01,LUNG_N01,Endothelial cells,Tip-like ECs,nLung
+CTACGTCCAATAGAGT_LUNG_N06,LUNG_N06,Endothelial cells,Lymphatic ECs,nLung
+CCGGGATCAAGCGATG_LUNG_N08,LUNG_N08,Endothelial cells,Stalk-like ECs,nLung
+ATAACGCCAGTAAGAT_LUNG_N09,LUNG_N09,Endothelial cells,Tip-like ECs,nLung
+GACGCGTCATGCTAGT_LUNG_N18,LUNG_N18,Endothelial cells,Tip-like ECs,nLung
+TGCACCTGTACACCGC_LUNG_N19,LUNG_N19,Endothelial cells,Stalk-like ECs,nLung
+GCGCCAAGTTTGTTTC_LUNG_N20,LUNG_N20,Endothelial cells,Tip-like ECs,nLung
+GAACCTACAAGTCATC_LUNG_N28,LUNG_N28,Endothelial cells,Tip-like ECs,nLung
+CGTAGCGTCTTAACCT_LUNG_N30,LUNG_N30,Endothelial cells,Lymphatic ECs,nLung
+CTGTTTATCGGCTACG_LUNG_N31,LUNG_N31,Endothelial cells,Tip-like ECs,nLung
+CGGACACCAAATTGCC_LUNG_N34,LUNG_N34,Endothelial cells,Tip-like ECs,nLung
+CTACATTAGAATAGGG_LUNG_T06,LUNG_T06,Endothelial cells,Tumor ECs,tLung
+CGTGTAAAGTCACGCC_LUNG_T08,LUNG_T08,Endothelial cells,Tumor ECs,tLung
+CACACAAAGAGTCTGG_LUNG_T09,LUNG_T09,Endothelial cells,Tumor ECs,tLung
+TAAGAGACACTCTGTC_LUNG_T18,LUNG_T18,Endothelial cells,Tumor ECs,tLung
+TGAAAGATCTGCCAGG_LUNG_T19,LUNG_T19,Endothelial cells,Tip-like ECs,tLung
+CGTCACTTCAAAGTAG_LUNG_T25,LUNG_T25,Endothelial cells,Tumor ECs,tLung
+GACACGCAGACTAGAT_LUNG_T28,LUNG_T28,Endothelial cells,Tumor ECs,tLung
+ACTATCTTCGTTGACA_LUNG_T30,LUNG_T30,Endothelial cells,Tip-like ECs,tLung
+GAAATGACAGCGTCCA_LUNG_T31,LUNG_T31,Endothelial cells,Tip-like ECs,tLung
+TGCGTGGGTGTGAAAT_LUNG_T34,LUNG_T34,Endothelial cells,Lymphatic ECs,tLung
+AATCCAGAGCTCCTTC_NS_03,NS_03,Endothelial cells,Lymphatic ECs,mBrain
+CATCGGGCATTCGACA_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+GATCGCGGTTCAGACT_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+CCTTCCCAGTCGTACT_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+CGTGTAAGTTCGCTAA_NS_13,NS_13,Endothelial cells,Tumor ECs,mBrain
+ATTATCCGTCTTCAAG_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+CGCTTCAGTTTGTTTC_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+GCACATAGTGGCCCTA_BRONCHO_58,BRONCHO_58,Endothelial cells,Tumor ECs,tL/B
+TCAGCTCTCCAAGCCG_LUNG_N01,LUNG_N01,Endothelial cells,Tip-like ECs,nLung
+CTAGTGATCACGACTA_LUNG_N06,LUNG_N06,Endothelial cells,Tip-like ECs,nLung
+TGCCCATAGTACGATA_LUNG_N08,LUNG_N08,Endothelial cells,Tip-like ECs,nLung
+CGTGAGCCAATAGCGG_LUNG_N09,LUNG_N09,Endothelial cells,Stalk-like ECs,nLung
+CCTACCACAATGGAGC_LUNG_N18,LUNG_N18,Endothelial cells,Lymphatic ECs,nLung
+AGGGTGACATGCCTTC_LUNG_N19,LUNG_N19,Endothelial cells,Tip-like ECs,nLung
+TGGGCGTTCCCAAGTA_LUNG_N20,LUNG_N20,Endothelial cells,Stalk-like ECs,nLung
+CGATGGCCAATCACAC_LUNG_N28,LUNG_N28,Endothelial cells,Tip-like ECs,nLung
+ATCCGAACAGATGGCA_LUNG_N30,LUNG_N30,Endothelial cells,Lymphatic ECs,nLung
+TGACGGCCAAGTACCT_LUNG_N31,LUNG_N31,Endothelial cells,Tip-like ECs,nLung
+CACACCTTCCTTGCCA_LUNG_N34,LUNG_N34,Endothelial cells,Tip-like ECs,nLung
+CTAACTTAGCTAGTGG_LUNG_T06,LUNG_T06,Endothelial cells,Tumor ECs,tLung
+ACTGTCCCATCAGTAC_LUNG_T08,LUNG_T08,Endothelial cells,Tumor ECs,tLung
+GGCAATTAGTTCGATC_LUNG_T09,LUNG_T09,Endothelial cells,Tumor ECs,tLung
+CCTTACGAGATGTTAG_LUNG_T18,LUNG_T18,Endothelial cells,Tumor ECs,tLung
+GTTAAGCGTCTCATCC_LUNG_T19,LUNG_T19,Endothelial cells,Tip-like ECs,tLung
+GTATCTTCAATAACGA_LUNG_T25,LUNG_T25,Endothelial cells,Tumor ECs,tLung
+GTCACGGAGGAGTACC_LUNG_T28,LUNG_T28,Endothelial cells,Tumor ECs,tLung
+ATCATCTGTAAGGGCT_LUNG_T30,LUNG_T30,Endothelial cells,Stalk-like ECs,tLung
+GGGTTGCGTTTGTGTG_LUNG_T31,LUNG_T31,Endothelial cells,Lymphatic ECs,tLung
+ACTGTCCAGCGATAGC_LUNG_T34,LUNG_T34,Endothelial cells,Tumor ECs,tLung
+CTAATGGGTGCAACTT_NS_03,NS_03,Endothelial cells,Tumor ECs,mBrain
+GGAGCAAAGAGGACGG_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+ACATCAGTCAAAGACA_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+AACGTTGGTCCCTACT_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+GTTCATTAGCGTTCCG_NS_13,NS_13,Endothelial cells,Tumor ECs,mBrain
+GCACTCTAGAGTAAGG_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+GTAACTGGTCTTGTCC_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+GCTCCTAGTTCGGGCT_BRONCHO_58,BRONCHO_58,Endothelial cells,Tumor ECs,tL/B
+CGATTGAAGGACATTA_LUNG_N01,LUNG_N01,Endothelial cells,Tip-like ECs,nLung
+CACACAAGTTATCCGA_LUNG_N06,LUNG_N06,Endothelial cells,Tip-like ECs,nLung
+GAACCTAGTGCAACGA_LUNG_N08,LUNG_N08,Endothelial cells,Tip-like ECs,nLung
+CCTAGCTCAATCGGTT_LUNG_N09,LUNG_N09,Endothelial cells,Tip-like ECs,nLung
+CGATGTATCGTGGTCG_LUNG_N18,LUNG_N18,Endothelial cells,Stalk-like ECs,nLung
+GATCTAGCACTTCGAA_LUNG_N19,LUNG_N19,Endothelial cells,EPCs,nLung
+GAAGCAGAGGAGCGTT_LUNG_N20,LUNG_N20,Endothelial cells,Tip-like ECs,nLung
+TGAGGGATCAGAGCTT_LUNG_N28,LUNG_N28,Endothelial cells,Lymphatic ECs,nLung
+CACACCTCAGCGTAAG_LUNG_N30,LUNG_N30,Endothelial cells,Lymphatic ECs,nLung
+GACTAACTCTTCATGT_LUNG_N31,LUNG_N31,Endothelial cells,Stalk-like ECs,nLung
+ACACCCTCATCACGAT_LUNG_N34,LUNG_N34,Endothelial cells,Stalk-like ECs,nLung
+TGACTTTCAGGTTTCA_LUNG_T06,LUNG_T06,Endothelial cells,Tumor ECs,tLung
+CCGGTAGTCACTGGGC_LUNG_T08,LUNG_T08,Endothelial cells,Tumor ECs,tLung
+GCACATAGTGTTTGTG_LUNG_T09,LUNG_T09,Endothelial cells,Tumor ECs,tLung
+AGTAGTCAGAAGATTC_LUNG_T18,LUNG_T18,Endothelial cells,Tumor ECs,tLung
+GACGCGTAGATGGCGT_LUNG_T19,LUNG_T19,Endothelial cells,Tip-like ECs,tLung
+CATCAGAGTCGCATCG_LUNG_T25,LUNG_T25,Endothelial cells,Tumor ECs,tLung
+CAAGGCCTCCTCTAGC_LUNG_T28,LUNG_T28,Endothelial cells,Tumor ECs,tLung
+CGTCTACCACATGTGT_LUNG_T30,LUNG_T30,Endothelial cells,Stalk-like ECs,tLung
+CTGCCTACACTAAGTC_LUNG_T31,LUNG_T31,Endothelial cells,Lymphatic ECs,tLung
+CCTTCGATCATACGGT_LUNG_T34,LUNG_T34,Endothelial cells,Lymphatic ECs,tLung
+CACCTTGCACATCCAA_NS_03,NS_03,Endothelial cells,Tumor ECs,mBrain
+CCTTCGAAGGCCGAAT_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+TGCCCTAGTTGGGACA_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+ACTGTCCAGACTTGAA_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+AAAGTAGCAGTATAAG_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+GGTGAAGTCCGTCAAA_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+CTACCCAAGATGTAAC_BRONCHO_58,BRONCHO_58,Endothelial cells,Lymphatic ECs,tL/B
+CGCTATCCACATCCAA_LUNG_N01,LUNG_N01,Endothelial cells,Stalk-like ECs,nLung
+TTCTCCTAGGTTACCT_LUNG_N06,LUNG_N06,Endothelial cells,Tip-like ECs,nLung
+CTCTAATCAGCCAGAA_LUNG_N08,LUNG_N08,Endothelial cells,Stalk-like ECs,nLung
+CAGTAACAGGGTCGAT_LUNG_N09,LUNG_N09,Endothelial cells,Tip-like ECs,nLung
+AGCGTCGTCGGCGCTA_LUNG_N18,LUNG_N18,Endothelial cells,Lymphatic ECs,nLung
+ACCTTTATCGCGCCAA_LUNG_N19,LUNG_N19,Endothelial cells,Tip-like ECs,nLung
+CAACCTCCAGCTGTGC_LUNG_N20,LUNG_N20,Endothelial cells,Tumor ECs,nLung
+CCTTCCCTCCTTCAAT_LUNG_N28,LUNG_N28,Endothelial cells,Lymphatic ECs,nLung
+TGCGGGTCAAACAACA_LUNG_N30,LUNG_N30,Endothelial cells,Stalk-like ECs,nLung
+TTTGGTTGTGGCCCTA_LUNG_N31,LUNG_N31,Endothelial cells,Tip-like ECs,nLung
+CACACCTGTGCAGTAG_LUNG_N34,LUNG_N34,Endothelial cells,Tip-like ECs,nLung
+GCTGCTTGTTGGGACA_LUNG_T06,LUNG_T06,Endothelial cells,Tip-like ECs,tLung
+GTTCATTCACGACGAA_LUNG_T08,LUNG_T08,Endothelial cells,Lymphatic ECs,tLung
+CTACCCAAGGGTTTCT_LUNG_T09,LUNG_T09,Endothelial cells,Tumor ECs,tLung
+AGCCTAAGTGAGCGAT_LUNG_T18,LUNG_T18,Endothelial cells,Tumor ECs,tLung
+CTCTGGTCACAGACAG_LUNG_T19,LUNG_T19,Endothelial cells,Tip-like ECs,tLung
+TTGGAACAGAGTAAGG_LUNG_T25,LUNG_T25,Endothelial cells,Tumor ECs,tLung
+TCATTTGTCAACTCTT_LUNG_T28,LUNG_T28,Endothelial cells,Tip-like ECs,tLung
+GTGCAGCGTTGTCGCG_LUNG_T30,LUNG_T30,Endothelial cells,Stalk-like ECs,tLung
+CCACGGAGTAGTACCT_LUNG_T31,LUNG_T31,Endothelial cells,EPCs,tLung
+TAGGCATAGTTTAGGA_LUNG_T34,LUNG_T34,Endothelial cells,Tumor ECs,tLung
+TCAGCTCTCCTGTACC_NS_03,NS_03,Endothelial cells,Tumor ECs,mBrain
+CCTAGCTAGGCGACAT_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+CGACCTTCAGGTCTCG_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+TGGCTGGTCCACGACG_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+TTGCGTCTCGAATGGG_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+GCTTGAACACTGCCAG_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+TTCTCAAGTGGCAAAC_BRONCHO_58,BRONCHO_58,Endothelial cells,Tumor ECs,tL/B
+ACCTTTATCCGCAAGC_LUNG_N01,LUNG_N01,Endothelial cells,Stalk-like ECs,nLung
+GACTACACAAACCTAC_LUNG_N06,LUNG_N06,Endothelial cells,Lymphatic ECs,nLung
+TCATTTGGTACCCAAT_LUNG_N08,LUNG_N08,Endothelial cells,Stalk-like ECs,nLung
+TGTATTCAGGCAGGTT_LUNG_N09,LUNG_N09,Endothelial cells,Stalk-like ECs,nLung
+TGCTACCAGATATGGT_LUNG_N18,LUNG_N18,Endothelial cells,Stalk-like ECs,nLung
+AGTCTTTCAGCAGTTT_LUNG_N19,LUNG_N19,Endothelial cells,Tip-like ECs,nLung
+GGGACCTCAAGCGCTC_LUNG_N20,LUNG_N20,Endothelial cells,Stalk-like ECs,nLung
+TGGTTCCTCGGACAAG_LUNG_N28,LUNG_N28,Endothelial cells,Tip-like ECs,nLung
+CTACCCATCAATAAGG_LUNG_N30,LUNG_N30,Endothelial cells,Tip-like ECs,nLung
+TAGTGGTAGGCTCAGA_LUNG_N31,LUNG_N31,Endothelial cells,Lymphatic ECs,nLung
+CGTCTACGTGCACTTA_LUNG_N34,LUNG_N34,Endothelial cells,Lymphatic ECs,nLung
+CGTAGCGGTGCTAGCC_LUNG_T06,LUNG_T06,Endothelial cells,Tumor ECs,tLung
+CTCAGAAGTTGGACCC_LUNG_T08,LUNG_T08,Endothelial cells,Lymphatic ECs,tLung
+ATCATGGTCTAACTCT_LUNG_T09,LUNG_T09,Endothelial cells,Tip-like ECs,tLung
+AGACGTTAGAGCCCAA_LUNG_T18,LUNG_T18,Endothelial cells,Tumor ECs,tLung
+TTCGAAGCAATGAAAC_LUNG_T19,LUNG_T19,Endothelial cells,Tip-like ECs,tLung
+GCCAAATAGCGTCAAG_LUNG_T25,LUNG_T25,Endothelial cells,Tip-like ECs,tLung
+CTAGAGTGTCCAGTAT_LUNG_T28,LUNG_T28,Endothelial cells,Lymphatic ECs,tLung
+GACGTGCGTTTCCACC_LUNG_T30,LUNG_T30,Endothelial cells,Stalk-like ECs,tLung
+ATGGGAGAGTAGCCGA_LUNG_T31,LUNG_T31,Endothelial cells,Lymphatic ECs,tLung
+CAGCAGCGTGACGGTA_LUNG_T34,LUNG_T34,Endothelial cells,Stalk-like ECs,tLung
+GTCAAGTCATCCGGGT_NS_04,NS_04,Endothelial cells,Tumor ECs,mBrain
+TAGCCGGCAGCTCCGA_NS_07,NS_07,Endothelial cells,Tumor ECs,mBrain
+CTGGTCTTCAGGTTCA_NS_12,NS_12,Endothelial cells,Tumor ECs,mBrain
+CCACCTAGTGGCCCTA_NS_17,NS_17,Endothelial cells,Tumor ECs,mBrain
+TGCCCTAGTCCATCCT_NS_19,NS_19,Endothelial cells,Tumor ECs,mBrain
+GCGGGTTCACCAGTTA_BRONCHO_11,BRONCHO_11,Epithelial cells,Malignant cells,mLN
+CGGCTAGTCATCGATG_BRONCHO_58,BRONCHO_58,Epithelial cells,Malignant cells,tL/B
+GAGGTGAAGTCGTTTG_EBUS_06,EBUS_06,Epithelial cells,Malignant cells,tL/B
+GGGACCTAGATCGATA_EBUS_10,EBUS_10,Epithelial cells,Malignant cells,mLN
+TACGGGCAGTAGGTGC_EBUS_12,EBUS_12,Epithelial cells,Malignant cells,mLN
+CATATGGGTTCCTCCA_EBUS_13,EBUS_13,Epithelial cells,Malignant cells,mLN
+CCTTCCCCAGCTGTAT_EBUS_15,EBUS_15,Epithelial cells,Malignant cells,mLN
+GAACCTACATGCCCGA_EBUS_19,EBUS_19,Epithelial cells,Malignant cells,mLN
+TATCTCATCTTCCTTC_EBUS_28,EBUS_28,Epithelial cells,Malignant cells,tL/B
+GCATGATTCATTCACT_EBUS_49,EBUS_49,Epithelial cells,Malignant cells,tL/B
+CGTCAGGAGTCCGTAT_EBUS_51,EBUS_51,Epithelial cells,Malignant cells,mLN
+CGTGTCTCATGCTGGC_EFFUSION_06,EFFUSION_06,Epithelial cells,,PE
+GTCGGGTGTATAATGG_EFFUSION_11,EFFUSION_11,Epithelial cells,,PE
+AACCGCGAGCCAGTTT_EFFUSION_12,EFFUSION_12,Epithelial cells,,PE
+CCGGGATCACTATCTT_EFFUSION_13,EFFUSION_13,Epithelial cells,,PE
+CTAACTTCATATACGC_EFFUSION_64,EFFUSION_64,Epithelial cells,,PE
+CTTACCGAGAAACGAG_LUNG_N01,LUNG_N01,Epithelial cells,AT2,nLung
+GTCACAAAGAATGTGT_LUNG_N06,LUNG_N06,Epithelial cells,Ciliated,nLung
+TTGAACGGTCTGATTG_LUNG_N08,LUNG_N08,Epithelial cells,Ciliated,nLung
+GTAGTCATCCGGCACA_LUNG_N09,LUNG_N09,Epithelial cells,AT2,nLung
+GATGAAATCACGAAGG_LUNG_N18,LUNG_N18,Epithelial cells,Ciliated,nLung
+CCTTCCCTCTTGAGGT_LUNG_N19,LUNG_N19,Epithelial cells,Ciliated,nLung
+CGTCCATCACTTGGAT_LUNG_N20,LUNG_N20,Epithelial cells,AT2,nLung
+GATGAAATCCAAAGTC_LUNG_N28,LUNG_N28,Epithelial cells,AT2,nLung
+TATCTCAGTATAAACG_LUNG_N30,LUNG_N30,Epithelial cells,Club,nLung
+GGACATTCACATCCGG_LUNG_N31,LUNG_N31,Epithelial cells,AT2,nLung
+ACTGAGTCAAACTGTC_LUNG_N34,LUNG_N34,Epithelial cells,AT2,nLung
+CTAACTTGTTAGGGTG_LUNG_T06,LUNG_T06,Epithelial cells,tS1,tLung
+CTACACCTCTTCGAGA_LUNG_T08,LUNG_T08,Epithelial cells,tS1,tLung
+TGGGCGTTCTAGAGTC_LUNG_T09,LUNG_T09,Epithelial cells,,tLung
+CGGACGTCAGGTGCCT_LUNG_T18,LUNG_T18,Epithelial cells,tS2,tLung
+TGACAACTCCAAACTG_LUNG_T19,LUNG_T19,Epithelial cells,,tLung
+CGAGCCAGTGCAGGTA_LUNG_T20,LUNG_T20,Epithelial cells,tS2,tLung
+CTAGAGTAGCTCCTTC_LUNG_T25,LUNG_T25,Epithelial cells,tS1,tLung
+CACAAACCACGGTTTA_LUNG_T28,LUNG_T28,Epithelial cells,,tLung
+TAGGCATGTGGGTCAA_LUNG_T30,LUNG_T30,Epithelial cells,tS1,tLung
+TCGTACCTCTGTACGA_LUNG_T31,LUNG_T31,Epithelial cells,tS1,tLung
+TACCTATGTTTGGGCC_LUNG_T34,LUNG_T34,Epithelial cells,tS1,tLung
+TACCTTAAGTAGCCGA_NS_02,NS_02,Epithelial cells,Malignant cells,mBrain
+ATTGGACGTTCCGGCA_NS_03,NS_03,Epithelial cells,Malignant cells,mBrain
+GACAGAGGTCTCACCT_NS_04,NS_04,Epithelial cells,Malignant cells,mBrain
+GTCCTCAAGTACGTTC_NS_06,NS_06,Epithelial cells,Malignant cells,mBrain
+GACCTGGGTCTTTCAT_NS_07,NS_07,Epithelial cells,Malignant cells,mBrain
+TCACAAGCAATAACGA_NS_12,NS_12,Epithelial cells,Malignant cells,mBrain
+GGATTACGTACCTACA_NS_13,NS_13,Epithelial cells,Malignant cells,mBrain
+GTTTCTAGTCATACTG_NS_16,NS_16,Epithelial cells,Malignant cells,mBrain
+AAGGAGCTCTTTACGT_NS_17,NS_17,Epithelial cells,Malignant cells,mBrain
+TGTTCCGCATTTGCCC_NS_19,NS_19,Epithelial cells,Malignant cells,mBrain
+GCGCAGTGTCTCAACA_BRONCHO_11,BRONCHO_11,Epithelial cells,Malignant cells,mLN
+GAATAAGTCTGGAGCC_BRONCHO_58,BRONCHO_58,Epithelial cells,Malignant cells,tL/B
+ACGCCGAGTTAAGACA_EBUS_06,EBUS_06,Epithelial cells,Malignant cells,tL/B
+ATCGAGTCAATGTTGC_EBUS_10,EBUS_10,Epithelial cells,Malignant cells,mLN
+ACCGTAACATCTGGTA_EBUS_12,EBUS_12,Epithelial cells,Malignant cells,mLN
+TTTACTGCATGTTCCC_EBUS_13,EBUS_13,Epithelial cells,Malignant cells,mLN
+ACTGAGTCAGCGTTCG_EBUS_15,EBUS_15,Epithelial cells,Malignant cells,mLN
+CATCGAATCTATCGCC_EBUS_19,EBUS_19,Epithelial cells,Malignant cells,mLN
+CACACAAGTCTCAACA_EBUS_28,EBUS_28,Epithelial cells,Malignant cells,tL/B
+TGCCAAAGTATTCTCT_EBUS_49,EBUS_49,Epithelial cells,Malignant cells,tL/B
+CAAGTTGAGAGGGCTT_EBUS_51,EBUS_51,Epithelial cells,Malignant cells,mLN
+CAACCTCGTTCGTCTC_EFFUSION_06,EFFUSION_06,Epithelial cells,,PE
+CGCGTTTCAGCCTTTC_EFFUSION_11,EFFUSION_11,Epithelial cells,,PE
+CATATTCTCTCCCTGA_EFFUSION_12,EFFUSION_12,Epithelial cells,,PE
+CCTTTCTAGACTGTAA_EFFUSION_13,EFFUSION_13,Epithelial cells,,PE
+CGCTTCACATATACCG_EFFUSION_64,EFFUSION_64,Epithelial cells,,PE
+GGGTTGCGTCTTCAAG_LUNG_N01,LUNG_N01,Epithelial cells,AT2,nLung
+AGTGTCAAGAAACGCC_LUNG_N06,LUNG_N06,Epithelial cells,AT2,nLung
+GACCAATGTCTCTTAT_LUNG_N08,LUNG_N08,Epithelial cells,Ciliated,nLung
+CGAGCACAGCGTCAAG_LUNG_N09,LUNG_N09,Epithelial cells,Club,nLung
+GGGTCTGTCGTTGACA_LUNG_N18,LUNG_N18,Epithelial cells,AT1,nLung
+TTCTCAACATTTGCTT_LUNG_N19,LUNG_N19,Epithelial cells,AT2,nLung
+ACGATACAGGCAAAGA_LUNG_N20,LUNG_N20,Epithelial cells,AT2,nLung
+CCCAATCCACTGTCGG_LUNG_N28,LUNG_N28,Epithelial cells,AT2,nLung
+AGCATACGTTAAGACA_LUNG_N30,LUNG_N30,Epithelial cells,Club,nLung
+ATAACGCGTTTGTGTG_LUNG_N31,LUNG_N31,Epithelial cells,AT2,nLung
+TCTGAGACAGTAGAGC_LUNG_N34,LUNG_N34,Epithelial cells,AT2,nLung
+GCCAAATCATTATCTC_LUNG_T06,LUNG_T06,Epithelial cells,,tLung
+CCGGTAGCATTCCTCG_LUNG_T08,LUNG_T08,Epithelial cells,tS2,tLung
+CTCTAATAGAATTGTG_LUNG_T09,LUNG_T09,Epithelial cells,,tLung
+GTGTTAGAGTGCCAGA_LUNG_T18,LUNG_T18,Epithelial cells,,tLung
+CTAGTGATCTTTAGGG_LUNG_T19,LUNG_T19,Epithelial cells,,tLung
+CTAGCCTCATACTCTT_LUNG_T20,LUNG_T20,Epithelial cells,,tLung
+ATTCTACAGCTGAAAT_LUNG_T25,LUNG_T25,Epithelial cells,tS1,tLung
+CTCGGGAGTAAGTGTA_LUNG_T28,LUNG_T28,Epithelial cells,tS2,tLung
+GCTTCCAAGGGTCGAT_LUNG_T30,LUNG_T30,Epithelial cells,tS1,tLung
+TAGACCAGTTCCCTTG_LUNG_T31,LUNG_T31,Epithelial cells,tS2,tLung
+TTGTAGGGTACCCAAT_LUNG_T34,LUNG_T34,Epithelial cells,tS1,tLung
+AGGGAGTTCCGCTGTT_NS_02,NS_02,Epithelial cells,Malignant cells,mBrain
+ACTGATGAGACCTAGG_NS_03,NS_03,Epithelial cells,Malignant cells,mBrain
+GGCTCGACACATTAGC_NS_04,NS_04,Epithelial cells,Malignant cells,mBrain
+CTGAAACTCTCGTATT_NS_06,NS_06,Epithelial cells,Malignant cells,mBrain
+TTATGCTTCCCAGGTG_NS_07,NS_07,Epithelial cells,Malignant cells,mBrain
+CACCAGGTCAACACAC_NS_12,NS_12,Epithelial cells,Malignant cells,mBrain
+CTCAGAAGTATCAGTC_NS_13,NS_13,Epithelial cells,Malignant cells,mBrain
+CTCCTAGCATTCGACA_NS_16,NS_16,Epithelial cells,Malignant cells,mBrain
+GCTGCGATCACGCGGT_NS_17,NS_17,Epithelial cells,Malignant cells,mBrain
+CTCGAAACACGAAATA_NS_19,NS_19,Epithelial cells,Malignant cells,mBrain
+ACTGATGGTTGGTGGA_BRONCHO_11,BRONCHO_11,Epithelial cells,Malignant cells,mLN
+GAAACTCTCCGCATCT_BRONCHO_58,BRONCHO_58,Epithelial cells,Malignant cells,tL/B
+ACAGCCGAGTGAACGC_EBUS_06,EBUS_06,Epithelial cells,Malignant cells,tL/B
+CCACTACAGTCATCCA_EBUS_10,EBUS_10,Epithelial cells,Malignant cells,mLN
+CTCAGAAAGCGTAATA_EBUS_12,EBUS_12,Epithelial cells,Malignant cells,mLN
+TAAGAGAAGTGCAAGC_EBUS_13,EBUS_13,Epithelial cells,Malignant cells,mLN
+CAAGTTGAGCGTAATA_EBUS_15,EBUS_15,Epithelial cells,Malignant cells,mLN
+GACCTGGGTCTCACCT_EBUS_19,EBUS_19,Epithelial cells,Malignant cells,mLN
+CACAGGCCATGGTCTA_EBUS_28,EBUS_28,Epithelial cells,Malignant cells,tL/B
+GTCTCGTCAACGATGG_EBUS_49,EBUS_49,Epithelial cells,Malignant cells,tL/B
+GGTATTGGTGAGCGAT_EBUS_51,EBUS_51,Epithelial cells,Malignant cells,mLN
+CTAGCCTGTTGCGCAC_EFFUSION_06,EFFUSION_06,Epithelial cells,,PE
+GGGTTGCAGCAGATCG_EFFUSION_11,EFFUSION_11,Epithelial cells,,PE
+CGTTCTGGTTCGAATC_EFFUSION_12,EFFUSION_12,Epithelial cells,,PE
+CTCACACTCAGCGATT_EFFUSION_13,EFFUSION_13,Epithelial cells,,PE
+GTACGTAGTTTCCACC_EFFUSION_64,EFFUSION_64,Epithelial cells,,PE
+AGCGGTCGTAGCTTGT_LUNG_N01,LUNG_N01,Epithelial cells,AT2,nLung
+CGGCTAGCACACGCTG_LUNG_N06,LUNG_N06,Epithelial cells,Club,nLung
+CAGCTGGAGCGAGAAA_LUNG_N08,LUNG_N08,Epithelial cells,Club,nLung
+TCGCGTTTCACAATGC_LUNG_N09,LUNG_N09,Epithelial cells,AT2,nLung
+CAGCTGGGTAAAGGAG_LUNG_N18,LUNG_N18,Epithelial cells,AT2,nLung
+TACTTGTGTCAAGCGA_LUNG_N19,LUNG_N19,Epithelial cells,AT2,nLung
+GTACTCCAGGTGCTAG_LUNG_N20,LUNG_N20,Epithelial cells,Club,nLung
+CCGTACTCATCTATGG_LUNG_N28,LUNG_N28,Epithelial cells,AT2,nLung
+CTAAGACGTGCGGTAA_LUNG_N30,LUNG_N30,Epithelial cells,AT2,nLung
+ACTTACTCATTGAGCT_LUNG_N31,LUNG_N31,Epithelial cells,Ciliated,nLung
+GACGGCTAGGTCATCT_LUNG_N34,LUNG_N34,Epithelial cells,AT2,nLung
+TTAACTCGTGTCTGAT_LUNG_T06,LUNG_T06,Epithelial cells,tS1,tLung
+CATCCACAGAGCCCAA_LUNG_T08,LUNG_T08,Epithelial cells,tS1,tLung
+GAACCTAGTTATCGGT_LUNG_T09,LUNG_T09,Epithelial cells,,tLung
+GGACATTCATTAACCG_LUNG_T18,LUNG_T18,Epithelial cells,tS2,tLung
+AGGCCACAGTGAACAT_LUNG_T19,LUNG_T19,Epithelial cells,tS1,tLung
+CTAAGACAGTGGAGAA_LUNG_T20,LUNG_T20,Epithelial cells,tS2,tLung
+CTAGTGACAATTGCTG_LUNG_T25,LUNG_T25,Epithelial cells,tS1,tLung
+CACATTTCACCACGTG_LUNG_T28,LUNG_T28,Epithelial cells,tS2,tLung
+ATTACTCCATAAAGGT_LUNG_T30,LUNG_T30,Epithelial cells,tS1,tLung
+CGGACTGAGCAGCCTC_LUNG_T31,LUNG_T31,Epithelial cells,,tLung
+TAGTGGTAGATACACA_LUNG_T34,LUNG_T34,Epithelial cells,tS1,tLung
+TGCTACCTCTACTCAT_NS_02,NS_02,Epithelial cells,Malignant cells,mBrain
+ACGTCAAAGGTGCACA_NS_03,NS_03,Epithelial cells,Malignant cells,mBrain
+AGGTCATCACGGACAA_NS_04,NS_04,Epithelial cells,Malignant cells,mBrain
+GACGCGTGTTAGGGTG_NS_06,NS_06,Epithelial cells,Malignant cells,mBrain
+TCCACACAGACCTAGG_NS_07,NS_07,Epithelial cells,Malignant cells,mBrain
+GAACATCTCGAACTGT_NS_12,NS_12,Epithelial cells,Malignant cells,mBrain
+GGGAGATTCGTGGGAA_NS_13,NS_13,Epithelial cells,Malignant cells,mBrain
+GTGTGCGCAGCCTGTG_NS_16,NS_16,Epithelial cells,Malignant cells,mBrain
+AGTGAGGTCCGCAAGC_NS_17,NS_17,Epithelial cells,Malignant cells,mBrain
+TACTCATAGACCTAGG_NS_19,NS_19,Epithelial cells,Malignant cells,mBrain
+AATCCAGGTTCGCTAA_BRONCHO_11,BRONCHO_11,Epithelial cells,Malignant cells,mLN
+GGACAAGAGACACTAA_BRONCHO_58,BRONCHO_58,Epithelial cells,Malignant cells,tL/B
+GTTACAGTCCAGGGCT_EBUS_06,EBUS_06,Epithelial cells,Malignant cells,tL/B
+CCGTTCATCTCTAGGA_EBUS_10,EBUS_10,Epithelial cells,Malignant cells,mLN
+CCCATACTCGCTTGTC_EBUS_12,EBUS_12,Epithelial cells,Malignant cells,mLN
+TGGCCAGCAGTGGAGT_EBUS_13,EBUS_13,Epithelial cells,Malignant cells,mLN
+ACGAGGACAAGAAAGG_EBUS_15,EBUS_15,Epithelial cells,,mLN
+AGGTCCGTCTCTGTCG_EBUS_19,EBUS_19,Epithelial cells,Malignant cells,mLN
+GGACAAGCAAACCCAT_EBUS_28,EBUS_28,Epithelial cells,Malignant cells,tL/B
+GGGATGATCCCTAATT_EBUS_49,EBUS_49,Epithelial cells,Malignant cells,tL/B
+GCGGGTTCACGACGAA_EBUS_51,EBUS_51,Epithelial cells,Malignant cells,mLN
+ACTGAGTCAGAAGCAC_EFFUSION_06,EFFUSION_06,Epithelial cells,,PE
+ATAAGAGAGTGGTAAT_EFFUSION_11,EFFUSION_11,Epithelial cells,,PE
+GAAGCAGTCATCGATG_EFFUSION_12,EFFUSION_12,Epithelial cells,,PE
+TCAGCTCTCCTAAGTG_EFFUSION_13,EFFUSION_13,Epithelial cells,,PE
+AGTGGGACAGTAGAGC_EFFUSION_64,EFFUSION_64,Epithelial cells,,PE
+ACACCGGGTTACGTCA_LUNG_N01,LUNG_N01,Epithelial cells,AT2,nLung
+GCTGCGAAGAGCCCAA_LUNG_N06,LUNG_N06,Epithelial cells,Club,nLung
+TACGGTAAGATGTGTA_LUNG_N08,LUNG_N08,Epithelial cells,AT2,nLung
+CAGATCAGTCACTTCC_LUNG_N09,LUNG_N09,Epithelial cells,AT2,nLung
+CTCGAGGGTGCAACGA_LUNG_N18,LUNG_N18,Epithelial cells,AT2,nLung
+AGGGTGAGTACGCACC_LUNG_N19,LUNG_N19,Epithelial cells,AT2,nLung
+AGCTCTCCACCTGGTG_LUNG_N20,LUNG_N20,Epithelial cells,AT2,nLung
+TCGGGACTCGCGTTTC_LUNG_N28,LUNG_N28,Epithelial cells,AT2,nLung
+GCCAAATTCCTTGGTC_LUNG_N30,LUNG_N30,Epithelial cells,AT2,nLung
+CGCGTTTCAGCATACT_LUNG_N31,LUNG_N31,Epithelial cells,AT2,nLung
+AACACGTTCACTCCTG_LUNG_N34,LUNG_N34,Epithelial cells,Ciliated,nLung
+TCGCGTTGTCAAGCGA_LUNG_T06,LUNG_T06,Epithelial cells,tS1,tLung
+TTCTCCTTCTTCCTTC_LUNG_T08,LUNG_T08,Epithelial cells,tS1,tLung
+GGGACCTCAAAGGCGT_LUNG_T09,LUNG_T09,Epithelial cells,,tLung
+CATATTCTCATGCATG_LUNG_T18,LUNG_T18,Epithelial cells,tS2,tLung
+ATCGAGTCAGGCGATA_LUNG_T19,LUNG_T19,Epithelial cells,tS1,tLung
+AGAATAGCAGTCCTTC_LUNG_T20,LUNG_T20,Epithelial cells,tS2,tLung
+ACTATCTCAAGCTGGA_LUNG_T25,LUNG_T25,Epithelial cells,tS1,tLung
+GTCACGGCATAACCTG_LUNG_T28,LUNG_T28,Epithelial cells,,tLung
+AGCCTAAAGTGCGATG_LUNG_T30,LUNG_T30,Epithelial cells,tS1,tLung
+TCAGCAATCGTCCGTT_LUNG_T31,LUNG_T31,Epithelial cells,tS2,tLung
+GCATGATTCGCTGATA_LUNG_T34,LUNG_T34,Epithelial cells,tS1,tLung
+TAGACCACATGCTAGT_NS_02,NS_02,Epithelial cells,Malignant cells,mBrain
+CACCACTTCCTTGCCA_NS_03,NS_03,Epithelial cells,Malignant cells,mBrain
+CAGAGAGAGGGAACGG_NS_04,NS_04,Epithelial cells,Malignant cells,mBrain
+CAGCTGGTCATCGCTC_NS_06,NS_06,Epithelial cells,Malignant cells,mBrain
+GGCTGGTGTAGCGCAA_NS_07,NS_07,Epithelial cells,Malignant cells,mBrain
+CGCTATCGTGGGTCAA_NS_12,NS_12,Epithelial cells,Malignant cells,mBrain
+AACACGTCATGGTAGG_NS_13,NS_13,Epithelial cells,Malignant cells,mBrain
+ATTGGTGCAAGCCCAC_NS_16,NS_16,Epithelial cells,Malignant cells,mBrain
+CCCAATCAGATCGATA_NS_17,NS_17,Epithelial cells,Malignant cells,mBrain
+AACGTTGCAAGTAGTA_NS_19,NS_19,Epithelial cells,Malignant cells,mBrain
+GTTAAGCAGATGTTAG_BRONCHO_11,BRONCHO_11,Epithelial cells,Malignant cells,mLN
+ACGGAGATCGTCCGTT_BRONCHO_58,BRONCHO_58,Epithelial cells,Malignant cells,tL/B
+GGATGTTCAAGAGGCT_EBUS_06,EBUS_06,Epithelial cells,Malignant cells,tL/B
+CCTTACGAGGTGCTAG_EBUS_10,EBUS_10,Epithelial cells,,mLN
+ATCGAGTCAGGGAGAG_EBUS_12,EBUS_12,Epithelial cells,Malignant cells,mLN
+GGCAATTAGGCATTGG_EBUS_13,EBUS_13,Epithelial cells,Malignant cells,mLN
+TAGGCATGTGACTACT_EBUS_15,EBUS_15,Epithelial cells,Malignant cells,mLN
+CGGTTAAGTACGCACC_EBUS_19,EBUS_19,Epithelial cells,Malignant cells,mLN
+AAGGTTCCAGCGTCCA_EBUS_28,EBUS_28,Epithelial cells,Malignant cells,tL/B
+TGGTTCCCAGGATTGG_EBUS_49,EBUS_49,Epithelial cells,Malignant cells,tL/B
+TCAGGATCAGTATAAG_EBUS_51,EBUS_51,Epithelial cells,Malignant cells,mLN
+CGAACATAGACATAAC_EFFUSION_06,EFFUSION_06,Epithelial cells,,PE
+CTACGTCTCTTTAGGG_EFFUSION_11,EFFUSION_11,Epithelial cells,,PE
+AAGGCAGTCATCGATG_EFFUSION_12,EFFUSION_12,Epithelial cells,,PE
+TGAGCCGAGCCGCCTA_EFFUSION_13,EFFUSION_13,Epithelial cells,,PE
+GTGCAGCAGTGAACAT_EFFUSION_64,EFFUSION_64,Epithelial cells,,PE
+CGTAGCGAGTGCAAGC_LUNG_N01,LUNG_N01,Epithelial cells,AT2,nLung
+CGGCTAGTCATTGCCC_LUNG_N06,LUNG_N06,Epithelial cells,Ciliated,nLung
+TTTACTGGTCACCCAG_LUNG_N08,LUNG_N08,Epithelial cells,AT2,nLung
+GTGTGCGCACAACTGT_LUNG_N09,LUNG_N09,Epithelial cells,AT1,nLung
+TCGCGTTGTGCCTTGG_LUNG_N18,LUNG_N18,Epithelial cells,Club,nLung
+TTTGCGCCACCCATTC_LUNG_N19,LUNG_N19,Epithelial cells,AT2,nLung
+CGATGTAAGATCGGGT_LUNG_N20,LUNG_N20,Epithelial cells,AT2,nLung
+CAGCAGCCAAGTTAAG_LUNG_N28,LUNG_N28,Epithelial cells,AT1,nLung
+TTTGTCATCGCCAGCA_LUNG_N30,LUNG_N30,Epithelial cells,Club,nLung
+TCAGCTCGTACCGCTG_LUNG_N31,LUNG_N31,Epithelial cells,AT1,nLung
+CAGCAGCCAAGAGGCT_LUNG_N34,LUNG_N34,Epithelial cells,Club,nLung
+GATCGATCATTCCTCG_LUNG_T06,LUNG_T06,Epithelial cells,tS3,tLung
+CGGAGCTAGGATGGAA_LUNG_T08,LUNG_T08,Epithelial cells,tS1,tLung
+TAGACCAAGTTCGCAT_LUNG_T09,LUNG_T09,Epithelial cells,,tLung
+AGATCTGCACGTCAGC_LUNG_T18,LUNG_T18,Epithelial cells,tS2,tLung
+CAAGTTGGTCTGATTG_LUNG_T19,LUNG_T19,Epithelial cells,tS2,tLung
+GAATAAGTCTCATTCA_LUNG_T20,LUNG_T20,Epithelial cells,tS2,tLung
+CCTTCCCCAAACTGCT_LUNG_T25,LUNG_T25,Epithelial cells,tS1,tLung
+TGTATTCTCCGCGCAA_LUNG_T28,LUNG_T28,Epithelial cells,tS2,tLung
+TGGTTCCGTCTAAACC_LUNG_T30,LUNG_T30,Epithelial cells,tS1,tLung
+TTTATGCCAGCTCCGA_LUNG_T31,LUNG_T31,Epithelial cells,tS2,tLung
+GGGACCTGTTCATGGT_LUNG_T34,LUNG_T34,Epithelial cells,tS1,tLung
+GTAGTCAGTTAAAGAC_NS_02,NS_02,Epithelial cells,Malignant cells,mBrain
+TGGACGCTCAACGAAA_NS_03,NS_03,Epithelial cells,Malignant cells,mBrain
+CTCAGAATCAACGGGA_NS_04,NS_04,Epithelial cells,Malignant cells,mBrain
+CCTCTGAAGCGTCTAT_NS_06,NS_06,Epithelial cells,Malignant cells,mBrain
+GTGAAGGAGGTAGCCA_NS_07,NS_07,Epithelial cells,Malignant cells,mBrain
+TTCGGTCTCGACGGAA_NS_12,NS_12,Epithelial cells,Malignant cells,mBrain
+TCGGGACTCGACGGAA_NS_13,NS_13,Epithelial cells,Malignant cells,mBrain
+GACTGCGGTGTAACGG_NS_16,NS_16,Epithelial cells,Malignant cells,mBrain
+CGAGAAGAGACGACGT_NS_17,NS_17,Epithelial cells,Malignant cells,mBrain
+ACGCAGCTCCGCGGTA_NS_19,NS_19,Epithelial cells,Malignant cells,mBrain
+AACTCTTTCAAGGCTT_BRONCHO_11,BRONCHO_11,Epithelial cells,Malignant cells,mLN
+GACCTGGTCGCCAAAT_BRONCHO_58,BRONCHO_58,Epithelial cells,Malignant cells,tL/B
+TTTGGTTCACATGACT_EBUS_06,EBUS_06,Epithelial cells,Malignant cells,tL/B
+ACGATGTCAAACTGTC_EBUS_10,EBUS_10,Epithelial cells,Malignant cells,mLN
+GATCGATAGTTTCCTT_EBUS_12,EBUS_12,Epithelial cells,Malignant cells,mLN
+GAAATGAGTCGGGTCT_EBUS_13,EBUS_13,Epithelial cells,Malignant cells,mLN
+CTACCCAGTTACGCGC_EBUS_15,EBUS_15,Epithelial cells,Malignant cells,mLN
+GCGACCAAGAGGACGG_EBUS_19,EBUS_19,Epithelial cells,Malignant cells,mLN
+AGTAGTCCATTTGCTT_EBUS_28,EBUS_28,Epithelial cells,Malignant cells,tL/B
+TAGGCATCAAGCCCAC_EBUS_49,EBUS_49,Epithelial cells,Malignant cells,tL/B
+GATCGATAGTGAACGC_BRONCHO_11,BRONCHO_11,Fibroblasts,COL13A1+ matrix FBs,mLN
+CGGTTAACAGACAGGT_BRONCHO_58,BRONCHO_58,Fibroblasts,Myofibroblasts,tL/B
+AAAGCAATCCTCGCAT_EBUS_06,EBUS_06,Fibroblasts,Mesothelial cells,tL/B
+TCGGTAACAGTGACAG_EBUS_10,EBUS_10,Fibroblasts,Myofibroblasts,mLN
+GTCCTCACACTGTCGG_EBUS_12,EBUS_12,Fibroblasts,Myofibroblasts,mLN
+TGCTGCTAGGGTGTTG_EBUS_19,EBUS_19,Fibroblasts,Myofibroblasts,mLN
+ACGGAGAGTGAGTGAC_EBUS_28,EBUS_28,Fibroblasts,Undetermined,tL/B
+CCGTTCAGTTGGTTTG_LUNG_N01,LUNG_N01,Fibroblasts,Smooth muscle cells,nLung
+GTGCTTCAGCGATAGC_LUNG_N06,LUNG_N06,Fibroblasts,COL14A1+ matrix FBs,nLung
+GTTCTCGCACAGTCGC_LUNG_N08,LUNG_N08,Fibroblasts,COL14A1+ matrix FBs,nLung
+TTGTAGGGTCATATGC_LUNG_N09,LUNG_N09,Fibroblasts,COL14A1+ matrix FBs,nLung
+GGACATTAGGACGAAA_LUNG_N18,LUNG_N18,Fibroblasts,COL14A1+ matrix FBs,nLung
+CGGAGCTCAATCTGCA_LUNG_N19,LUNG_N19,Fibroblasts,Pericytes,nLung
+TGTATTCGTTAGATGA_LUNG_N20,LUNG_N20,Fibroblasts,COL14A1+ matrix FBs,nLung
+CTCGTACCAAGCCGTC_LUNG_N28,LUNG_N28,Fibroblasts,COL14A1+ matrix FBs,nLung
+GATGAGGAGGTGATAT_LUNG_N30,LUNG_N30,Fibroblasts,COL14A1+ matrix FBs,nLung
+GGTGCGTCAAACGTGG_LUNG_N31,LUNG_N31,Fibroblasts,Smooth muscle cells,nLung
+CTACGTCGTCCAACTA_LUNG_N34,LUNG_N34,Fibroblasts,Undetermined,nLung
+CAGTAACTCAAACCGT_LUNG_T06,LUNG_T06,Fibroblasts,Myofibroblasts,tLung
+GACCAATCATCGGAAG_LUNG_T08,LUNG_T08,Fibroblasts,COL13A1+ matrix FBs,tLung
+AGGGATGGTTCAGACT_LUNG_T09,LUNG_T09,Fibroblasts,Myofibroblasts,tLung
+TCAATCTTCTGAGGGA_LUNG_T18,LUNG_T18,Fibroblasts,Myofibroblasts,tLung
+ACTTACTTCCACGACG_LUNG_T19,LUNG_T19,Fibroblasts,Smooth muscle cells,tLung
+AAACGGGTCCAGGGCT_LUNG_T20,LUNG_T20,Fibroblasts,Smooth muscle cells,tLung
+ACACCCTCATAAGACA_LUNG_T25,LUNG_T25,Fibroblasts,COL13A1+ matrix FBs,tLung
+ATGTGTGAGTCGTACT_LUNG_T28,LUNG_T28,Fibroblasts,Mesothelial cells,tLung
+CATCGAATCTCCAGGG_LUNG_T30,LUNG_T30,Fibroblasts,COL13A1+ matrix FBs,tLung
+CAGAGAGTCCAAGTAC_LUNG_T31,LUNG_T31,Fibroblasts,COL14A1+ matrix FBs,tLung
+GGGAATGCAATGTAAG_LUNG_T34,LUNG_T34,Fibroblasts,COL13A1+ matrix FBs,tLung
+ATCTGCCTCTGTGCAA_NS_02,NS_02,Fibroblasts,Undetermined,mBrain
+GACTGCGTCTTACCTA_NS_03,NS_03,Fibroblasts,Myofibroblasts,mBrain
+GACACGCAGAGGTACC_NS_04,NS_04,Fibroblasts,Pericytes,mBrain
+GTATCTTAGATAGGAG_NS_06,NS_06,Fibroblasts,FB-like cells,mBrain
+ACCGTAAAGTGTTAGA_NS_07,NS_07,Fibroblasts,Pericytes,mBrain
+ACGGGTCAGTCGATAA_NS_12,NS_12,Fibroblasts,Myofibroblasts,mBrain
+GCTGCTTAGAATGTTG_NS_13,NS_13,Fibroblasts,Pericytes,mBrain
+CTACATTCACCGTTGG_NS_16,NS_16,Fibroblasts,Pericytes,mBrain
+GCACATAAGCGCCTTG_NS_17,NS_17,Fibroblasts,Pericytes,mBrain
+ATCATCTGTCAAAGCG_NS_19,NS_19,Fibroblasts,Pericytes,mBrain
+TACCTATTCGGTTCGG_BRONCHO_11,BRONCHO_11,Fibroblasts,COL14A1+ matrix FBs,mLN
+ACCTTTACACCAGGTC_BRONCHO_58,BRONCHO_58,Fibroblasts,Myofibroblasts,tL/B
+TGAGCATCACATGGGA_EBUS_06,EBUS_06,Fibroblasts,Pericytes,tL/B
+GCTCCTATCTCTTATG_EBUS_10,EBUS_10,Fibroblasts,COL13A1+ matrix FBs,mLN
+TTTGTCAGTGCTTCTC_EBUS_12,EBUS_12,Fibroblasts,Myofibroblasts,mLN
+TCACGAAGTCCCGACA_EBUS_28,EBUS_28,Fibroblasts,Myofibroblasts,tL/B
+TGCTACCAGAACTCGG_LUNG_N01,LUNG_N01,Fibroblasts,COL13A1+ matrix FBs,nLung
+CGATGGCCAGACAAGC_LUNG_N06,LUNG_N06,Fibroblasts,COL14A1+ matrix FBs,nLung
+CGTGTCTCAATAGAGT_LUNG_N08,LUNG_N08,Fibroblasts,COL14A1+ matrix FBs,nLung
+CCTACCACACAGCCCA_LUNG_N09,LUNG_N09,Fibroblasts,COL14A1+ matrix FBs,nLung
+CTCTGGTTCTCGAGTA_LUNG_N18,LUNG_N18,Fibroblasts,COL14A1+ matrix FBs,nLung
+TGCTACCAGTTACGGG_LUNG_N19,LUNG_N19,Fibroblasts,COL13A1+ matrix FBs,nLung
+ACAGCTACATCACCCT_LUNG_N20,LUNG_N20,Fibroblasts,Pericytes,nLung
+CCACTACGTCGCCATG_LUNG_N28,LUNG_N28,Fibroblasts,Smooth muscle cells,nLung
+TGAGCCGAGGATGGAA_LUNG_N30,LUNG_N30,Fibroblasts,COL13A1+ matrix FBs,nLung
+TCGCGTTAGTTCGCAT_LUNG_N31,LUNG_N31,Fibroblasts,COL14A1+ matrix FBs,nLung
+AAGCCGCGTAGCTAAA_LUNG_N34,LUNG_N34,Fibroblasts,Undetermined,nLung
+TTCTCAATCTTTACGT_LUNG_T06,LUNG_T06,Fibroblasts,Undetermined,tLung
+TCACGAAGTTGATTGC_LUNG_T08,LUNG_T08,Fibroblasts,COL13A1+ matrix FBs,tLung
+CGGACTGGTGAACCTT_LUNG_T09,LUNG_T09,Fibroblasts,Myofibroblasts,tLung
+GTGGGTCAGTGACATA_LUNG_T18,LUNG_T18,Fibroblasts,Myofibroblasts,tLung
+CGAATGTAGCTGCGAA_LUNG_T19,LUNG_T19,Fibroblasts,Smooth muscle cells,tLung
+TTCTCCTAGCGTCTAT_LUNG_T20,LUNG_T20,Fibroblasts,Myofibroblasts,tLung
+CGTGTAATCTGCGACG_LUNG_T25,LUNG_T25,Fibroblasts,COL14A1+ matrix FBs,tLung
+GTACTCCCATCATCCC_LUNG_T28,LUNG_T28,Fibroblasts,COL13A1+ matrix FBs,tLung
+ACGATGTGTCCGAGTC_LUNG_T30,LUNG_T30,Fibroblasts,COL13A1+ matrix FBs,tLung
+GATGCTAAGTGCTGCC_LUNG_T31,LUNG_T31,Fibroblasts,Undetermined,tLung
+AGCGTCGCAAGGTTCT_LUNG_T34,LUNG_T34,Fibroblasts,COL13A1+ matrix FBs,tLung
+GGCTGGTAGAGTTGGC_NS_02,NS_02,Fibroblasts,Pericytes,mBrain
+GTATTCTTCATCTGCC_NS_03,NS_03,Fibroblasts,Myofibroblasts,mBrain
+GCTTCCACAGATCCAT_NS_04,NS_04,Fibroblasts,Pericytes,mBrain
+CGGGTCATCACTCTTA_NS_06,NS_06,Fibroblasts,Undetermined,mBrain
+CTCGGGATCTATCCTA_NS_07,NS_07,Fibroblasts,Pericytes,mBrain
+GTGTTAGGTACTTCTT_NS_12,NS_12,Fibroblasts,Pericytes,mBrain
+GTTCGGGTCCAAAGTC_NS_13,NS_13,Fibroblasts,FB-like cells,mBrain
+CTCACACGTCGCATAT_NS_16,NS_16,Fibroblasts,Smooth muscle cells,mBrain
+AATCCAGGTGCAGTAG_NS_17,NS_17,Fibroblasts,FB-like cells,mBrain
+TCGTACCAGCCAGGAT_NS_19,NS_19,Fibroblasts,Pericytes,mBrain
+ATGTGTGGTTAAGATG_BRONCHO_11,BRONCHO_11,Fibroblasts,Myofibroblasts,mLN
+CGTCCATAGGAGTCTG_BRONCHO_58,BRONCHO_58,Fibroblasts,Myofibroblasts,tL/B
+GGCGTGTAGATGAGAG_EBUS_10,EBUS_10,Fibroblasts,Myofibroblasts,mLN
+CCTCTGACACACTGCG_EBUS_12,EBUS_12,Fibroblasts,Myofibroblasts,mLN
+AGAGCGAGTTCCGTCT_EBUS_28,EBUS_28,Fibroblasts,Myofibroblasts,tL/B
+TTGCCGTCACTGTCGG_LUNG_N01,LUNG_N01,Fibroblasts,Undetermined,nLung
+GACGGCTCATCACGAT_LUNG_N06,LUNG_N06,Fibroblasts,COL13A1+ matrix FBs,nLung
+CCACGGAAGACTAGGC_LUNG_N08,LUNG_N08,Fibroblasts,Smooth muscle cells,nLung
+CGCCAAGGTTGACGTT_LUNG_N09,LUNG_N09,Fibroblasts,COL13A1+ matrix FBs,nLung
+AGGCCACAGGCATTGG_LUNG_N18,LUNG_N18,Fibroblasts,COL14A1+ matrix FBs,nLung
+CACAGTAGTAAGTAGT_LUNG_N19,LUNG_N19,Fibroblasts,Pericytes,nLung
+CGACTTCAGACAATAC_LUNG_N20,LUNG_N20,Fibroblasts,COL13A1+ matrix FBs,nLung
+ATCCGAAAGAATCTCC_LUNG_N28,LUNG_N28,Fibroblasts,COL14A1+ matrix FBs,nLung
+ATTCTACCACATCTTT_LUNG_N30,LUNG_N30,Fibroblasts,COL14A1+ matrix FBs,nLung
+ACTGTCCAGACACTAA_LUNG_N31,LUNG_N31,Fibroblasts,COL14A1+ matrix FBs,nLung
+TTTGCGCTCAACGGCC_LUNG_N34,LUNG_N34,Fibroblasts,COL14A1+ matrix FBs,nLung
+CCTACACAGGCGACAT_LUNG_T06,LUNG_T06,Fibroblasts,COL14A1+ matrix FBs,tLung
+ACTTGTTCAGAGCCAA_LUNG_T08,LUNG_T08,Fibroblasts,COL13A1+ matrix FBs,tLung
+TGCTACCGTCTGGTCG_LUNG_T09,LUNG_T09,Fibroblasts,Myofibroblasts,tLung
+CTGCGGATCGCATGGC_LUNG_T18,LUNG_T18,Fibroblasts,Pericytes,tLung
+CATCGGGCAGACGCAA_LUNG_T19,LUNG_T19,Fibroblasts,Smooth muscle cells,tLung
+TGTATTCTCCACGAAT_LUNG_T20,LUNG_T20,Fibroblasts,Smooth muscle cells,tLung
+ACGAGCCAGCGAAGGG_LUNG_T25,LUNG_T25,Fibroblasts,COL13A1+ matrix FBs,tLung
+GGAAAGCAGGGCTTGA_LUNG_T28,LUNG_T28,Fibroblasts,Undetermined,tLung
+CATGGCGCATAGAAAC_LUNG_T30,LUNG_T30,Fibroblasts,COL13A1+ matrix FBs,tLung
+CACCAGGGTAGCGCAA_LUNG_T31,LUNG_T31,Fibroblasts,Undetermined,tLung
+GACTGCGGTATAATGG_LUNG_T34,LUNG_T34,Fibroblasts,Myofibroblasts,tLung
+ACGAGCCAGATGTGGC_NS_02,NS_02,Fibroblasts,FB-like cells,mBrain
+GAGCAGAGTCTAGCGC_NS_04,NS_04,Fibroblasts,Pericytes,mBrain
+GTCTTCGCACGGCTAC_NS_06,NS_06,Fibroblasts,Pericytes,mBrain
+AAGTCTGGTCAATGTC_NS_07,NS_07,Fibroblasts,Pericytes,mBrain
+AATCGGTTCTTGAGGT_NS_12,NS_12,Fibroblasts,Myofibroblasts,mBrain
+ATCGAGTAGAGCTATA_NS_13,NS_13,Fibroblasts,FB-like cells,mBrain
+CACAGTAAGCGATTCT_NS_16,NS_16,Fibroblasts,FB-like cells,mBrain
+ACATACGAGCCAGAAC_NS_17,NS_17,Fibroblasts,Pericytes,mBrain
+CCCTCCTGTTACCGAT_NS_19,NS_19,Fibroblasts,Pericytes,mBrain
+ATAGACCTCACCAGGC_BRONCHO_11,BRONCHO_11,Fibroblasts,COL13A1+ matrix FBs,mLN
+TGCACCTTCAGCACAT_BRONCHO_58,BRONCHO_58,Fibroblasts,Pericytes,tL/B
+TGACGGCTCGTAGGAG_EBUS_10,EBUS_10,Fibroblasts,COL13A1+ matrix FBs,mLN
+GCAGCCATCAGTTCGA_EBUS_12,EBUS_12,Fibroblasts,Myofibroblasts,mLN
+CTCTAATAGAGTACCG_EBUS_28,EBUS_28,Fibroblasts,Myofibroblasts,tL/B
+GACACGCTCTGCAAGT_LUNG_N01,LUNG_N01,Fibroblasts,COL13A1+ matrix FBs,nLung
+CAACCTCTCTCGGACG_LUNG_N06,LUNG_N06,Fibroblasts,COL14A1+ matrix FBs,nLung
+CAGGTGCAGACTCGGA_LUNG_N08,LUNG_N08,Fibroblasts,COL14A1+ matrix FBs,nLung
+GGAAAGCAGATGCGAC_LUNG_N09,LUNG_N09,Fibroblasts,COL13A1+ matrix FBs,nLung
+CGTCACTAGGCGATAC_LUNG_N18,LUNG_N18,Fibroblasts,COL13A1+ matrix FBs,nLung
+CTCAGAACATGTTCCC_LUNG_N19,LUNG_N19,Fibroblasts,COL13A1+ matrix FBs,nLung
+AGATCTGAGCTCAACT_LUNG_N20,LUNG_N20,Fibroblasts,COL14A1+ matrix FBs,nLung
+CGGTTAATCCAACCAA_LUNG_N28,LUNG_N28,Fibroblasts,COL14A1+ matrix FBs,nLung
+CACATTTCACGACGAA_LUNG_N30,LUNG_N30,Fibroblasts,COL13A1+ matrix FBs,nLung
+CGGTTAAAGAGGTAGA_LUNG_N31,LUNG_N31,Fibroblasts,COL14A1+ matrix FBs,nLung
+TGGTTCCCAACACGCC_LUNG_N34,LUNG_N34,Fibroblasts,COL13A1+ matrix FBs,nLung
+TTCGAAGAGTGAATTG_LUNG_T06,LUNG_T06,Fibroblasts,COL13A1+ matrix FBs,tLung
+ACATGGTTCAGATAAG_LUNG_T08,LUNG_T08,Fibroblasts,COL13A1+ matrix FBs,tLung
+GTGAAGGTCGCATGGC_LUNG_T09,LUNG_T09,Fibroblasts,Undetermined,tLung
+TACGGTACATTCACTT_LUNG_T18,LUNG_T18,Fibroblasts,Myofibroblasts,tLung
+AGTGTCACATGTCTCC_LUNG_T19,LUNG_T19,Fibroblasts,COL13A1+ matrix FBs,tLung
+TAGAGCTGTCCTCCAT_LUNG_T20,LUNG_T20,Fibroblasts,Myofibroblasts,tLung
+CCTCTGAAGAGAGCTC_LUNG_T25,LUNG_T25,Fibroblasts,COL13A1+ matrix FBs,tLung
+CCTAGCTCAAACCCAT_LUNG_T28,LUNG_T28,Fibroblasts,COL13A1+ matrix FBs,tLung
+GTATCTTAGAGGGATA_LUNG_T30,LUNG_T30,Fibroblasts,Undetermined,tLung
+CCACCTAGTACTTGAC_LUNG_T31,LUNG_T31,Fibroblasts,COL14A1+ matrix FBs,tLung
+GCCTCTAAGATGGCGT_LUNG_T34,LUNG_T34,Fibroblasts,COL14A1+ matrix FBs,tLung
+TACACGAAGGATCGCA_NS_04,NS_04,Fibroblasts,Pericytes,mBrain
+GTGTGCGCAGCCTTGG_NS_06,NS_06,Fibroblasts,FB-like cells,mBrain
+ATCATCTTCTAACTCT_NS_07,NS_07,Fibroblasts,Pericytes,mBrain
+CGAGAAGTCTAACTGG_NS_12,NS_12,Fibroblasts,FB-like cells,mBrain
+CGTGAGCAGTCTTGCA_NS_13,NS_13,Fibroblasts,FB-like cells,mBrain
+GCATACAAGACTGGGT_NS_16,NS_16,Fibroblasts,FB-like cells,mBrain
+GCTGCAGCATAGAAAC_NS_17,NS_17,Fibroblasts,FB-like cells,mBrain
+TCTTCGGCAATTGCTG_NS_19,NS_19,Fibroblasts,FB-like cells,mBrain
+AGGCCGTCATCTACGA_BRONCHO_11,BRONCHO_11,Fibroblasts,COL13A1+ matrix FBs,mLN
+GACTAACAGCCTTGAT_BRONCHO_58,BRONCHO_58,Fibroblasts,COL13A1+ matrix FBs,tL/B
+TGTTCCGTCATAAAGG_EBUS_10,EBUS_10,Fibroblasts,Myofibroblasts,mLN
+ACACCAACAGTCTTCC_EBUS_12,EBUS_12,Fibroblasts,Myofibroblasts,mLN
+AGCGTCGAGTCAAGGC_EBUS_28,EBUS_28,Fibroblasts,Myofibroblasts,tL/B
+CATATGGTCTTACCGC_LUNG_N01,LUNG_N01,Fibroblasts,COL13A1+ matrix FBs,nLung
+AGTGTCAGTGAGGCTA_LUNG_N06,LUNG_N06,Fibroblasts,COL14A1+ matrix FBs,nLung
+TGCCAAACACAACGTT_LUNG_N08,LUNG_N08,Fibroblasts,Pericytes,nLung
+GCGCGATTCAATAAGG_LUNG_N09,LUNG_N09,Fibroblasts,COL13A1+ matrix FBs,nLung
+CGGTTAAGTTCCAACA_LUNG_N18,LUNG_N18,Fibroblasts,COL14A1+ matrix FBs,nLung
+ACATGGTAGTGGGTTG_LUNG_N19,LUNG_N19,Fibroblasts,Smooth muscle cells,nLung
+ACATACGTCACCACCT_LUNG_N20,LUNG_N20,Fibroblasts,COL13A1+ matrix FBs,nLung
+ACTATCTTCACCAGGC_LUNG_N28,LUNG_N28,Fibroblasts,COL14A1+ matrix FBs,nLung
+TCGTAGAAGTGTCCAT_LUNG_N30,LUNG_N30,Fibroblasts,COL13A1+ matrix FBs,nLung
+TCAGGATGTATGAAAC_LUNG_N31,LUNG_N31,Fibroblasts,COL14A1+ matrix FBs,nLung
+CGACTTCAGCTCCTTC_LUNG_N34,LUNG_N34,Fibroblasts,Undetermined,nLung
+TGTATTCCAGTCACTA_LUNG_T06,LUNG_T06,Fibroblasts,COL13A1+ matrix FBs,tLung
+TGAGCATGTATCACCA_LUNG_T08,LUNG_T08,Fibroblasts,COL13A1+ matrix FBs,tLung
+ACCAGTATCCTGCAGG_LUNG_T09,LUNG_T09,Fibroblasts,Myofibroblasts,tLung
+GGACAAGCATCTGGTA_LUNG_T18,LUNG_T18,Fibroblasts,Myofibroblasts,tLung
+GTCCTCAGTCATCGGC_LUNG_T19,LUNG_T19,Fibroblasts,COL13A1+ matrix FBs,tLung
+GGAACTTAGCAGCGTA_LUNG_T20,LUNG_T20,Fibroblasts,Myofibroblasts,tLung
+GCACTCTTCCCAGGTG_LUNG_T25,LUNG_T25,Fibroblasts,COL13A1+ matrix FBs,tLung
+TAGTGGTGTTTAGCTG_LUNG_T28,LUNG_T28,Fibroblasts,Myofibroblasts,tLung
+GTCGGGTTCGCGGATC_LUNG_T30,LUNG_T30,Fibroblasts,COL13A1+ matrix FBs,tLung
+CCGGTAGTCTTCATGT_LUNG_T31,LUNG_T31,Fibroblasts,COL14A1+ matrix FBs,tLung
+GCTTGAATCATGTCCC_LUNG_T34,LUNG_T34,Fibroblasts,COL13A1+ matrix FBs,tLung
+GACCAATCACGTAAGG_NS_04,NS_04,Fibroblasts,Pericytes,mBrain
+GATCGTATCTCCAACC_NS_06,NS_06,Fibroblasts,Pericytes,mBrain
+CCTACCAGTCGCATCG_NS_07,NS_07,Fibroblasts,Pericytes,mBrain
+ACGTCAACACTAGTAC_NS_12,NS_12,Fibroblasts,Pericytes,mBrain
+CCTCTGATCGAACGGA_NS_13,NS_13,Fibroblasts,FB-like cells,mBrain
+CGAGCCAAGAGCTGCA_NS_16,NS_16,Fibroblasts,FB-like cells,mBrain
+GCATGTACAGTAAGAT_NS_17,NS_17,Fibroblasts,FB-like cells,mBrain
+ATCACGATCTCGCATC_NS_19,NS_19,Fibroblasts,FB-like cells,mBrain
+GCGACCATCCAAGTAC_BRONCHO_11,BRONCHO_11,Fibroblasts,COL13A1+ matrix FBs,mLN
+TACGGGCAGAGGTAGA_BRONCHO_58,BRONCHO_58,Fibroblasts,Myofibroblasts,tL/B
+GTTTCTATCTCGATGA_EBUS_10,EBUS_10,Fibroblasts,Myofibroblasts,mLN
+ATCACGATCAGCATGT_EBUS_12,EBUS_12,Fibroblasts,Myofibroblasts,mLN
+TGGTTAGAGATAGTCA_EBUS_28,EBUS_28,Fibroblasts,Undetermined,tL/B
+ACATACGCAGATGGCA_LUNG_N01,LUNG_N01,Fibroblasts,COL13A1+ matrix FBs,nLung
+GACTGCGGTCTAGGTT_LUNG_N06,LUNG_N06,Fibroblasts,Mesothelial cells,nLung
+GCTTGAATCGGATGTT_LUNG_N08,LUNG_N08,Fibroblasts,COL13A1+ matrix FBs,nLung
+ACAGCCGCAAGCCGCT_LUNG_N09,LUNG_N09,Fibroblasts,COL14A1+ matrix FBs,nLung
+GCCTCTAGTCCGAATT_LUNG_N18,LUNG_N18,Fibroblasts,Undetermined,nLung
+CGCGGTAGTAGCTCCG_LUNG_N19,LUNG_N19,Fibroblasts,COL13A1+ matrix FBs,nLung
+AGATCTGTCTTCGAGA_LUNG_N20,LUNG_N20,Fibroblasts,COL13A1+ matrix FBs,nLung
+AGTGTCATCATGTCCC_LUNG_N28,LUNG_N28,Fibroblasts,COL14A1+ matrix FBs,nLung
+GCAAACTTCATCTGCC_LUNG_N30,LUNG_N30,Fibroblasts,COL13A1+ matrix FBs,nLung
+AGAGCTTAGCGTTGCC_LUNG_N31,LUNG_N31,Fibroblasts,COL14A1+ matrix FBs,nLung
+GCATGTATCGGCGGTT_LUNG_N34,LUNG_N34,Fibroblasts,COL14A1+ matrix FBs,nLung
+TACACGAGTAAACCTC_LUNG_T06,LUNG_T06,Fibroblasts,COL13A1+ matrix FBs,tLung
+AAAGATGCATCATCCC_LUNG_T08,LUNG_T08,Fibroblasts,COL13A1+ matrix FBs,tLung
+TGTTCCGCATCCTTGC_LUNG_T09,LUNG_T09,Fibroblasts,Pericytes,tLung
+GCGACCAGTTCAGGCC_LUNG_T18,LUNG_T18,Fibroblasts,Myofibroblasts,tLung
+TGGGAAGGTATCACCA_LUNG_T19,LUNG_T19,Fibroblasts,COL14A1+ matrix FBs,tLung
+CGTAGCGCAGATCGGA_LUNG_T20,LUNG_T20,Fibroblasts,Myofibroblasts,tLung
+ATCATCTTCAACGAAA_LUNG_T25,LUNG_T25,Fibroblasts,Myofibroblasts,tLung
+AACCGCGGTTCGGCAC_LUNG_T28,LUNG_T28,Fibroblasts,Smooth muscle cells,tLung
+GCATGCGTCAATACCG_LUNG_T30,LUNG_T30,Fibroblasts,COL13A1+ matrix FBs,tLung
+CTCACACAGATGTAAC_LUNG_T31,LUNG_T31,Fibroblasts,COL14A1+ matrix FBs,tLung
+CGTAGGCAGCACGCCT_LUNG_T34,LUNG_T34,Fibroblasts,COL13A1+ matrix FBs,tLung
+CGAGAAGCAAACTGCT_NS_04,NS_04,Fibroblasts,Pericytes,mBrain
+ACTGTCCAGATATGGT_NS_06,NS_06,Fibroblasts,FB-like cells,mBrain
+ACTGAACGTATGCTTG_NS_07,NS_07,Fibroblasts,Pericytes,mBrain
+TCTTTCCTCTGATACG_NS_12,NS_12,Fibroblasts,Myofibroblasts,mBrain
+TGACTAGTCTGCGACG_NS_13,NS_13,Fibroblasts,Pericytes,mBrain
+TACGGGCCACAGCCCA_NS_16,NS_16,Fibroblasts,Pericytes,mBrain
+AAGCCGCTCCGTCATC_NS_17,NS_17,Fibroblasts,Pericytes,mBrain
+GATTCAGAGACCTAGG_NS_19,NS_19,Fibroblasts,Smooth muscle cells,mBrain
+GGCTCGACAGGAATGC_BRONCHO_58,BRONCHO_58,Fibroblasts,COL13A1+ matrix FBs,tL/B
+AATCGGTTCATGTCTT_EBUS_10,EBUS_10,Fibroblasts,COL13A1+ matrix FBs,mLN
+GAACATCCAATAAGCA_EBUS_12,EBUS_12,Fibroblasts,COL14A1+ matrix FBs,mLN
+ACTTTCACAACAACCT_EBUS_28,EBUS_28,Fibroblasts,Smooth muscle cells,tL/B
+AACCATGAGGGTTTCT_LUNG_N01,LUNG_N01,Fibroblasts,COL13A1+ matrix FBs,nLung
+GCGCGATGTCACCTAA_LUNG_N06,LUNG_N06,Fibroblasts,COL14A1+ matrix FBs,nLung
+AGTGTCATCAGTCAGT_LUNG_N08,LUNG_N08,Fibroblasts,COL14A1+ matrix FBs,nLung
+TACGGGCTCGCTAGCG_LUNG_N09,LUNG_N09,Fibroblasts,Smooth muscle cells,nLung
+TTTATGCGTAGGAGTC_LUNG_N18,LUNG_N18,Fibroblasts,COL14A1+ matrix FBs,nLung
+GGATGTTGTGCGATAG_LUNG_N19,LUNG_N19,Fibroblasts,COL13A1+ matrix FBs,nLung
+TATCAGGTCGGCTTGG_LUNG_N20,LUNG_N20,Fibroblasts,Pericytes,nLung
+CTCTAATTCGCATGAT_LUNG_N28,LUNG_N28,Fibroblasts,Pericytes,nLung
+CACACAAGTCGGCACT_LUNG_N30,LUNG_N30,Fibroblasts,COL14A1+ matrix FBs,nLung
+CGATCGGGTCCGAACC_LUNG_N31,LUNG_N31,Fibroblasts,Smooth muscle cells,nLung
+GGAACTTGTTCAGTAC_LUNG_N34,LUNG_N34,Fibroblasts,Smooth muscle cells,nLung
+ACGATACCACATGTGT_LUNG_T06,LUNG_T06,Fibroblasts,COL13A1+ matrix FBs,tLung
+GTCACGGCAGTAAGCG_LUNG_T08,LUNG_T08,Fibroblasts,COL13A1+ matrix FBs,tLung
+TATCAGGAGTGAACGC_LUNG_T09,LUNG_T09,Fibroblasts,COL13A1+ matrix FBs,tLung
+TTAGTTCGTAGTACCT_LUNG_T18,LUNG_T18,Fibroblasts,COL13A1+ matrix FBs,tLung
+GCGCAGTAGGCGACAT_LUNG_T19,LUNG_T19,Fibroblasts,Myofibroblasts,tLung
+AGGCCACCAATCACAC_LUNG_T20,LUNG_T20,Fibroblasts,Myofibroblasts,tLung
+CTAGTGAGTCTAGCCG_LUNG_T25,LUNG_T25,Fibroblasts,COL14A1+ matrix FBs,tLung
+CGAACATGTAAACACA_LUNG_T28,LUNG_T28,Fibroblasts,Mesothelial cells,tLung
+TACTTACTCACAAACC_LUNG_T30,LUNG_T30,Fibroblasts,COL13A1+ matrix FBs,tLung
+CTTGGCTTCGATAGAA_LUNG_T31,LUNG_T31,Fibroblasts,COL14A1+ matrix FBs,tLung
+GCGCCAAGTGGAAAGA_LUNG_T34,LUNG_T34,Fibroblasts,Myofibroblasts,tLung
+TCGCGAGGTTACGGAG_NS_04,NS_04,Fibroblasts,Pericytes,mBrain
+TGTCCCAGTCACTGGC_NS_06,NS_06,Fibroblasts,FB-like cells,mBrain
+CTCTGGTTCTTCGAGA_NS_07,NS_07,Fibroblasts,Pericytes,mBrain
+CGTCAGGGTTAAGATG_NS_12,NS_12,Fibroblasts,Pericytes,mBrain
+TTTGCGCGTAAACGCG_NS_13,NS_13,Fibroblasts,Smooth muscle cells,mBrain
+GTCGTAAAGGCTCTTA_NS_16,NS_16,Fibroblasts,Smooth muscle cells,mBrain
+TTGCCGTTCTCATTCA_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+ACAGCTACACTTGGAT_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+TAGCCGGTCTGCCCTA_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+CACAGGCAGACAATAC_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+TGCCCATCACAAGCCC_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+TCACGAACATCTCGCT_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+GACTAACCATGTCTCC_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+CTCGTCAAGTTGTAGA_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+CGGGTCATCAATACCG_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+AAAGTAGGTGACTCAT_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+CGTCTACAGGGATCTG_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+ATTGGTGGTGCGGTAA_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+CAGAATCAGTGTGAAT_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+CAGCTAACAAGGCTCC_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+AGCATACCACCATGTA_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+CCAATCCCAAAGTCAA_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+GCGACCATCTCGTTTA_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+AGCTCCTGTTAAGACA_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+GAAATGATCCATGCTC_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+CAGCTGGTCCCGACTT_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+GGGCATCAGAGAGCTC_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+GCGCGATTCAGAGGTG_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+CCTTTCTGTGCCTGTG_NS_02,NS_02,MAST cells,MAST,mBrain
+CAGATCAGTTCAGGCC_NS_04,NS_04,MAST cells,MAST,mBrain
+GACGTGCGTCCTCTTG_NS_06,NS_06,MAST cells,MAST,mBrain
+CCTACCATCCACGACG_NS_07,NS_07,MAST cells,MAST,mBrain
+TCAATCTGTTCTCATT_NS_12,NS_12,MAST cells,MAST,mBrain
+TAGACCAAGGTGCTTT_NS_13,NS_13,MAST cells,MAST,mBrain
+TACTTACAGTTAACGA_NS_16,NS_16,MAST cells,MAST,mBrain
+GAAACTCAGGGATACC_NS_17,NS_17,MAST cells,MAST,mBrain
+TAGGCATAGAAGGACA_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+GTCCTCAAGTGTACCT_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+GCATGATCAAGCGCTC_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+GAAGCAGAGATGCCTT_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+CGGGTCACACGCCAGT_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+CTGCTGTTCATCACCC_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+GACTAACCAGCGTAAG_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+GAGCAGATCCGTCATC_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+CGCGTTTGTCACCTAA_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+CGTAGCGCATTCCTCG_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+AAGACCTTCGCTGATA_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+TTCGAAGAGGCTCATT_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+CATCAGACAGCGTAAG_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+CACACCTGTGAGTGAC_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+GTACTCCAGAATTGTG_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+TAGAGCTTCGCCAGCA_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+CACATTTCATGAACCT_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+CTAAGACAGTAATCCC_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+CTCTACGAGCTGGAAC_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+GCAGTTACATGGTCAT_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+GTTCGGGTCGGAGCAA_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+ACATACGAGCTGCAAG_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+CCTTCCCTCCGAGCCA_NS_02,NS_02,MAST cells,MAST,mBrain
+TTCTCAAGTCCCGACA_NS_06,NS_06,MAST cells,MAST,mBrain
+CACCTTGGTCACACGC_NS_13,NS_13,MAST cells,MAST,mBrain
+GTGTTAGGTACAGTGG_NS_16,NS_16,MAST cells,MAST,mBrain
+CGTCCATAGAGTCTGG_NS_17,NS_17,MAST cells,MAST,mBrain
+CATTCGCTCTCTGCTG_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+ACACCCTTCTCCCTGA_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+GTATCTTAGAGGTTGC_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+TACGGTAGTTCTGGTA_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+GTCAAGTGTCGCTTTC_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+TTGCCGTGTCGGATCC_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+TTTGGTTGTTTGTTGG_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+CTTTGCGCATCACAAC_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+GGATGTTAGATGTCGG_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+AAAGCAAGTGTCTGAT_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+GTACTTTTCAACGGGA_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+TAGGCATTCATCGGAT_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+TAAGCGTGTAGCTGCC_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+CTCTACGTCTGGCGTG_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+AGTGTCATCAGAGACG_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+CAGCGACGTGTGGTTT_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+CGAGCCAGTCCATCCT_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+GGCCGATTCTTAGCCC_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+CACATTTTCGAGCCCA_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+GTAACTGTCGGCTTGG_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+GCATGCGCAAGTTGTC_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+GCGGGTTCAGGCTCAC_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+GATGAGGTCGGTGTCG_NS_02,NS_02,MAST cells,MAST,mBrain
+AGCCTAAAGGCCCTTG_NS_13,NS_13,MAST cells,MAST,mBrain
+AAGACCTCACGAAACG_NS_16,NS_16,MAST cells,MAST,mBrain
+AACCATGCATTTGCCC_NS_17,NS_17,MAST cells,MAST,mBrain
+ACTGTCCGTGGTTTCA_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+CATTATCTCCTTAATC_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+CCTCTGAAGTTAACGA_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+TTAGGCAGTTCGAATC_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+CACATTTTCTTGCAAG_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+CGCTGGACAACACCCG_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+CTGGTCTGTGTGTGCC_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+AGGCCACGTAGCGTCC_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+ATGCGATCATCGGGTC_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+AGAGTGGCAAGGGTCA_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+TCGCGAGTCTTCTGGC_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+GGGCACTAGGGTATCG_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+GCGCAACCAATACGCT_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+AGGCCGTTCAGATAAG_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+CACCAGGTCATCGATG_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+CTGAAACTCTTTCCTC_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+CTGGTCTTCCGTAGTA_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+GCGCAACGTTACAGAA_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+ACAGCCGCAGCTCGAC_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+TGACTAGGTAGTACCT_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+AGTGGGACAGACGTAG_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+ACCCACTTCAATCACG_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+ATGGGAGTCAGTGTTG_NS_02,NS_02,MAST cells,MAST,mBrain
+TGAAAGATCACCGGGT_NS_13,NS_13,MAST cells,MAST,mBrain
+GCATACACACCCATGG_NS_17,NS_17,MAST cells,MAST,mBrain
+CCTTCGATCGGAGGTA_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+CTAGCCTCATCGATTG_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+CTGTTTAGTTGCGCAC_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+CTCACACCATCTATGG_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+CGTTCTGCACCACCAG_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+GATTCAGGTGCAACGA_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+TAAACCGGTGCATCTA_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+GGCTGGTGTCTGGTCG_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+GGCCGATTCTAACTCT_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+GCCAAATCAATCGAAA_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+CCGGGATTCTACTATC_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+CGGCTAGAGGTCATCT_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+CGTCACTGTTCGAATC_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+CTGAAACAGCTGAACG_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+AGCAGCCTCCGCGCAA_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+ATTGGTGGTTCCATGA_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+ATGTGTGCATCAGTCA_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+ACGAGCCTCCGAGCCA_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+CTACCCAGTTGAGGTG_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+ACTTTCAAGACGCTTT_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+ATGCGATTCCCTGACT_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+CAACCAATCCGCTGTT_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+GCAGTTAGTTACTGAC_NS_02,NS_02,MAST cells,MAST,mBrain
+GTATTCTCAGCATGAG_NS_13,NS_13,MAST cells,MAST,mBrain
+GGACGTCGTATATGAG_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+AGCAGCCGTGGACGAT_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+GTGAAGGAGGGAAACA_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+TTTGGTTGTACCGAGA_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+ATCTGCCAGACTCGGA_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+GGTGAAGCAGACAAAT_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+TCAACGACAGTCGTGC_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+ATAAGAGGTGTAATGA_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+CACAGGCCACCGTTGG_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+GATTCAGAGCGATCCC_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+TACGGGCAGCCTATGT_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+AGTGTCAGTAATCGTC_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+CACAAACGTAACGCGA_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+ATCACGACATCAGTCA_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+GACTAACTCGGTCCGA_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+AGATTGCCAATGAAAC_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+GTGGGTCAGATGTAAC_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+CTCGGAGGTTTGGGCC_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+TGGTTAGGTAGTACCT_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+TACGGATAGAAACCAT_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+CCACGGATCGGCTTGG_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+GTTTCTACAAGCCGCT_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+CAACTAGGTCAATACC_NS_02,NS_02,MAST cells,MAST,mBrain
+GCGCCAAAGGTGTGGT_NS_13,NS_13,MAST cells,MAST,mBrain
+GTACTCCCAGGTCCAC_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+TCGCGAGTCTGTGCAA_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+TACGGTATCGTGACAT_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+TACCTTACAAGTCTAC_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+CCTACACAGCCCAATT_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+CCACCTAAGTATCGAA_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+TGTTCCGAGATGGGTC_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+AGTGGGACAAGGTTTC_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+TAGTGGTTCTCACATT_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+GACCAATAGGACAGAA_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+TAGAGCTTCGCCAGCA_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+GCATACACATACTACG_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+GGTATTGTCTCCCTGA_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+GTTCTCGCATGACGGA_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+AGAGCGATCAGCAACT_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+TTAGGACGTTCCGTCT_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+ACTGAACGTCATTAGC_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+ACGATACTCGTCGTTC_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+GTCTTCGTCGGCATCG_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+CAGGTGCTCCGTACAA_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+ACAGCTAAGCGGCTTC_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+CGTTAGAGTAAATGTG_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+TAGTGGTGTACGAAAT_NS_02,NS_02,MAST cells,MAST,mBrain
+GACAGAGTCTTTAGTC_NS_13,NS_13,MAST cells,MAST,mBrain
+CTACGTCGTCTGATTG_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+TGCACCTGTTACCAGT_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+CAACTAGGTTTAGGAA_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+CATGCCTTCACGGTTA_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+CACAGTACATCACAAC_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+GGCGACTGTAGCGTAG_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+TCATTTGCAGCGTAAG_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+GTTCGGGAGCAGACTG_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+CATTCGCCACACCGCA_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+TATGCCCAGAAACGAG_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+CCACTACAGACCGGAT_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+CGCGTTTGTCGGATCC_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+CTGATAGAGTGAAGTT_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+ATGAGGGAGCCCAACC_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+TCCACACTCGGCGCAT_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+ACGCAGCTCCTTTCGG_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+CGCCAAGGTTCAGCGC_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+GCTGCAGTCTTATCTG_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+CGCTATCGTTGTGGAG_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+AACTCCCGTAGCGTAG_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+CCGTGGAGTCTCAACA_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+GACTAACAGGAATGGA_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+CAGCTAAAGGATGGTC_NS_02,NS_02,MAST cells,MAST,mBrain
+ATTATCCAGACAATAC_NS_13,NS_13,MAST cells,MAST,mBrain
+AGAGCGAAGGCCGAAT_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+TTGGCAACATCGTCGG_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+GAAGCAGAGGCTACGA_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+CCCAATCCACATTAGC_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+CGTGTCTAGGCATGGT_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+CAACCAAAGACACTAA_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+CAGATCATCTGTACGA_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+GCATGATTCAGGTTCA_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+GTGCGGTAGGCATGTG_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+GGACAGACAGCGAACA_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+GACGCGTGTTCAACCA_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+CCCAATCGTGGTAACG_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+GTCTCGTAGGATATAC_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+GGTGTTATCCCAGGTG_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+CTGCGGATCCTAAGTG_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+GCGCGATGTAGCGCTC_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+TGAGGGATCTGTTTGT_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+TGAGGGAAGGCGTACA_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+CATTATCAGACGCTTT_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+CGTCTACAGGAGTCTG_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+AGATCTGAGGACGAAA_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+CCTTACGTCACGCATA_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+GGGAGATCATTCTTAC_NS_02,NS_02,MAST cells,MAST,mBrain
+TCAGATGGTGACAAAT_NS_13,NS_13,MAST cells,MAST,mBrain
+CTTAGGACATTGGGCC_LUNG_N01,LUNG_N01,MAST cells,MAST,nLung
+TTTGCGCGTACTTAGC_LUNG_N06,LUNG_N06,MAST cells,MAST,nLung
+CAGGTGCTCCCACTTG_LUNG_N08,LUNG_N08,MAST cells,MAST,nLung
+TCGAGGCTCTGATACG_LUNG_N09,LUNG_N09,MAST cells,MAST,nLung
+AAGGAGCAGGGTTTCT_LUNG_N18,LUNG_N18,MAST cells,MAST,nLung
+GCAGTTACAGTCAGCC_LUNG_N19,LUNG_N19,MAST cells,MAST,nLung
+GATCGATTCTTGCAAG_LUNG_N20,LUNG_N20,MAST cells,MAST,nLung
+GTCAAGTAGGTGCAAC_LUNG_N28,LUNG_N28,MAST cells,MAST,nLung
+TCAGATGCAGCTGTGC_LUNG_N30,LUNG_N30,MAST cells,MAST,nLung
+GAAACTCCATCCCACT_LUNG_N31,LUNG_N31,MAST cells,MAST,nLung
+TTTGCGCGTCCAACTA_LUNG_N34,LUNG_N34,MAST cells,MAST,nLung
+CCTTACGCATTATCTC_LUNG_T06,LUNG_T06,MAST cells,MAST,tLung
+GGCAATTGTGCAGACA_LUNG_T08,LUNG_T08,MAST cells,MAST,tLung
+TCAACGACACAGATTC_LUNG_T09,LUNG_T09,MAST cells,MAST,tLung
+GACAGAGAGAGGGATA_LUNG_T18,LUNG_T18,MAST cells,MAST,tLung
+TGACTAGTCGCACTCT_LUNG_T19,LUNG_T19,MAST cells,MAST,tLung
+CGGAGTCGTATGGTTC_LUNG_T20,LUNG_T20,MAST cells,MAST,tLung
+CATCAAGCAAGCTGTT_LUNG_T25,LUNG_T25,MAST cells,MAST,tLung
+CGTTAGACATCGATGT_LUNG_T28,LUNG_T28,MAST cells,MAST,tLung
+CGCTATCAGTTAGGTA_LUNG_T30,LUNG_T30,MAST cells,MAST,tLung
+GGGACCTAGCAGCCTC_LUNG_T31,LUNG_T31,MAST cells,MAST,tLung
+GCGCAGTGTTCAGGCC_LUNG_T34,LUNG_T34,MAST cells,MAST,tLung
+GACACGCTCAGCTGGC_BRONCHO_11,BRONCHO_11,Myeloid cells,Undetermined,mLN
+GTGTTAGGTGCACTTA_BRONCHO_58,BRONCHO_58,Myeloid cells,Undetermined,tL/B
+GTAGGCCAGATGTGGC_EBUS_06,EBUS_06,Myeloid cells,mo-Mac,tL/B
+CTTGGCTGTAGGAGTC_EBUS_10,EBUS_10,Myeloid cells,mo-Mac,mLN
+GCACATACAGGGCATA_EBUS_12,EBUS_12,Myeloid cells,mo-Mac,mLN
+AGTCTTTAGACACTAA_EBUS_13,EBUS_13,Myeloid cells,mo-Mac,mLN
+TGACTAGCAATGGAAT_EBUS_15,EBUS_15,Myeloid cells,Undetermined,mLN
+CGTTAGATCAACGAAA_EBUS_19,EBUS_19,Myeloid cells,Pleural Mac,mLN
+GTCTTCGTCAGTTGAC_EBUS_28,EBUS_28,Myeloid cells,Undetermined,tL/B
+GACGCGTCAGCTCCGA_EBUS_49,EBUS_49,Myeloid cells,mo-Mac,tL/B
+GCGCAGTGTACATCCA_EBUS_51,EBUS_51,Myeloid cells,mo-Mac,mLN
+CTCGAGGAGGCATTGG_EFFUSION_06,EFFUSION_06,Myeloid cells,Pleural Mac,PE
+TAGAGCTTCAGGATCT_EFFUSION_11,EFFUSION_11,Myeloid cells,Pleural Mac,PE
+ATTATCCAGCGGATCA_EFFUSION_12,EFFUSION_12,Myeloid cells,Pleural Mac,PE
+ACGGAGACAGACAGGT_EFFUSION_13,EFFUSION_13,Myeloid cells,Pleural Mac,PE
+GGGCACTAGTACCGGA_EFFUSION_64,EFFUSION_64,Myeloid cells,Activated DCs,PE
+CACATTTAGCAATCTC_LN_01,LN_01,Myeloid cells,Activated DCs,nLN
+CCACTACCATTGGTAC_LN_02,LN_02,Myeloid cells,Undetermined,nLN
+CTCGAAAGTAAGTTCC_LN_03,LN_03,Myeloid cells,Undetermined,nLN
+GTCAAGTCATGCAATC_LN_04,LN_04,Myeloid cells,Undetermined,nLN
+GGGCACTTCTAGAGTC_LN_05,LN_05,Myeloid cells,mo-Mac,nLN
+GCTGCGACATCTCGCT_LN_06,LN_06,Myeloid cells,CD1c+ DCs,nLN
+CGTAGGCTCTGCAGTA_LN_07,LN_07,Myeloid cells,Undetermined,nLN
+CTGCGGAGTATAATGG_LN_08,LN_08,Myeloid cells,Undetermined,nLN
+CGCCAAGGTAGAGCTG_LN_11,LN_11,Myeloid cells,Undetermined,nLN
+AAAGCAAAGGGATACC_LN_12,LN_12,Myeloid cells,Undetermined,nLN
+GCACTCTGTTTGGGCC_LUNG_N01,LUNG_N01,Myeloid cells,Monocytes,nLung
+TTGCGTCTCGCATGAT_LUNG_N06,LUNG_N06,Myeloid cells,Alveolar Mac,nLung
+ACTGATGCACGCTTTC_LUNG_N08,LUNG_N08,Myeloid cells,Alveolar Mac,nLung
+TACCTTATCTTGCCGT_LUNG_N09,LUNG_N09,Myeloid cells,Alveolar Mac,nLung
+TTGAACGTCTTAGCCC_LUNG_N18,LUNG_N18,Myeloid cells,CD1c+ DCs,nLung
+AAACGGGCACTCAGGC_LUNG_N19,LUNG_N19,Myeloid cells,Monocytes,nLung
+CGCTATCTCACCTTAT_LUNG_N20,LUNG_N20,Myeloid cells,Alveolar Mac,nLung
+CGGAGTCGTGGAAAGA_LUNG_N28,LUNG_N28,Myeloid cells,Alveolar Mac,nLung
+GTCTCGTAGTAATCCC_LUNG_N30,LUNG_N30,Myeloid cells,Monocytes,nLung
+AATCCAGCACGACTCG_LUNG_N31,LUNG_N31,Myeloid cells,mo-Mac,nLung
+TGAGGGATCGCAAACT_LUNG_N34,LUNG_N34,Myeloid cells,CD1c+ DCs,nLung
+TACCTTAGTTACGCGC_LUNG_T06,LUNG_T06,Myeloid cells,CD163+CD14+ DCs,tLung
+CTGGTCTCACGGTAGA_LUNG_T08,LUNG_T08,Myeloid cells,CD163+CD14+ DCs,tLung
+CGCGGTAGTCAACTGT_LUNG_T09,LUNG_T09,Myeloid cells,mo-Mac,tLung
+CACACAAGTCCTCTTG_LUNG_T18,LUNG_T18,Myeloid cells,mo-Mac,tLung
+AGGCCACAGACAGGCT_LUNG_T19,LUNG_T19,Myeloid cells,Alveolar Mac,tLung
+TAAGAGATCGCGCCAA_LUNG_T20,LUNG_T20,Myeloid cells,CD163+CD14+ DCs,tLung
+TGCTGCTGTACCGTTA_LUNG_T25,LUNG_T25,Myeloid cells,mo-Mac,tLung
+AGCCTAAGTAGCGTCC_LUNG_T28,LUNG_T28,Myeloid cells,mo-Mac,tLung
+GGAGCAAGTGTCCTCT_LUNG_T30,LUNG_T30,Myeloid cells,Alveolar Mac,tLung
+TCCACACTCCTCATTA_LUNG_T31,LUNG_T31,Myeloid cells,Monocytes,tLung
+AACCATGGTGAAATCA_LUNG_T34,LUNG_T34,Myeloid cells,Alveolar Mac,tLung
+GGGAATGTCAGATAAG_NS_02,NS_02,Myeloid cells,CD163+CD14+ DCs,mBrain
+GTCGGGTTCGTAGGAG_NS_03,NS_03,Myeloid cells,mo-Mac,mBrain
+GTAACGTGTGTAACGG_NS_04,NS_04,Myeloid cells,mo-Mac,mBrain
+CTCGGAGTCTCTGAGA_NS_06,NS_06,Myeloid cells,Undetermined,mBrain
+TTTGGTTGTGAACCTT_NS_07,NS_07,Myeloid cells,mo-Mac,mBrain
+TTCCCAGGTAAACACA_NS_12,NS_12,Myeloid cells,Alveolar Mac,mBrain
+GGACAAGAGGTTACCT_NS_13,NS_13,Myeloid cells,mo-Mac,mBrain
+TGCGTGGGTGGCTCCA_NS_16,NS_16,Myeloid cells,mo-Mac,mBrain
+CAGTAACTCAGTTTGG_NS_17,NS_17,Myeloid cells,Microglia/Mac,mBrain
+CTCAGAATCCCATTAT_NS_19,NS_19,Myeloid cells,mo-Mac,mBrain
+GCCTCTAAGAATAGGG_BRONCHO_11,BRONCHO_11,Myeloid cells,mo-Mac,mLN
+CAACTAGGTCTAGGTT_BRONCHO_58,BRONCHO_58,Myeloid cells,Undetermined,tL/B
+ACGTCAACATGCTAGT_EBUS_06,EBUS_06,Myeloid cells,Undetermined,tL/B
+GCGAGAAAGCGAGAAA_EBUS_10,EBUS_10,Myeloid cells,Undetermined,mLN
+TCATTACTCTAACTCT_EBUS_12,EBUS_12,Myeloid cells,mo-Mac,mLN
+ATTATCCTCCGCTGTT_EBUS_13,EBUS_13,Myeloid cells,Undetermined,mLN
+GCAATCAGTCTTGCGG_EBUS_15,EBUS_15,Myeloid cells,Undetermined,mLN
+GACGCGTCAGACTCGC_EBUS_19,EBUS_19,Myeloid cells,mo-Mac,mLN
+GACTACAAGCTAACAA_EBUS_28,EBUS_28,Myeloid cells,CD163+CD14+ DCs,tL/B
+AGAGCGAGTGGCCCTA_EBUS_49,EBUS_49,Myeloid cells,Alveolar Mac,tL/B
+GCGCGATAGGTAAACT_EBUS_51,EBUS_51,Myeloid cells,CD163+CD14+ DCs,mLN
+TTCTACACAGTATCTG_EFFUSION_06,EFFUSION_06,Myeloid cells,Pleural Mac,PE
+CGCCAAGGTGCCTGTG_EFFUSION_11,EFFUSION_11,Myeloid cells,Pleural Mac,PE
+GCTGCTTTCAGCATGT_EFFUSION_12,EFFUSION_12,Myeloid cells,Pleural Mac,PE
+TGAGCCGTCGCCTGAG_EFFUSION_13,EFFUSION_13,Myeloid cells,Pleural Mac,PE
+GTGTGCGAGCGTGAGT_EFFUSION_64,EFFUSION_64,Myeloid cells,Pleural Mac,PE
+CGATCGGTCTGTCTCG_LN_01,LN_01,Myeloid cells,CD141+ DCs,nLN
+GTAACTGAGTTATCGC_LN_02,LN_02,Myeloid cells,Undetermined,nLN
+AGCTCCTCATCAGTCA_LN_03,LN_03,Myeloid cells,Activated DCs,nLN
+CGATTGAAGCAACGGT_LN_04,LN_04,Myeloid cells,Undetermined,nLN
+CACAAACCATTGCGGC_LN_05,LN_05,Myeloid cells,Undetermined,nLN
+GATGCTATCCTTTCGG_LN_06,LN_06,Myeloid cells,Monocytes,nLN
+GTATTCTCACCATCCT_LN_07,LN_07,Myeloid cells,Undetermined,nLN
+TATCAGGCATTGGTAC_LN_08,LN_08,Myeloid cells,Undetermined,nLN
+GTCGTAAGTCAACATC_LN_11,LN_11,Myeloid cells,Undetermined,nLN
+TTGTAGGTCCAAACTG_LN_12,LN_12,Myeloid cells,Undetermined,nLN
+GTACTTTTCAACGGCC_LUNG_N01,LUNG_N01,Myeloid cells,CD1c+ DCs,nLung
+TAGTTGGTCAATAAGG_LUNG_N06,LUNG_N06,Myeloid cells,Alveolar Mac,nLung
+CTTACCGAGAGGACGG_LUNG_N08,LUNG_N08,Myeloid cells,Monocytes,nLung
+GTCGTAACAATGGTCT_LUNG_N09,LUNG_N09,Myeloid cells,Alveolar Mac,nLung
+ACCTTTAAGACTGTAA_LUNG_N18,LUNG_N18,Myeloid cells,Alveolar Mac,nLung
+TACAGTGGTGGTGTAG_LUNG_N19,LUNG_N19,Myeloid cells,CD1c+ DCs,nLung
+AGCGTATCATTCCTGC_LUNG_N20,LUNG_N20,Myeloid cells,Alveolar Mac,nLung
+AGCTCTCCACGGCTAC_LUNG_N28,LUNG_N28,Myeloid cells,Alveolar Mac,nLung
+GGGAGATAGAGTGAGA_LUNG_N30,LUNG_N30,Myeloid cells,Alveolar Mac,nLung
+TGCTACCAGGTTCCTA_LUNG_N31,LUNG_N31,Myeloid cells,Alveolar Mac,nLung
+GAACATCGTTAAGACA_LUNG_N34,LUNG_N34,Myeloid cells,Alveolar Mac,nLung
+AGTCTTTGTTTACTCT_LUNG_T06,LUNG_T06,Myeloid cells,CD163+CD14+ DCs,tLung
+TACCTATAGTGAAGTT_LUNG_T08,LUNG_T08,Myeloid cells,CD163+CD14+ DCs,tLung
+ACCGTAAGTAAACACA_LUNG_T09,LUNG_T09,Myeloid cells,mo-Mac,tLung
+CACATTTCATATACCG_LUNG_T18,LUNG_T18,Myeloid cells,Undetermined,tLung
+CATGCCTGTAAGTGGC_LUNG_T19,LUNG_T19,Myeloid cells,mo-Mac,tLung
+GCATACACACCAGTTA_LUNG_T20,LUNG_T20,Myeloid cells,mo-Mac,tLung
+TAGACCACATGTAGTC_LUNG_T25,LUNG_T25,Myeloid cells,mo-Mac,tLung
+TTCGAAGCACAGCGTC_LUNG_T28,LUNG_T28,Myeloid cells,mo-Mac,tLung
+CGATTGATCCAAACAC_LUNG_T30,LUNG_T30,Myeloid cells,Alveolar Mac,tLung
+CAGAGAGGTACCGTTA_LUNG_T31,LUNG_T31,Myeloid cells,Alveolar Mac,tLung
+GACCAATGTGGACGAT_LUNG_T34,LUNG_T34,Myeloid cells,mo-Mac,tLung
+GACTGCGCATCGGGTC_NS_02,NS_02,Myeloid cells,CD163+CD14+ DCs,mBrain
+GTACGTAGTGACGGTA_NS_03,NS_03,Myeloid cells,Monocytes,mBrain
+ACTGCTCGTGGCTCCA_NS_04,NS_04,Myeloid cells,mo-Mac,mBrain
+CGCTATCGTCCCTACT_NS_06,NS_06,Myeloid cells,mo-Mac,mBrain
+GGAACTTGTCGAGTTT_NS_07,NS_07,Myeloid cells,mo-Mac,mBrain
+CTTAGGAGTGTAAGTA_NS_12,NS_12,Myeloid cells,mo-Mac,mBrain
+CTCGGGAGTTATTCTC_NS_13,NS_13,Myeloid cells,mo-Mac,mBrain
+ATTCTACCATCTGGTA_NS_16,NS_16,Myeloid cells,mo-Mac,mBrain
+TAGAGCTAGGATCGCA_NS_17,NS_17,Myeloid cells,Microglia/Mac,mBrain
+TCGGGACGTCGAGTTT_NS_19,NS_19,Myeloid cells,mo-Mac,mBrain
+ACACCGGGTTGATTGC_BRONCHO_11,BRONCHO_11,Myeloid cells,Undetermined,mLN
+CTACATTCACATCTTT_BRONCHO_58,BRONCHO_58,Myeloid cells,mo-Mac,tL/B
+GCTGCGATCCGAAGAG_EBUS_06,EBUS_06,Myeloid cells,Monocytes,tL/B
+AGCAGCCTCAACACGT_EBUS_10,EBUS_10,Myeloid cells,mo-Mac,mLN
+CCATTCGAGGGAACGG_EBUS_12,EBUS_12,Myeloid cells,mo-Mac,mLN
+TTTGTCACACAGACTT_EBUS_13,EBUS_13,Myeloid cells,mo-Mac,mLN
+AAAGCAATCCACGACG_EBUS_15,EBUS_15,Myeloid cells,Undetermined,mLN
+TGGGAAGGTATCACCA_EBUS_19,EBUS_19,Myeloid cells,Undetermined,mLN
+CGTTCTGAGAGCTATA_EBUS_28,EBUS_28,Myeloid cells,CD1c+ DCs,tL/B
+GGCAATTAGACAATAC_EBUS_49,EBUS_49,Myeloid cells,Monocytes,tL/B
+CTTCTCTAGAGACTTA_EBUS_51,EBUS_51,Myeloid cells,mo-Mac,mLN
+CTGCCTAAGGATGTAT_EFFUSION_06,EFFUSION_06,Myeloid cells,Undetermined,PE
+GTACTTTCATCGACGC_EFFUSION_11,EFFUSION_11,Myeloid cells,Pleural Mac,PE
+TGCGTGGCAGACAAAT_EFFUSION_12,EFFUSION_12,Myeloid cells,Pleural Mac,PE
+TACGGGCAGTCTCCTC_EFFUSION_13,EFFUSION_13,Myeloid cells,Pleural Mac,PE
+CTGTTTACACTCAGGC_EFFUSION_64,EFFUSION_64,Myeloid cells,Activated DCs,PE
+CACCTTGCACCCTATC_LN_01,LN_01,Myeloid cells,Undetermined,nLN
+CTTTGCGGTTCCCGAG_LN_02,LN_02,Myeloid cells,Undetermined,nLN
+CCTTCCCGTATTCTCT_LN_03,LN_03,Myeloid cells,Undetermined,nLN
+CTTGGCTGTAGGGACT_LN_04,LN_04,Myeloid cells,Activated DCs,nLN
+CACAGGCAGAGAACAG_LN_05,LN_05,Myeloid cells,mo-Mac,nLN
+GGGCACTCAGCTGTTA_LN_06,LN_06,Myeloid cells,CD1c+ DCs,nLN
+ACATCAGCAGTAAGAT_LN_07,LN_07,Myeloid cells,Undetermined,nLN
+ATCTACTAGCAAATCA_LN_08,LN_08,Myeloid cells,Undetermined,nLN
+TCCACACAGAGTACAT_LN_11,LN_11,Myeloid cells,Activated DCs,nLN
+GGAATAAAGCCCAGCT_LN_12,LN_12,Myeloid cells,Undetermined,nLN
+GGACAAGCATGAGCGA_LUNG_N01,LUNG_N01,Myeloid cells,Monocytes,nLung
+CATATGGAGTTGAGTA_LUNG_N06,LUNG_N06,Myeloid cells,Alveolar Mac,nLung
+ACTTACTGTGGCTCCA_LUNG_N08,LUNG_N08,Myeloid cells,Alveolar Mac,nLung
+GAACCTATCAGCATGT_LUNG_N09,LUNG_N09,Myeloid cells,Monocytes,nLung
+CACTCCAGTAAGTGGC_LUNG_N18,LUNG_N18,Myeloid cells,Alveolar Mac,nLung
+GATTCAGGTTCAGTAC_LUNG_N19,LUNG_N19,Myeloid cells,Alveolar Mac,nLung
+GCACATATCCCATTAT_LUNG_N20,LUNG_N20,Myeloid cells,Alveolar Mac,nLung
+TTGCGTCGTATGAAAC_LUNG_N28,LUNG_N28,Myeloid cells,Monocytes,nLung
+AAGACCTAGAAACCGC_LUNG_N30,LUNG_N30,Myeloid cells,Alveolar Mac,nLung
+TGCCCTATCGAGCCCA_LUNG_N31,LUNG_N31,Myeloid cells,mo-Mac,nLung
+GGCAATTTCAATAAGG_LUNG_N34,LUNG_N34,Myeloid cells,CD1c+ DCs,nLung
+GTCAAGTAGGAACTGC_LUNG_T06,LUNG_T06,Myeloid cells,CD163+CD14+ DCs,tLung
+AGATTGCCAGCTGTTA_LUNG_T08,LUNG_T08,Myeloid cells,CD163+CD14+ DCs,tLung
+TGCGGGTAGAAGGGTA_LUNG_T09,LUNG_T09,Myeloid cells,mo-Mac,tLung
+GTGCGGTAGCCCAACC_LUNG_T18,LUNG_T18,Myeloid cells,mo-Mac,tLung
+TCGGGACTCGTTGCCT_LUNG_T19,LUNG_T19,Myeloid cells,Alveolar Mac,tLung
+TCTGAGAGTAATCACC_LUNG_T20,LUNG_T20,Myeloid cells,CD1c+ DCs,tLung
+CGTCACTAGTTCGATC_LUNG_T25,LUNG_T25,Myeloid cells,mo-Mac,tLung
+ACTTACTGTCAGATAA_LUNG_T28,LUNG_T28,Myeloid cells,Monocytes,tLung
+TTTACTGAGGGAGTAA_LUNG_T30,LUNG_T30,Myeloid cells,Alveolar Mac,tLung
+CAGCTAACAACCGCCA_LUNG_T31,LUNG_T31,Myeloid cells,mo-Mac,tLung
+TCAGGTAAGCTAAGAT_LUNG_T34,LUNG_T34,Myeloid cells,CD163+CD14+ DCs,tLung
+TAAACCGTCTATCCTA_NS_02,NS_02,Myeloid cells,mo-Mac,mBrain
+TCCACACCAGGATCGA_NS_03,NS_03,Myeloid cells,Monocytes,mBrain
+TAGTTGGCATGGGAAC_NS_04,NS_04,Myeloid cells,mo-Mac,mBrain
+CAAGTTGAGGGAACGG_NS_06,NS_06,Myeloid cells,mo-Mac,mBrain
+CCACGGAGTGAGCGAT_NS_07,NS_07,Myeloid cells,mo-Mac,mBrain
+AGAGCGACAAGGACTG_NS_12,NS_12,Myeloid cells,Undetermined,mBrain
+CACTCCAAGTGCAAGC_NS_13,NS_13,Myeloid cells,mo-Mac,mBrain
+GTCACAATCCACGTTC_NS_16,NS_16,Myeloid cells,mo-Mac,mBrain
+CTTACCGAGTTTGCGT_NS_17,NS_17,Myeloid cells,Microglia/Mac,mBrain
+TTTGGTTCACCGAAAG_NS_19,NS_19,Myeloid cells,mo-Mac,mBrain
+CTACGTCTCCGCTGTT_BRONCHO_11,BRONCHO_11,Myeloid cells,mo-Mac,mLN
+GCGACCAAGAATCTCC_BRONCHO_58,BRONCHO_58,Myeloid cells,mo-Mac,tL/B
+AACACGTAGGTGCACA_EBUS_06,EBUS_06,Myeloid cells,Undetermined,tL/B
+TAGACCAGTCTACCTC_EBUS_10,EBUS_10,Myeloid cells,mo-Mac,mLN
+TGAGAGGAGATGAGAG_EBUS_12,EBUS_12,Myeloid cells,CD207+CD1a+ LCs,mLN
+GGGACCTGTAGTACCT_EBUS_13,EBUS_13,Myeloid cells,mo-Mac,mLN
+TGCGCAGAGCTAGTGG_EBUS_15,EBUS_15,Myeloid cells,mo-Mac,mLN
+GCTGCAGGTAAGGGAA_EBUS_19,EBUS_19,Myeloid cells,mo-Mac,mLN
+CGCTATCCAAGTTCTG_EBUS_28,EBUS_28,Myeloid cells,CD163+CD14+ DCs,tL/B
+AACTTTCCAAGGTTTC_EBUS_49,EBUS_49,Myeloid cells,Monocytes,tL/B
+GACTGCGCAGGGTTAG_EBUS_51,EBUS_51,Myeloid cells,mo-Mac,mLN
+CACAAACTCAAGATCC_EFFUSION_06,EFFUSION_06,Myeloid cells,Pleural Mac,PE
+AAAGATGTCCAGGGCT_EFFUSION_11,EFFUSION_11,Myeloid cells,Pleural Mac,PE
+TGGCGCAAGACCTAGG_EFFUSION_12,EFFUSION_12,Myeloid cells,Pleural Mac,PE
+ACGAGGACAGGGTATG_EFFUSION_13,EFFUSION_13,Myeloid cells,Pleural Mac,PE
+CAGCTAACAGTACACT_EFFUSION_64,EFFUSION_64,Myeloid cells,Pleural Mac,PE
+TCTGAGAAGGTTACCT_LN_01,LN_01,Myeloid cells,Undetermined,nLN
+CTCGGAGGTTCTGTTT_LN_02,LN_02,Myeloid cells,Undetermined,nLN
+GTGCATATCCCATTTA_LN_03,LN_03,Myeloid cells,CD1c+ DCs,nLN
+AGAGCTTAGCGTAGTG_LN_04,LN_04,Myeloid cells,Undetermined,nLN
+CATCAGACAACGATCT_LN_05,LN_05,Myeloid cells,CD1c+ DCs,nLN
+TGACGGCGTTAGTGGG_LN_06,LN_06,Myeloid cells,Undetermined,nLN
+CCTAGCTAGCGAAGGG_LN_07,LN_07,Myeloid cells,CD1c+ DCs,nLN
+TGGACGCCATTTGCTT_LN_08,LN_08,Myeloid cells,CD1c+ DCs,nLN
+CTGCTGTAGGAGTTTA_LN_11,LN_11,Myeloid cells,Undetermined,nLN
+CCCAATCCATCCTAGA_LN_12,LN_12,Myeloid cells,Undetermined,nLN
+GCTCTGTCATGCTGGC_LUNG_N01,LUNG_N01,Myeloid cells,Monocytes,nLung
+ATGGGAGGTCACTTCC_LUNG_N06,LUNG_N06,Myeloid cells,Alveolar Mac,nLung
+GCACTCTCACGGTAAG_LUNG_N08,LUNG_N08,Myeloid cells,Alveolar Mac,nLung
+CCTTTCTTCAGCTCGG_LUNG_N09,LUNG_N09,Myeloid cells,Alveolar Mac,nLung
+AAACCTGTCTCGCTTG_LUNG_N18,LUNG_N18,Myeloid cells,Alveolar Mac,nLung
+GACGTGCCAAGGACAC_LUNG_N19,LUNG_N19,Myeloid cells,CD141+ DCs,nLung
+AGATCTGGTGCCTTGG_LUNG_N20,LUNG_N20,Myeloid cells,Alveolar Mac,nLung
+GTACTCCAGCTGCGAA_LUNG_N28,LUNG_N28,Myeloid cells,CD1c+ DCs,nLung
+AGCCTAACACGTAAGG_LUNG_N30,LUNG_N30,Myeloid cells,mo-Mac,nLung
+TTAGTTCGTAGCGTGA_LUNG_N31,LUNG_N31,Myeloid cells,Monocytes,nLung
+GGAGCAAAGCGATGAC_LUNG_N34,LUNG_N34,Myeloid cells,Alveolar Mac,nLung
+GAGGTGAGTAGCGTCC_LUNG_T06,LUNG_T06,Myeloid cells,Undetermined,tLung
+TCTCTAACAGGTCGTC_LUNG_T08,LUNG_T08,Myeloid cells,CD163+CD14+ DCs,tLung
+CATTATCCAAGACACG_LUNG_T09,LUNG_T09,Myeloid cells,Monocytes,tLung
+CCCTCCTTCCGATATG_LUNG_T18,LUNG_T18,Myeloid cells,mo-Mac,tLung
+CGGTTAATCAACACAC_LUNG_T19,LUNG_T19,Myeloid cells,mo-Mac,tLung
+CATGCCTTCTTTCCTC_LUNG_T20,LUNG_T20,Myeloid cells,Alveolar Mac,tLung
+GTGTGCGCATGGAATA_LUNG_T25,LUNG_T25,Myeloid cells,mo-Mac,tLung
+GCGGGTTAGCACCGCT_LUNG_T28,LUNG_T28,Myeloid cells,mo-Mac,tLung
+ACATCAGCATGAGCGA_LUNG_T30,LUNG_T30,Myeloid cells,Alveolar Mac,tLung
+AGGCCACCATGTAGTC_LUNG_T31,LUNG_T31,Myeloid cells,mo-Mac,tLung
+GGACATTAGCGCTCCA_LUNG_T34,LUNG_T34,Myeloid cells,mo-Mac,tLung
+GAGCAGATCGGAGGTA_NS_02,NS_02,Myeloid cells,Monocytes,mBrain
+GGACATTAGTGTGAAT_NS_03,NS_03,Myeloid cells,Monocytes,mBrain
+TCAGGATTCTCACATT_NS_04,NS_04,Myeloid cells,Undetermined,mBrain
+GGGCATCGTTGTACAC_NS_06,NS_06,Myeloid cells,Undetermined,mBrain
+CTCATTAAGACAGAGA_NS_07,NS_07,Myeloid cells,Undetermined,mBrain
+CTCTACGAGAATTGTG_NS_12,NS_12,Myeloid cells,mo-Mac,mBrain
+TGAGCCGGTAGCGTCC_NS_13,NS_13,Myeloid cells,Undetermined,mBrain
+TACGGATCACCTTGTC_NS_16,NS_16,Myeloid cells,mo-Mac,mBrain
+GGACAGAGTGCGAAAC_NS_17,NS_17,Myeloid cells,Microglia/Mac,mBrain
+CCTATTAAGTAGCGGT_NS_19,NS_19,Myeloid cells,mo-Mac,mBrain
+CGTGAGCTCTTATCTG_BRONCHO_11,BRONCHO_11,Myeloid cells,mo-Mac,mLN
+CACAGGCCAAAGTGCG_BRONCHO_58,BRONCHO_58,Myeloid cells,Monocytes,tL/B
+CTACACCAGACCCACC_EBUS_06,EBUS_06,Myeloid cells,Monocytes,tL/B
+TCCCGATAGTATCTCG_EBUS_10,EBUS_10,Myeloid cells,Undetermined,mLN
+AAACCTGTCGTACGGC_EBUS_12,EBUS_12,Myeloid cells,mo-Mac,mLN
+GAACCTAAGGTGATTA_EBUS_13,EBUS_13,Myeloid cells,CD141+ DCs,mLN
+CTAAGACAGTGGGCTA_EBUS_15,EBUS_15,Myeloid cells,mo-Mac,mLN
+GGACAAGGTCTGCAAT_EBUS_19,EBUS_19,Myeloid cells,Undetermined,mLN
+ACATGGTAGGCGATAC_EBUS_28,EBUS_28,Myeloid cells,Undetermined,tL/B
+CTGAAACCATGAACCT_EBUS_49,EBUS_49,Myeloid cells,Monocytes,tL/B
+GTTCGGGAGAAGGACA_EBUS_51,EBUS_51,Myeloid cells,Alveolar Mac,mLN
+CCTAGCTCACGCCAGT_EFFUSION_06,EFFUSION_06,Myeloid cells,Undetermined,PE
+GATTCAGGTTGGTGGA_EFFUSION_11,EFFUSION_11,Myeloid cells,Pleural Mac,PE
+TATCAGGCAAAGTCAA_EFFUSION_12,EFFUSION_12,Myeloid cells,Pleural Mac,PE
+TGAGAGGAGATGCCTT_EFFUSION_13,EFFUSION_13,Myeloid cells,Pleural Mac,PE
+TTAGTTCTCCCTAACC_EFFUSION_64,EFFUSION_64,Myeloid cells,Pleural Mac,PE
+GATGCTACATGCAATC_LN_01,LN_01,Myeloid cells,Activated DCs,nLN
+TAGAGCTGTAGGAGTC_LN_02,LN_02,Myeloid cells,Undetermined,nLN
+CCTAGCTTCCTCAATT_BRONCHO_11,BRONCHO_11,T/NK cells,Naive CD4+ T,mLN
+TACTCGCTCCTAGAAC_BRONCHO_58,BRONCHO_58,T/NK cells,Exhausted Tfh,tL/B
+TACACGATCAGTTTGG_EBUS_06,EBUS_06,T/NK cells,Naive CD4+ T,tL/B
+GGAGCAACATCCCATC_EBUS_10,EBUS_10,T/NK cells,Treg,mLN
+TGAGAGGAGAATTCCC_EBUS_12,EBUS_12,T/NK cells,Naive CD4+ T,mLN
+TTCCCAGAGCGTTTAC_EBUS_13,EBUS_13,T/NK cells,CD4+ Th,mLN
+TACCTATCATTAGGCT_EBUS_15,EBUS_15,T/NK cells,NK,mLN
+CCTAAAGGTGGGTATG_EBUS_19,EBUS_19,T/NK cells,Naive CD4+ T,mLN
+ACCAGTAGTACTCTCC_EBUS_28,EBUS_28,T/NK cells,CD4+ Th,tL/B
+ACTATCTTCTATCCTA_EBUS_49,EBUS_49,T/NK cells,NK,tL/B
+TCACAAGTCATTCACT_EBUS_51,EBUS_51,T/NK cells,NK,mLN
+CTACCCAAGAAGATTC_EFFUSION_06,EFFUSION_06,T/NK cells,CD8 low T,PE
+CTTCTCTTCCACGACG_EFFUSION_11,EFFUSION_11,T/NK cells,Naive CD8+ T,PE
+ATTATCCAGGGATCTG_EFFUSION_12,EFFUSION_12,T/NK cells,CD8 low T,PE
+GGAAAGCTCTACTTAC_EFFUSION_13,EFFUSION_13,T/NK cells,Naive CD4+ T,PE
+ACGATACCATCCGTGG_EFFUSION_64,EFFUSION_64,T/NK cells,Naive CD4+ T,PE
+TGGACGCCATCCGCGA_LN_01,LN_01,T/NK cells,CD4+ Th,nLN
+TCAATCTTCCTCATTA_LN_02,LN_02,T/NK cells,Naive CD4+ T,nLN
+ACTGTCCCATTATCTC_LN_03,LN_03,T/NK cells,Naive CD8+ T,nLN
+CGTCTACAGCCTCGTG_LN_04,LN_04,T/NK cells,CD4+ Th,nLN
+TAGTTGGCACCGAAAG_LN_05,LN_05,T/NK cells,Naive CD4+ T,nLN
+GCTCTGTGTCGGGTCT_LN_06,LN_06,T/NK cells,Naive CD4+ T,nLN
+ATGTGTGCAGGTCGTC_LN_07,LN_07,T/NK cells,Naive CD4+ T,nLN
+TCGTACCGTACCGTTA_LN_08,LN_08,T/NK cells,Naive CD4+ T,nLN
+ACTGAACCATGAAGTA_LN_11,LN_11,T/NK cells,Naive CD4+ T,nLN
+CAACCTCTCGGTTCGG_LN_12,LN_12,T/NK cells,Naive CD4+ T,nLN
+TGTATTCTCCTTTCTC_LUNG_N01,LUNG_N01,T/NK cells,Cytotoxic CD8+ T,nLung
+ATCCGAACACATCCGG_LUNG_N06,LUNG_N06,T/NK cells,Cytotoxic CD8+ T,nLung
+TGGTTCCGTCGCGAAA_LUNG_N08,LUNG_N08,T/NK cells,CD4+ Th,nLung
+CTGAAACAGTTGAGAT_LUNG_N09,LUNG_N09,T/NK cells,CD4+ Th,nLung
+CATGACATCCATTCTA_LUNG_N18,LUNG_N18,T/NK cells,CD4+ Th,nLung
+GAGTCCGTCTCGCATC_LUNG_N19,LUNG_N19,T/NK cells,CD4+ Th,nLung
+TACTTACGTAAGAGAG_LUNG_N20,LUNG_N20,T/NK cells,CD4+ Th,nLung
+ATAACGCCAGCCAATT_LUNG_N28,LUNG_N28,T/NK cells,CD8 low T,nLung
+GTTCATTTCTAACTTC_LUNG_N30,LUNG_N30,T/NK cells,CD4+ Th,nLung
+CCTCAGTGTGTAAGTA_LUNG_N31,LUNG_N31,T/NK cells,Cytotoxic CD8+ T,nLung
+AAATGCCTCGGCGCAT_LUNG_N34,LUNG_N34,T/NK cells,NK,nLung
+TGCGTGGCAATACGCT_LUNG_T06,LUNG_T06,T/NK cells,CD4+ Th,tLung
+GTACTTTAGGCCGAAT_LUNG_T08,LUNG_T08,T/NK cells,CD8+/CD4+ Mixed Th,tLung
+GGCTGGTGTCTAACGT_LUNG_T09,LUNG_T09,T/NK cells,Exhausted CD8+ T,tLung
+AGCAGCCCATTTCAGG_LUNG_T18,LUNG_T18,T/NK cells,Treg,tLung
+CCAATCCCATCGATTG_LUNG_T19,LUNG_T19,T/NK cells,Exhausted CD8+ T,tLung
+ACCAGTAAGTGGAGAA_LUNG_T20,LUNG_T20,T/NK cells,Naive CD4+ T,tLung
+TTAGGACTCAATCTCT_LUNG_T25,LUNG_T25,T/NK cells,Treg,tLung
+GTACTCCTCTCGCATC_LUNG_T28,LUNG_T28,T/NK cells,CD8+/CD4+ Mixed Th,tLung
+TGGGAAGGTCATCGGC_LUNG_T30,LUNG_T30,T/NK cells,Exhausted Tfh,tLung
+CAGTAACAGATCCTGT_LUNG_T31,LUNG_T31,T/NK cells,CD4+ Th,tLung
+TCAGATGAGTCGCCGT_LUNG_T34,LUNG_T34,T/NK cells,NK,tLung
+GTTCATTTCTGGCGAC_NS_02,NS_02,T/NK cells,Treg,mBrain
+TCTCTAATCCTTAATC_NS_03,NS_03,T/NK cells,CD8 low T,mBrain
+TTGTAGGAGTCATCCA_NS_04,NS_04,T/NK cells,Exhausted CD8+ T,mBrain
+GACCAATCATCACAAC_NS_06,NS_06,T/NK cells,Exhausted CD8+ T,mBrain
+CGAATGTCATCCTAGA_NS_07,NS_07,T/NK cells,Naive CD4+ T,mBrain
+GTTAAGCCAATTGCTG_NS_12,NS_12,T/NK cells,CD4+ Th,mBrain
+ACACCCTGTCGACTAT_NS_13,NS_13,T/NK cells,Undetermined,mBrain
+CCTCTGATCACGCGGT_NS_16,NS_16,T/NK cells,Exhausted CD8+ T,mBrain
+AAAGCAACACTGCCAG_NS_17,NS_17,T/NK cells,CD4+ Th,mBrain
+CCTTACGAGGTGCTTT_NS_19,NS_19,T/NK cells,Naive CD4+ T,mBrain
+GATCGATCATCGTCGG_BRONCHO_11,BRONCHO_11,T/NK cells,CD8 low T,mLN
+GTATCTTGTCTAGCCG_BRONCHO_58,BRONCHO_58,T/NK cells,Exhausted CD8+ T,tL/B
+CTAATGGGTGCGATAG_EBUS_06,EBUS_06,T/NK cells,Naive CD4+ T,tL/B
+TACGGTATCAAGCCTA_EBUS_10,EBUS_10,T/NK cells,Treg,mLN
+GTAGGCCCAGCTCGCA_EBUS_12,EBUS_12,T/NK cells,Naive CD4+ T,mLN
+GAATAAGGTCTCGTTC_EBUS_13,EBUS_13,T/NK cells,Naive CD4+ T,mLN
+CACTCCAGTAGCGATG_EBUS_15,EBUS_15,T/NK cells,NK,mLN
+CGAACATAGTTATCGC_EBUS_19,EBUS_19,T/NK cells,CD4+ Th,mLN
+ACGTCAAAGGCGTACA_EBUS_28,EBUS_28,T/NK cells,NK,tL/B
+AGAGCGATCGAGAGCA_EBUS_49,EBUS_49,T/NK cells,Naive CD4+ T,tL/B
+TCTCTAAGTAAGGGAA_EBUS_51,EBUS_51,T/NK cells,NK,mLN
+GTCGGGTGTCTAGTCA_EFFUSION_06,EFFUSION_06,T/NK cells,Naive CD4+ T,PE
+ATGAGGGGTAGCACGA_EFFUSION_11,EFFUSION_11,T/NK cells,Exhausted CD8+ T,PE
+AGTTGGTGTGTCGCTG_EFFUSION_12,EFFUSION_12,T/NK cells,Naive CD4+ T,PE
+GGGCACTTCGCCGTGA_EFFUSION_13,EFFUSION_13,T/NK cells,Naive CD4+ T,PE
+GATGAAATCGGTTCGG_EFFUSION_64,EFFUSION_64,T/NK cells,Naive CD4+ T,PE
+GTTCATTAGCTATGCT_LN_01,LN_01,T/NK cells,Naive CD4+ T,nLN
+TCAGCTCAGCGTTGCC_LN_02,LN_02,T/NK cells,Naive CD4+ T,nLN
+GGACAAGCAGGATCGA_LN_03,LN_03,T/NK cells,Naive CD4+ T,nLN
+CACATTTAGGGTATCG_LN_04,LN_04,T/NK cells,Naive CD4+ T,nLN
+AGTGTCACAGATCCAT_LN_05,LN_05,T/NK cells,Naive CD4+ T,nLN
+CATCCACGTAGCAAAT_LN_06,LN_06,T/NK cells,Naive CD4+ T,nLN
+CAGAGAGGTTGGTGGA_LN_07,LN_07,T/NK cells,Naive CD4+ T,nLN
+GGCAATTTCGCTGATA_LN_08,LN_08,T/NK cells,Treg,nLN
+CCAATCCGTCAATACC_LN_11,LN_11,T/NK cells,Naive CD4+ T,nLN
+AGCTTGACATCTGGTA_LN_12,LN_12,T/NK cells,Naive CD4+ T,nLN
+TACTCATAGCGATTCT_LUNG_N01,LUNG_N01,T/NK cells,Cytotoxic CD8+ T,nLung
+TGATTTCTCGACCAGC_LUNG_N06,LUNG_N06,T/NK cells,CD4+ Th,nLung
+GTCGTAATCTGGTGTA_LUNG_N08,LUNG_N08,T/NK cells,CD4+ Th,nLung
+GCGCGATGTTGGGACA_LUNG_N09,LUNG_N09,T/NK cells,Undetermined,nLung
+GGGTCTGAGTCATCCA_LUNG_N18,LUNG_N18,T/NK cells,CD4+ Th,nLung
+CAAGAAAGTGAGGCTA_LUNG_N19,LUNG_N19,T/NK cells,Undetermined,nLung
+TTCTACACATGCCCGA_LUNG_N20,LUNG_N20,T/NK cells,CD4+ Th,nLung
+CATGGCGAGCCACGTC_LUNG_N28,LUNG_N28,T/NK cells,NK,nLung
+GGAACTTTCGCGTAGC_LUNG_N30,LUNG_N30,T/NK cells,NK,nLung
+CCACTACGTGTGGTTT_LUNG_N31,LUNG_N31,T/NK cells,NK,nLung
+GCTTCCAGTAACGACG_LUNG_N34,LUNG_N34,T/NK cells,CD4+ Th,nLung
+CTAATGGGTGACTACT_LUNG_T06,LUNG_T06,T/NK cells,CD4+ Th,tLung
+TACTTACGTACTTCTT_LUNG_T08,LUNG_T08,T/NK cells,CD8+/CD4+ Mixed Th,tLung
+GGACAGAGTCATGCAT_LUNG_T09,LUNG_T09,T/NK cells,NK,tLung
+GTCATTTTCTATCCTA_LUNG_T18,LUNG_T18,T/NK cells,CD4+ Th,tLung
+TATCAGGCATCTCGCT_LUNG_T19,LUNG_T19,T/NK cells,Treg,tLung
+ACTGAACCAGGGAGAG_LUNG_T20,LUNG_T20,T/NK cells,Exhausted Tfh,tLung
+CTTAGGAGTGCAGGTA_LUNG_T25,LUNG_T25,T/NK cells,Treg,tLung
+AAATGCCTCTTGCCGT_LUNG_T28,LUNG_T28,T/NK cells,Treg,tLung
+TGCTGCTCATACTACG_LUNG_T30,LUNG_T30,T/NK cells,CD4+ Th,tLung
+GATCTAGCAAAGGAAG_LUNG_T31,LUNG_T31,T/NK cells,CD8+/CD4+ Mixed Th,tLung
+ACCTTTACAGGTGGAT_LUNG_T34,LUNG_T34,T/NK cells,NK,tLung
+CAGGTGCCATACGCCG_NS_02,NS_02,T/NK cells,CD4+ Th,mBrain
+CTGAAGTAGTCCTCCT_NS_03,NS_03,T/NK cells,Cytotoxic CD8+ T,mBrain
+AAACGGGCAGTAAGCG_NS_04,NS_04,T/NK cells,CD4+ Th,mBrain
+TATCTCATCTTAGCCC_NS_06,NS_06,T/NK cells,Exhausted CD8+ T,mBrain
+CTGAAGTGTACGAAAT_NS_07,NS_07,T/NK cells,Naive CD4+ T,mBrain
+GACTACATCAGCTCTC_NS_12,NS_12,T/NK cells,NK,mBrain
+CTCGGAGCAACTGCTA_NS_13,NS_13,T/NK cells,Undetermined,mBrain
+GGGTTGCTCCGCTGTT_NS_16,NS_16,T/NK cells,CD4+ Th,mBrain
+TTTATGCGTTCATGGT_NS_17,NS_17,T/NK cells,Naive CD4+ T,mBrain
+TTAACTCGTTGAACTC_NS_19,NS_19,T/NK cells,Naive CD4+ T,mBrain
+TGCGCAGAGACTGGGT_BRONCHO_11,BRONCHO_11,T/NK cells,CD4+ Th,mLN
+AAATGCCGTGTCCTCT_BRONCHO_58,BRONCHO_58,T/NK cells,Exhausted CD8+ T,tL/B
+CGTTAGACAAGGTTCT_EBUS_06,EBUS_06,T/NK cells,Exhausted CD8+ T,tL/B
+ATTACTCGTGCCTGTG_EBUS_10,EBUS_10,T/NK cells,Treg,mLN
+AGTTGGTGTGTGGCTC_EBUS_12,EBUS_12,T/NK cells,Treg,mLN
+ATCATCTGTAGTGAAT_EBUS_13,EBUS_13,T/NK cells,Naive CD8+ T,mLN
+TGCGGGTTCACCGTAA_EBUS_15,EBUS_15,T/NK cells,Exhausted CD8+ T,mLN
+CAAGAAATCGATAGAA_EBUS_19,EBUS_19,T/NK cells,NK,mLN
+CATTCGCAGATAGGAG_EBUS_28,EBUS_28,T/NK cells,Naive CD4+ T,tL/B
+GGACGTCTCATGCAAC_EBUS_49,EBUS_49,T/NK cells,CD8 low T,tL/B
+AAGGTTCAGGAGCGTT_EBUS_51,EBUS_51,T/NK cells,NK,mLN
+AGCGGTCTCCTTGCCA_EFFUSION_06,EFFUSION_06,T/NK cells,CD8 low T,PE
+GACACGCCAAGGACTG_EFFUSION_11,EFFUSION_11,T/NK cells,CD8 low T,PE
+GACCAATTCGGTGTCG_EFFUSION_12,EFFUSION_12,T/NK cells,Cytotoxic CD8+ T,PE
+TCGCGAGCAATGTAAG_EFFUSION_13,EFFUSION_13,T/NK cells,Naive CD4+ T,PE
+AACCGCGTCAGCATGT_EFFUSION_64,EFFUSION_64,T/NK cells,Naive CD4+ T,PE
+GTAACGTTCATCTGTT_LN_01,LN_01,T/NK cells,Naive CD4+ T,nLN
+CATCAGACAATGTAAG_LN_02,LN_02,T/NK cells,Naive CD4+ T,nLN
+TCGGGACAGGATCGCA_LN_03,LN_03,T/NK cells,CD4+ Th,nLN
+TGCGTGGCATTCGACA_LN_04,LN_04,T/NK cells,Naive CD4+ T,nLN
+CTCATTACAAGCTGAG_LN_05,LN_05,T/NK cells,Naive CD4+ T,nLN
+TGGCCAGCACAGGTTT_LN_06,LN_06,T/NK cells,Naive CD4+ T,nLN
+CGCCAAGTCAAAGTAG_LN_07,LN_07,T/NK cells,Naive CD4+ T,nLN
+CGATGGCGTCAACATC_LN_08,LN_08,T/NK cells,Naive CD4+ T,nLN
+CACACCTGTTTGACTG_LN_11,LN_11,T/NK cells,Treg,nLN
+ATAGACCAGAAACGAG_LN_12,LN_12,T/NK cells,Naive CD4+ T,nLN
+ACCAGTACATTCCTCG_LUNG_N01,LUNG_N01,T/NK cells,Cytotoxic CD8+ T,nLung
+TGAGGGATCTGCCCTA_LUNG_N06,LUNG_N06,T/NK cells,NK,nLung
+TCAGGATCAAGAGTCG_LUNG_N08,LUNG_N08,T/NK cells,NK,nLung
+TAGAGCTGTCTGCAAT_LUNG_N09,LUNG_N09,T/NK cells,CD4+ Th,nLung
+GACAGAGGTTTAAGCC_LUNG_N18,LUNG_N18,T/NK cells,CD4+ Th,nLung
+AGACGTTAGGTCATCT_LUNG_N19,LUNG_N19,T/NK cells,NK,nLung
+TTCGGTCCATGGTCAT_LUNG_N20,LUNG_N20,T/NK cells,NK,nLung
+TTCTCCTCACGGTAGA_LUNG_N28,LUNG_N28,T/NK cells,NK,nLung
+CCTAGCTAGAGGTTAT_LUNG_N30,LUNG_N30,T/NK cells,NK,nLung
+CACACCTGTACGAAAT_LUNG_N31,LUNG_N31,T/NK cells,NK,nLung
+TATGCCCCAGAAGCAC_LUNG_N34,LUNG_N34,T/NK cells,CD4+ Th,nLung
+CCTTTCTAGCAGACTG_LUNG_T06,LUNG_T06,T/NK cells,Treg,tLung
+TGTGGTAAGTACACCT_LUNG_T08,LUNG_T08,T/NK cells,CD8+/CD4+ Mixed Th,tLung
+ACGATGTAGGAGCGAG_LUNG_T09,LUNG_T09,T/NK cells,Exhausted CD8+ T,tLung
+CTCGTCAAGACAAGCC_LUNG_T18,LUNG_T18,T/NK cells,NK,tLung
+AGTAGTCTCTAACTTC_LUNG_T19,LUNG_T19,T/NK cells,Naive CD4+ T,tLung
+CCCAGTTAGATCGATA_LUNG_T20,LUNG_T20,T/NK cells,Exhausted CD8+ T,tLung
+TCCCGATAGGCTATCT_LUNG_T25,LUNG_T25,T/NK cells,Naive CD4+ T,tLung
+CGTTCTGTCTTTACGT_LUNG_T28,LUNG_T28,T/NK cells,Naive CD4+ T,tLung
+AAAGTAGTCATGTAGC_LUNG_T30,LUNG_T30,T/NK cells,CD4+ Th,tLung
+ACACCGGTCCGAACGC_LUNG_T31,LUNG_T31,T/NK cells,Cytotoxic CD8+ T,tLung
+AACTCAGGTTTACTCT_LUNG_T34,LUNG_T34,T/NK cells,CD4+ Th,tLung
+GCGGGTTAGGAACTGC_NS_02,NS_02,T/NK cells,NK,mBrain
+GTACTTTGTTCAGGCC_NS_03,NS_03,T/NK cells,Undetermined,mBrain
+TTGACTTGTCGGGTCT_NS_04,NS_04,T/NK cells,CD8 low T,mBrain
+AACACGTTCGGCGGTT_NS_06,NS_06,T/NK cells,Exhausted CD8+ T,mBrain
+CTGGTCTTCCAACCAA_NS_07,NS_07,T/NK cells,Treg,mBrain
+ATCATCTAGTGTCCCG_NS_12,NS_12,T/NK cells,Exhausted CD8+ T,mBrain
+GCTGCAGTCGGCTACG_NS_13,NS_13,T/NK cells,Undetermined,mBrain
+GCTTGAAAGAGGTTGC_NS_16,NS_16,T/NK cells,Exhausted CD8+ T,mBrain
+AACTCCCTCCTTCAAT_NS_17,NS_17,T/NK cells,Treg,mBrain
+CCTACACCATACGCCG_NS_19,NS_19,T/NK cells,Exhausted CD8+ T,mBrain
+TGGCGCAAGGAGTTGC_BRONCHO_11,BRONCHO_11,T/NK cells,Naive CD4+ T,mLN
+GCTCTGTGTAGTAGTA_BRONCHO_58,BRONCHO_58,T/NK cells,CD8 low T,tL/B
+AGAGCGATCCAAACAC_EBUS_06,EBUS_06,T/NK cells,Naive CD4+ T,tL/B
+ACATACGCAGGTTTCA_EBUS_10,EBUS_10,T/NK cells,Treg,mLN
+ACTGAGTAGTTTGCGT_EBUS_12,EBUS_12,T/NK cells,CD8 low T,mLN
+GGCAATTTCTGCCAGG_EBUS_13,EBUS_13,T/NK cells,Cytotoxic CD8+ T,mLN
+GATGCTACATGCCACG_EBUS_15,EBUS_15,T/NK cells,Naive CD8+ T,mLN
+GGGCACTTCAAACCGT_EBUS_19,EBUS_19,T/NK cells,Exhausted CD8+ T,mLN
+CGACCTTAGACATAAC_EBUS_28,EBUS_28,T/NK cells,Exhausted CD8+ T,tL/B
+CCTCAGTCACAGACAG_EBUS_49,EBUS_49,T/NK cells,CD8 low T,tL/B
+AACTCTTCACTATCTT_EBUS_51,EBUS_51,T/NK cells,Naive CD4+ T,mLN
+ATGAGGGTCCACTGGG_EFFUSION_06,EFFUSION_06,T/NK cells,Naive CD8+ T,PE
+TGTGGTATCCGCAAGC_EFFUSION_11,EFFUSION_11,T/NK cells,Naive CD8+ T,PE
+CTCATTATCGTATCAG_EFFUSION_12,EFFUSION_12,T/NK cells,Naive CD8+ T,PE
+CTAGCCTTCAACACGT_EFFUSION_13,EFFUSION_13,T/NK cells,Naive CD4+ T,PE
+TACTTACTCGAATCCA_EFFUSION_64,EFFUSION_64,T/NK cells,NK,PE
+CGCTGGAGTCCAGTTA_LN_01,LN_01,T/NK cells,Naive CD8+ T,nLN
+AGTTGGTAGAATTCCC_LN_02,LN_02,T/NK cells,CD4+ Th,nLN
+CTAGCCTAGAGCTTCT_LN_03,LN_03,T/NK cells,Naive CD4+ T,nLN
+CTAATGGCATGATCCA_LN_04,LN_04,T/NK cells,Naive CD4+ T,nLN
+CAGCGACAGGTGCTAG_LN_05,LN_05,T/NK cells,Naive CD8+ T,nLN
+GCACTCTTCGCCCTTA_LN_06,LN_06,T/NK cells,Naive CD4+ T,nLN
+CACAGTATCGAACGGA_LN_07,LN_07,T/NK cells,CD4+ Th,nLN
+AACTCCCCATTATCTC_LN_08,LN_08,T/NK cells,Naive CD8+ T,nLN
+GATGAAACATAGAAAC_LN_11,LN_11,T/NK cells,Naive CD4+ T,nLN
+ACTGCTCAGCGCCTTG_LN_12,LN_12,T/NK cells,Naive CD4+ T,nLN
+GTAACGTGTCCAAGTT_LUNG_N01,LUNG_N01,T/NK cells,Cytotoxic CD8+ T,nLung
+TTAGGACTCGTGGTCG_LUNG_N06,LUNG_N06,T/NK cells,CD4+ Th,nLung
+GAGTCCGTCGAACTGT_LUNG_N08,LUNG_N08,T/NK cells,Cytotoxic CD8+ T,nLung
+TAGACCATCGCCAGCA_LUNG_N09,LUNG_N09,T/NK cells,CD8 low T,nLung
+ACATCAGGTAGCGATG_LUNG_N18,LUNG_N18,T/NK cells,NK,nLung
+CCGGTAGAGATCGATA_LUNG_N19,LUNG_N19,T/NK cells,CD4+ Th,nLung
+GTCTCGTAGGACATTA_LUNG_N20,LUNG_N20,T/NK cells,NK,nLung
+ATAAGAGGTCAGAAGC_LUNG_N28,LUNG_N28,T/NK cells,Cytotoxic CD8+ T,nLung
+CATGCCTCACAGCCCA_LUNG_N30,LUNG_N30,T/NK cells,NK,nLung
+GCTTCCACAATAGAGT_LUNG_N31,LUNG_N31,T/NK cells,CD8 low T,nLung
+CTGAAACTCGTCTGAA_LUNG_N34,LUNG_N34,T/NK cells,CD4+ Th,nLung
+CCGTTCAAGGTGTGGT_LUNG_T06,LUNG_T06,T/NK cells,CD4+ Th,tLung
+TTGGCAACACGAGGTA_LUNG_T08,LUNG_T08,T/NK cells,Naive CD4+ T,tLung
+TTTGCGCGTGCAACGA_LUNG_T09,LUNG_T09,T/NK cells,CD4+ Th,tLung
+CTACGTCTCTGAGGGA_LUNG_T18,LUNG_T18,T/NK cells,CD8 low T,tLung
+GAATAAGCATAAGACA_LUNG_T19,LUNG_T19,T/NK cells,NK,tLung
+TTTCCTCCACCTCGTT_LUNG_T20,LUNG_T20,T/NK cells,CD4+ Th,tLung
+ACACCAAGTCAGTGGA_LUNG_T25,LUNG_T25,T/NK cells,CD4+ Th,tLung
+TCTTTCCAGTGTCCCG_LUNG_T28,LUNG_T28,T/NK cells,Exhausted CD8+ T,tLung
+CTCGGAGGTCCCTACT_LUNG_T30,LUNG_T30,T/NK cells,CD4+ Th,tLung
+CTTAGGAGTACAGACG_LUNG_T31,LUNG_T31,T/NK cells,CD8+/CD4+ Mixed Th,tLung
+TTAGTTCGTTCGAATC_LUNG_T34,LUNG_T34,T/NK cells,Exhausted CD8+ T,tLung
+TATCAGGAGTACATGA_NS_02,NS_02,T/NK cells,CD4+ Th,mBrain
+CGATCGGAGCGGCTTC_NS_03,NS_03,T/NK cells,Treg,mBrain
+TTCCCAGAGAGCTATA_NS_04,NS_04,T/NK cells,Naive CD4+ T,mBrain
+AAATGCCCAGACGCAA_NS_06,NS_06,T/NK cells,NK,mBrain
+ACTTTCAGTATTCTCT_NS_07,NS_07,T/NK cells,Naive CD4+ T,mBrain
+GCATGATGTTTGTTTC_NS_12,NS_12,T/NK cells,NK,mBrain
+GGTGAAGTCGTACGGC_NS_13,NS_13,T/NK cells,Exhausted CD8+ T,mBrain
+TGCCCATCATTACGAC_NS_16,NS_16,T/NK cells,Naive CD8+ T,mBrain
+GTGAAGGAGCCGGTAA_NS_17,NS_17,T/NK cells,CD4+ Th,mBrain
+CTGCCTAAGAGTACAT_NS_19,NS_19,T/NK cells,CD4+ Th,mBrain
+GATCGCGTCTGCCCTA_BRONCHO_11,BRONCHO_11,T/NK cells,Naive CD4+ T,mLN
+TCAGGTAAGTACATGA_BRONCHO_58,BRONCHO_58,T/NK cells,NK,tL/B
+GATCGATTCGCTTAGA_EBUS_06,EBUS_06,T/NK cells,Cytotoxic CD8+ T,tL/B
+AACTCCCAGACTTGAA_EBUS_10,EBUS_10,T/NK cells,Treg,mLN
+GGCGTGTTCCATTCTA_EBUS_12,EBUS_12,T/NK cells,Naive CD4+ T,mLN
+GAAATGACATCCCACT_EBUS_13,EBUS_13,T/NK cells,Naive CD4+ T,mLN
+TTGTAGGTCGTTGCCT_EBUS_15,EBUS_15,T/NK cells,NK,mLN
+CATTCGCTCAGCACAT_EBUS_19,EBUS_19,T/NK cells,CD4+ Th,mLN
+TACAGTGAGTCAATAG_EBUS_28,EBUS_28,T/NK cells,Naive CD4+ T,tL/B
+ATGAGGGAGCTGGAAC_EBUS_49,EBUS_49,T/NK cells,CD8 low T,tL/B
+TCGGTAAGTAAGTGTA_EBUS_51,EBUS_51,T/NK cells,NK,mLN
+CCTCAGTAGAAGGACA_EFFUSION_06,EFFUSION_06,T/NK cells,Exhausted CD8+ T,PE
+GTACGTATCTAGCACA_EFFUSION_11,EFFUSION_11,T/NK cells,CD8 low T,PE
+TACGGATCACATTAGC_EFFUSION_12,EFFUSION_12,T/NK cells,CD8 low T,PE
+GCCAAATCAGACAGGT_EFFUSION_13,EFFUSION_13,T/NK cells,CD8 low T,PE
+TGGGCGTTCCCAAGAT_EFFUSION_64,EFFUSION_64,T/NK cells,Naive CD4+ T,PE
+ACAGCCGTCGTTGCCT_LN_01,LN_01,T/NK cells,CD4+ Th,nLN
+CTCACACCAGTTCATG_LN_02,LN_02,T/NK cells,Naive CD4+ T,nLN
