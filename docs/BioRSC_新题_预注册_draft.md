@@ -326,3 +326,26 @@ scF bottom-5 类（BAK1/BCL2L11/C3orf72/CBFA2T3/CBL）逐类准确率 = 0.0；to
 - 置零 ≠ 物理移除（无重训练）；幅度消融有"权重范数代理"偏差。
 - Norman 扰动类间生物学距离不均；质心探针是线性弱探针（保守）。
 - 单一 backbone（Step 3 需 Geneformer V2-104M 复核）。
+
+
+## 偏差日志补录（2026-12-27，Panel-R3 九项交叉验证批）
+
+### F5 补录：novelty 定位检索串记录（可审计性）
+
+Panel-R3 NV 席与协调人机械层使用的检索（全部开放索引；Scopus / Web of Science / Google Scholar / CNKI 不可达，Semantic Scholar 当轮限流）：
+
+- paper_search 批次（协调人，2026-12-27）："foundation model ablation single-cell 2025..2026"；"probe evaluation ablation neural network validity"；"single-cell foundation model benchmark simple baseline"；"ablation study probe dependency robustness evaluation"；"gene encoder masking robustness representation preservation"
+- NV 席 OpenAlex 补扫："probe-conditional ablation validation … probe artifact"（产出 VCBench, Weidener et al. 2026, bioRxiv, doi:10.64898/2026.06.18.733146，已入稿件 ref 26）
+- reference_verify 批次：22 条（21 VERIFIED + 1 CHECK = ref 4 副题，已在 v3.2 补全 + 0 NOT FOUND）；refs 24–26 经 OpenAlex/Crossref/Europe PMC 验证（2026-12-26 / 2026-12-27）
+- 覆盖边界声明：「未发现撞车」≠「不存在撞车」；稿件内所有 novelty 判定均为受检覆盖内的有界主张（稿件 §4.7 与 §6 已显式声明）
+
+### F9 补录：official-pipeline anchor 跳过记录（可审计性）
+
+- 记录文件：`gates/fix_c4_official_anchor.json`（status = skipped，含完整证据链：无本地 H5AD（find 无结果）、geneformer 包未安装（仅源码树）、研究用子集矩阵为 scFoundation 基因序需从官方 H5AD 按官方 rank-gene 变换重推导；按任务限制不投入 GPU 时间处理环境搭建）
+- 探测日期 2026-12-26；入稿日期 2026-12-27（v3.2 §5 Kendiukhov 对账段改为引用该工件："checked and skipped for documented, verifiable reasons rather than convenience"，并明示 Geneformer 主张为 protocol-internal by design）
+
+### Panel-R3 九项交叉验证批（v3.2）摘要
+
+- 席位：RT（红队，14 发现：1 CRITICAL / 7 MAJOR / 6 MINOR）、NV（新颖性，4× PARTIALLY-PREEMPTED / 0 PREEMPTED）、BR（广度，五维 PARTIAL @ Q2 档）+ 协调人机械层（reference_verify / grep 机检 / md5 / 代码证据 / 工件重算）
+- 同族披露：协调人与三席共享同一模型家族（qwen4-35b-a3b-balanced），存在相关误差风险；机械验证层作为跨家族兜底（实例：RT F13 未决 DOI 由 reference_verify 解决；BR HIGH-1「对照细胞入分母」由 exp1d 代码 `typs=="pert"` 过滤证伪）
+- 报告：`review_panel_r3/rt_report.md` / `nv_report.md` / `br_report.md`（本地 D:\Harness\_pkg\bior\）
