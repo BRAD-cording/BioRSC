@@ -1,0 +1,16 @@
+import json, os, time, subprocess
+G = "/home/ubuntu/BioRSC/gates/up3_gse161824_strong.json"
+d = json.load(open(G))
+print("status:", d.get("status"), "updated:", d.get("updated_utc"))
+print("gpu_s:", round(d["budget"]["gpu_seconds"], 1), "probe_s:", round(d["budget"]["probe_seconds"], 1))
+print("strong gf:", {k: round(v["acc"], 5) for k, v in d["strong"]["gf"].items()})
+print("strong scf:", {k: round(v["acc"], 5) for k, v in d["strong"]["scf"].items()})
+print("weak gf:", {k: round(v, 5) for k, v in d["weak"]["reproduced"]["gf"].items()})
+print("weak scf:", {k: round(v, 5) for k, v in d["weak"]["reproduced"]["scf"].items()})
+print("c_sweep gf:", {k: {c: round(x, 5) for c, x in v.items()} for k, v in d.get("c_sweep", {}).get("gf", {}).items()})
+print("variant gf:", {k: round(v["acc"], 5) for k, v in d.get("strong_variant_internal_scaler", {}).get("gf", {}).items()})
+print("variant scf:", {k: round(v["acc"], 5) for k, v in d.get("strong_variant_internal_scaler", {}).get("scf", {}).items()})
+print("emb files:", d.get("embedding_files"))
+print("not_assessed:", d.get("not_assessed"))
+print("notes:", d.get("notes"))
+print("top keys:", list(d.keys()))

@@ -1,0 +1,152 @@
+{
+ "prefix": "up5",
+ "task": "C4 official-pipeline Geneformer anchor (BioRSC)",
+ "status": "completed",
+ "attempt_log": [
+  {
+   "utc": "2026-12-27T12:04:05Z",
+   "stage": "start",
+   "what": "up5_prep run2 started (official Geneformer input prep)"
+  },
+  {
+   "utc": "2026-12-27T12:04:05Z",
+   "stage": "sel",
+   "what": "loaded 3650-cell subset idx",
+   "result": {
+    "n": 3650,
+    "min": 46,
+    "max": 111652
+   }
+  },
+  {
+   "utc": "2026-12-27T12:07:26Z",
+   "stage": "mtx",
+   "what": "raw counts extracted for selected cells",
+   "result": {
+    "shape": [
+     3650,
+     33694
+    ],
+    "nnz": 11904766,
+    "total_min": 3887.0,
+    "total_max": 53266.0
+   }
+  },
+  {
+   "utc": "2026-12-27T12:07:39Z",
+   "stage": "sanity",
+   "what": "raw-counts recompute vs norman_norm[sel]",
+   "result": {
+    "max_abs_diff": 0.0,
+    "nnz_raw": 11904766,
+    "nnz_norm": 11904766,
+    "same_nnz": true
+   }
+  },
+  {
+   "utc": "2026-12-27T12:07:40Z",
+   "stage": "h5ad",
+   "what": "wrote up5_norman_3650.h5ad (raw counts, var.ensembl_id=symbol upper, obs.n_counts)",
+   "result": {
+    "path": "/home/ubuntu/bior/work/up5_norman_3650.h5ad",
+    "shape": [
+     3650,
+     33694
+    ],
+    "size_mb": 102.1
+   }
+  },
+  {
+   "utc": "2026-12-27T12:07:47Z",
+   "stage": "import",
+   "what": "imported official geneformer from source tree",
+   "result": {
+    "path": "/home/ubuntu/bior/geneformer_hf/geneformer/__init__.py"
+   }
+  },
+  {
+   "utc": "2026-12-27T12:07:47Z",
+   "stage": "tokenizer",
+   "what": "official TranscriptomeTokenizer defaults",
+   "result": {
+    "model_input_size": 4096,
+    "special_token": true,
+    "model_version": "V2",
+    "collapse_gene_ids": true,
+    "use_h5ad_index": false,
+    "chunk_size": 512
+   }
+  },
+  {
+   "utc": "2026-12-27T13:56:26Z",
+   "stage": "completed",
+   "what": "official tokenizer + EmbExtractor + rand_head_90 ablation + probes done"
+  }
+ ],
+ "official_input_source": "self-built h5ad from GSE133344 raw counts (3650 cells, 33694 genes) -> official TranscriptomeTokenizer V2 (gc104M, model_input_size=4096, special_token=True, collapse_gene_ids=True) -> tokenized dataset -> official EmbExtractor (model_type=Pretrained, emb_mode=cell, cell_emb_style=mean_pool, emb_layer=-1 -> hidden_states[num_layers-1]=hidden_states[11])",
+ "diff_vs_current": [
+  "current pipeline: manual Geneformer input (symbols->V2 token dict, gene-median refs, no official rank-gene transform) + mean-pool of last_hidden_state over tokens 1..L-2",
+  "official anchor: official TranscriptomeTokenizer transform (rank-gene, gene medians, collapse dup Ensembl, special tokens) + official EmbExtractor cell embedding = hidden_states[11] (quant_layers(model)+emb_layer = 12-1) mean over tokens 1..L-2 excluding CLS/EOS",
+  "official tokenizer needed one compatibility patch for pandas>=2: adata.var[\"ensembl_id_collapsed\"][coding_miRNA_loc] -> .iloc[coding_miRNA_loc] (2 places in a copied geneformer package; original untouched)",
+  "EmbExtractor rows are length-sorted (downsample_and_sort sort by length desc); reordered back to stepB cell order via pyarrow sort inverse (verified: cell 0 -> row 1515; mini16 max abs diff 7.2e-7)"
+ ],
+ "accuracy": {
+  "official_base": {
+   "weak_centroid_cv0": 0.054603174603174605,
+   "strong_logistic_cv123": 0.0838095238095238
+  },
+  "official_rand_head_90": {
+   "weak_centroid_cv0": 0.04285714285714286,
+   "strong_logistic_cv123": 0.051111111111111114
+  },
+  "official_deltas": {
+   "weak_centroid_cv0": -0.011746031746031747,
+   "strong_logistic_cv123": -0.03269841269841269
+  },
+  "finallayer_base_prevrun": {
+   "weak_centroid_cv0": 0.06507936507936508,
+   "strong_logistic_cv123": 0.10253968253968254
+  },
+  "finallayer_rand_head_90": {
+   "weak_centroid_cv0": 0.04317460317460318,
+   "strong_logistic_cv123": 0.05238095238095238
+  },
+  "finallayer_deltas": {
+   "weak_centroid_cv0": -0.021904761904761906,
+   "strong_logistic_cv123": -0.05015873015873016
+  },
+  "published_v3": {
+   "base_weak_centroid": 0.0667,
+   "rand_head_90_weak_delta_mean10": -0.024
+  }
+ },
+ "verdict": {
+  "official_pipeline_replicates": true,
+  "protocol_artifact_explains": false,
+  "note": "Direction replicates: official protocol 90% random head removal lowers Geneformer perturbation accuracy (weak centroid delta -0.0117 official layer / -0.0219 final layer; strong logistic delta -0.0327 / -0.0502; published weak mean delta -0.024). Absolute base accuracy shifts (weak 0.0667 published -> 0.0546 official) so absolute numbers are protocol-specific, but the head-sensitivity direction is not an artifact of the deviating input pipeline.",
+  "mini16_maxabs_vs_reordered_csv": 7.152557373046875e-07,
+  "probe_official_base": {
+   "weak_centroid_cv0": 0.054603174603174605,
+   "strong_logistic_cv123": 0.0838095238095238
+  },
+  "probe_official_rand_head_90": {
+   "weak_centroid_cv0": 0.04285714285714286,
+   "strong_logistic_cv123": 0.051111111111111114
+  },
+  "deltas_official": {
+   "weak_centroid_cv0": -0.011746031746031747,
+   "strong_logistic_cv123": -0.03269841269841269
+  },
+  "deltas_finallayer": {
+   "weak_centroid_cv0": -0.021904761904761906,
+   "strong_logistic_cv123": -0.05015873015873016
+  }
+ },
+ "updated_utc": "2026-12-27T13:56:26Z",
+ "elapsed_sec": 412.0,
+ "label_arrays": {
+  "source": "stepB_scf_embeddings.npz",
+  "n_cells": 3650,
+  "n_pert": 3150
+ }
+}

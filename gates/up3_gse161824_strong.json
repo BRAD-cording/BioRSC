@@ -1,0 +1,481 @@
+{
+ "task": "up3 GSE161824 (A549 KRAS) strong-probe replication (Panel-R3 BR dim2)",
+ "status": "COMPLETE",
+ "started_utc": "2026-12-27T11:08:59Z",
+ "meta": {
+  "dataset": "GSE161824 A549 KRAS Perturb-seq",
+  "n_cells": 2970,
+  "n_classes": 99,
+  "cells_per_class": 30,
+  "balanced": true,
+  "chance": 0.010101010101010102,
+  "feature_dim_raw": 24491,
+  "label_source": "exp4_subset_labels.csv (exp4_prep.py: >=30 cells/class, 30 sampled per class, rs=7)"
+ },
+ "protocol": {
+  "prep": "StandardScaler -> PCA(256, random_state=0) -> L2 row-normalize (fit on all cells, label-free; as in exp4/exp2)",
+  "weak": "cosine nearest-centroid, StratifiedKFold(5, shuffle, random_state=0) (exp4 exact)",
+  "strong": "LogisticRegression(C=1.0, max_iter=2000) on PCA-256 L2-normalized features, StratifiedKFold(5, shuffle, random_state=123) (exp1d/fix_strong_seeds convention)",
+  "strong_variant": "StandardScaler() + LogisticRegression(C=1.0, max_iter=1000) (exp2 anchor pipeline)",
+  "c_sweep": [
+   0.1,
+   1.0,
+   10.0
+  ],
+  "bootstrap_ci": "1000 class-level resamples, seed 0"
+ },
+ "weak": {
+  "exp4_reference": {
+   "gf": {
+    "base": 0.02356902356902357,
+    "rand_head_50": 0.019528619528619527,
+    "rand_head_90": 0.018855218855218854,
+    "mag_head_50": 0.02154882154882155
+   },
+   "scf": {
+    "base": 0.020875420875420877,
+    "rand_head_50": 0.02255892255892256,
+    "rand_head_70": 0.024915824915824916,
+    "rand_head_90": 0.014141414141414142
+   }
+  },
+  "reproduced": {
+   "gf": {
+    "base": 0.02356902356902357,
+    "rand_head_50": 0.019528619528619527,
+    "rand_head_90": 0.018855218855218854,
+    "mag_head_50": 0.02154882154882155
+   },
+   "scf": {
+    "base": 0.020875420875420877,
+    "rand_head_50": 0.02255892255892256,
+    "rand_head_70": 0.024915824915824916,
+    "rand_head_90": 0.014141414141414142
+   }
+  },
+  "diff": {
+   "gf": {
+    "base": 0.0,
+    "rand_head_50": 0.0,
+    "rand_head_90": 0.0,
+    "mag_head_50": 0.0
+   },
+   "scf": {
+    "base": 0.0,
+    "rand_head_50": 0.0,
+    "rand_head_70": 0.0,
+    "rand_head_90": 0.0
+   }
+  },
+  "anchor_tolerance": 0.003,
+  "anchor_pass": {
+   "gf": {
+    "base": true,
+    "rand_head_50": true,
+    "rand_head_90": true,
+    "mag_head_50": true
+   },
+   "scf": {
+    "base": true,
+    "rand_head_50": true,
+    "rand_head_70": true,
+    "rand_head_90": true
+   }
+  },
+  "_fold_accs": {
+   "gf": {
+    "base": [
+     0.020202020202020204,
+     0.025252525252525252,
+     0.025252525252525252,
+     0.02861952861952862,
+     0.018518518518518517
+    ],
+    "rand_head_50": [
+     0.013468013468013467,
+     0.025252525252525252,
+     0.016835016835016835,
+     0.026936026936026935,
+     0.015151515151515152
+    ],
+    "rand_head_90": [
+     0.015151515151515152,
+     0.021885521885521887,
+     0.021885521885521887,
+     0.018518518518518517,
+     0.016835016835016835
+    ],
+    "mag_head_50": [
+     0.021885521885521887,
+     0.026936026936026935,
+     0.02356902356902357,
+     0.020202020202020204,
+     0.015151515151515152
+    ]
+   },
+   "scf": {
+    "base": [
+     0.020202020202020204,
+     0.018518518518518517,
+     0.021885521885521887,
+     0.016835016835016835,
+     0.026936026936026935
+    ],
+    "rand_head_50": [
+     0.021885521885521887,
+     0.026936026936026935,
+     0.018518518518518517,
+     0.016835016835016835,
+     0.02861952861952862
+    ],
+    "rand_head_70": [
+     0.025252525252525252,
+     0.025252525252525252,
+     0.025252525252525252,
+     0.030303030303030304,
+     0.018518518518518517
+    ],
+    "rand_head_90": [
+     0.016835016835016835,
+     0.011784511784511785,
+     0.018518518518518517,
+     0.006734006734006734,
+     0.016835016835016835
+    ]
+   }
+  }
+ },
+ "strong": {
+  "gf": {
+   "base": {
+    "acc": 0.02356902356902357,
+    "ci95": [
+     0.013131313131313133,
+     0.03536195286195286
+    ],
+    "fold_accs": [
+     0.018518518518518517,
+     0.026936026936026935,
+     0.025252525252525252,
+     0.020202020202020204,
+     0.026936026936026935
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 12,
+    "probe_seconds": 9.1
+   },
+   "rand_head_50": {
+    "acc": 0.020202020202020204,
+    "ci95": [
+     0.012786195286195286,
+     0.028291245791245784
+    ],
+    "fold_accs": [
+     0.008417508417508417,
+     0.018518518518518517,
+     0.020202020202020204,
+     0.037037037037037035,
+     0.016835016835016835
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 13,
+    "probe_seconds": 10.3
+   },
+   "rand_head_90": {
+    "acc": 0.022895622895622896,
+    "ci95": [
+     0.01447811447811448,
+     0.032996632996632996
+    ],
+    "fold_accs": [
+     0.010101010101010102,
+     0.02356902356902357,
+     0.021885521885521887,
+     0.02861952861952862,
+     0.030303030303030304
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 13,
+    "probe_seconds": 10.3
+   },
+   "mag_head_50": {
+    "acc": 0.02356902356902357,
+    "ci95": [
+     0.014814814814814815,
+     0.035016835016835016
+    ],
+    "fold_accs": [
+     0.025252525252525252,
+     0.021885521885521887,
+     0.02861952861952862,
+     0.021885521885521887,
+     0.020202020202020204
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 10,
+    "probe_seconds": 7.4
+   }
+  },
+  "scf": {
+   "base": {
+    "acc": 0.026262626262626262,
+    "ci95": [
+     0.016835016835016835,
+     0.036026936026936025
+    ],
+    "fold_accs": [
+     0.018518518518518517,
+     0.025252525252525252,
+     0.021885521885521887,
+     0.030303030303030304,
+     0.03535353535353535
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 13,
+    "probe_seconds": 9.2
+   },
+   "rand_head_50": {
+    "acc": 0.02727272727272727,
+    "ci95": [
+     0.01717171717171717,
+     0.038047138047138045
+    ],
+    "fold_accs": [
+     0.02356902356902357,
+     0.02861952861952862,
+     0.026936026936026935,
+     0.025252525252525252,
+     0.03198653198653199
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 13,
+    "probe_seconds": 10.4
+   },
+   "rand_head_70": {
+    "acc": 0.023905723905723906,
+    "ci95": [
+     0.016161616161616165,
+     0.03265993265993266
+    ],
+    "fold_accs": [
+     0.018518518518518517,
+     0.030303030303030304,
+     0.021885521885521887,
+     0.02356902356902357,
+     0.025252525252525252
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 12,
+    "probe_seconds": 9.4
+   },
+   "rand_head_90": {
+    "acc": 0.01717171717171717,
+    "ci95": [
+     0.009764309764309764,
+     0.024924242424242415
+    ],
+    "fold_accs": [
+     0.018518518518518517,
+     0.021885521885521887,
+     0.010101010101010102,
+     0.021885521885521887,
+     0.013468013468013467
+    ],
+    "C": 1.0,
+    "cv_seed": 123,
+    "max_iter": 2000,
+    "internal_scaler": false,
+    "max_n_iter_seen": 13,
+    "probe_seconds": 9.5
+   }
+  }
+ },
+ "c_sweep": {
+  "gf": {
+   "base": {
+    "1.0": 0.02356902356902357,
+    "0.1": 0.02356902356902357,
+    "10.0": 0.020875420875420877
+   },
+   "rand_head_50": {
+    "1.0": 0.020202020202020204,
+    "0.1": 0.021885521885521887,
+    "10.0": 0.017845117845117844
+   },
+   "rand_head_90": {
+    "1.0": 0.022895622895622896,
+    "0.1": 0.022895622895622896,
+    "10.0": 0.023232323232323233
+   },
+   "mag_head_50": {
+    "1.0": 0.02356902356902357,
+    "0.1": 0.020875420875420877,
+    "10.0": 0.019528619528619527
+   }
+  },
+  "scf": {
+   "base": {
+    "1.0": 0.026262626262626262,
+    "0.1": 0.022222222222222223,
+    "10.0": 0.028956228956228958
+   },
+   "rand_head_50": {
+    "1.0": 0.02727272727272727,
+    "0.1": 0.02727272727272727,
+    "10.0": 0.02457912457912458
+   },
+   "rand_head_70": {
+    "1.0": 0.023905723905723906,
+    "0.1": 0.023905723905723906,
+    "10.0": 0.024242424242424242
+   },
+   "rand_head_90": {
+    "1.0": 0.01717171717171717,
+    "0.1": 0.02154882154882155,
+    "10.0": 0.018855218855218854
+   }
+  }
+ },
+ "strong_variant_internal_scaler": {
+  "gf": {
+   "base": {
+    "acc": 0.019528619528619527,
+    "ci95": [
+     0.014141414141414142,
+     0.02558922558922559
+    ],
+    "fold_accs": [
+     0.030303030303030304,
+     0.015151515151515152,
+     0.015151515151515152,
+     0.016835016835016835,
+     0.020202020202020204
+    ],
+    "max_n_iter_seen": 15
+   }
+  },
+  "scf": {
+   "base": {
+    "acc": 0.020875420875420877,
+    "ci95": [
+     0.016835016835016835,
+     0.02492424242424242
+    ],
+    "fold_accs": [
+     0.018518518518518517,
+     0.020202020202020204,
+     0.02356902356902357,
+     0.020202020202020204,
+     0.021885521885521887
+    ],
+    "max_n_iter_seen": 17
+   }
+  }
+ },
+ "not_assessed": [],
+ "budget": {
+  "gpu_seconds": 1695.8841869831085,
+  "probe_seconds": 408.2047426700592
+ },
+ "notes": [],
+ "updated_utc": "2026-12-27T11:46:45Z",
+ "embedding_files": {
+  "up3_gf_base.npy": [
+   2970,
+   768
+  ],
+  "up3_gf_rand_head_50.npy": [
+   2970,
+   768
+  ],
+  "up3_gf_rand_head_90.npy": [
+   2970,
+   768
+  ],
+  "up3_gf_mag_head_50.npy": [
+   2970,
+   768
+  ],
+  "up3_scf_base.npy": [
+   2970,
+   3072
+  ],
+  "up3_scf_rand_head_50.npy": [
+   2970,
+   3072
+  ],
+  "up3_scf_rand_head_70.npy": [
+   2970,
+   3072
+  ],
+  "up3_scf_rand_head_90.npy": [
+   2970,
+   3072
+  ]
+ },
+ "verdict": {
+  "boundary_only_holds_under_strong": true,
+  "max_strong_acc": 0.0273,
+  "chance": 0.0101,
+  "any_ablation_effect_separated_from_base": false,
+  "per_model": {
+   "scf": {
+    "base": 0.0263,
+    "base_ci": [
+     0.0168,
+     0.036
+    ],
+    "deltas": {
+     "rand_head_50": 0.00101,
+     "rand_head_70": -0.00236,
+     "rand_head_90": -0.00909
+    },
+    "ci_overlap_with_base": {
+     "rand_head_50": true,
+     "rand_head_70": true,
+     "rand_head_90": true
+    }
+   },
+   "gf": {
+    "base": 0.0236,
+    "base_ci": [
+     0.0131,
+     0.0354
+    ],
+    "deltas": {
+     "rand_head_50": -0.00337,
+     "rand_head_90": -0.00067,
+     "mag_head_50": 0.0
+    },
+    "ci_overlap_with_base": {
+     "rand_head_50": true,
+     "rand_head_90": true,
+     "mag_head_50": true
+    }
+   }
+  },
+  "note": "GSE161824 A549 KRAS (99 classes, 30/class, chance 0.0101): weak-probe anchors reproduced exactly; strong-probe accuracies 0.017-0.027; no ablation condition separates from base (all CIs overlap); the KRAS second-dataset result remains boundary-only under the strong probe. No main-dataset cross-model contrast replicates here."
+ },
+ "finalized_by": "coordinator (R8 fallback after 3rd failed subagent run; scF stage completed by detached nohup process)"
+}

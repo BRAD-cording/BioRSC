@@ -1,0 +1,2213 @@
+{
+ "task": "up2_metrics",
+ "status": "complete",
+ "generated_utc": "2026-12-27T10:49:24Z",
+ "protocol": {
+  "preprocessing": "StandardScaler -> PCA(256, random_state=0) fit on the full embedding matrix, then subset to task cells",
+  "weak_probe": "cosine nearest-centroid (L2-normalised PCA-256), StratifiedKFold(5, shuffle=True, random_state=0) [published anchor protocol]",
+  "weak_probe_alt_seed": "same centroid with StratifiedKFold random_state=123 (reported as secondary)",
+  "strong_probe": "LogisticRegression(C=1.0, max_iter=2000) on PCA-256, StratifiedKFold(5, shuffle=True, random_state=123)",
+  "bootstrap": "class-level bootstrap 500x, rs=0; primary = published-protocol variant (mean over cells whose true class is among the sampled classes, unique-collapse via isin); secondary = weighted cluster bootstrap over per-class metrics",
+  "balanced_acc": "sklearn balanced_accuracy_score == mean per-class recall",
+  "macro_f1": "sklearn f1_score(average='macro', labels=all true classes, zero_division=0)",
+  "perturbation_task": "pert cells only (3150 = 105 classes x 30), chance 1/105",
+  "celltype_task": "1750 cells, 7 classes x 250, StratifiedGroupKFold(5, shuffle=True, random_state=0) grouped by Sample (sample-grouped CV used on this axis)"
+ },
+ "sanity_anchors": {
+  "scf_pert_base_centroid": {
+   "acc": 0.088889,
+   "expected": 0.0889,
+   "delta": -1.1e-05,
+   "pass": true,
+   "acc_ci": [
+    0.073333,
+    0.105486
+   ],
+   "macro_f1": 0.083888,
+   "balanced_acc": 0.088889
+  },
+  "gf_pert_base_centroid": {
+   "acc": 0.066667,
+   "expected": 0.0667,
+   "delta": -3.3e-05,
+   "pass": true,
+   "acc_ci": [
+    0.051822,
+    0.08
+   ],
+   "expected_ci": [
+    0.0518,
+    0.08
+   ],
+   "ci_reproduced": true,
+   "macro_f1": 0.062848,
+   "balanced_acc": 0.066667
+  }
+ },
+ "rows": [
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "base",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.088889,
+   "acc_ci": [
+    0.073333,
+    0.105486
+   ],
+   "macro_f1": 0.083888,
+   "macro_f1_ci": [
+    0.081058,
+    0.116221
+   ],
+   "balanced_acc": 0.088889,
+   "balanced_acc_ci": [
+    0.073333,
+    0.105486
+   ],
+   "acc_ci_weighted": [
+    0.068722,
+    0.11096
+   ],
+   "macro_f1_ci_weighted": [
+    0.064933,
+    0.105219
+   ],
+   "balanced_acc_ci_weighted": [
+    0.068722,
+    0.11096
+   ],
+   "gap_macroF1_minus_acc": -0.005001,
+   "macro_precision": 0.097644,
+   "per_class_recall": {
+    "mean": 0.0889,
+    "sd": 0.1164,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.5,
+    "n_zero_recall_classes": 34,
+    "n_never_predicted_classes": 34,
+    "worst5": {
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "C3orf72": 0.0,
+     "CBFA2T3": 0.0,
+     "CBL": 0.0
+    },
+    "best3": {
+     "MAPK1": 0.5,
+     "CEBPA": 0.5,
+     "FEV": 0.4333
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "base",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.088889,
+   "acc_ci": [
+    0.073632,
+    0.103708
+   ],
+   "macro_f1": 0.083878,
+   "macro_f1_ci": [
+    0.082518,
+    0.115872
+   ],
+   "balanced_acc": 0.088889,
+   "balanced_acc_ci": [
+    0.073632,
+    0.103708
+   ],
+   "acc_ci_weighted": [
+    0.070294,
+    0.107952
+   ],
+   "macro_f1_ci_weighted": [
+    0.067124,
+    0.102405
+   ],
+   "balanced_acc_ci_weighted": [
+    0.070294,
+    0.107952
+   ],
+   "gap_macroF1_minus_acc": -0.005011,
+   "macro_precision": 0.103513,
+   "per_class_recall": {
+    "mean": 0.0889,
+    "sd": 0.1135,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.5333,
+    "n_zero_recall_classes": 26,
+    "n_never_predicted_classes": 26,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "BCORL1": 0.0,
+     "C19orf26": 0.0
+    },
+    "best3": {
+     "CEBPA": 0.5333,
+     "MAPK1": 0.4667,
+     "FEV": 0.4333
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "base",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.182222,
+   "acc_ci": [
+    0.15832,
+    0.205397
+   ],
+   "macro_f1": 0.19373,
+   "macro_f1_ci": [
+    0.188035,
+    0.246281
+   ],
+   "balanced_acc": 0.182222,
+   "balanced_acc_ci": [
+    0.15832,
+    0.205397
+   ],
+   "acc_ci_weighted": [
+    0.152365,
+    0.2135
+   ],
+   "macro_f1_ci_weighted": [
+    0.160355,
+    0.229787
+   ],
+   "balanced_acc_ci_weighted": [
+    0.152365,
+    0.2135
+   ],
+   "gap_macroF1_minus_acc": 0.011508,
+   "macro_precision": 0.211973,
+   "per_class_recall": {
+    "mean": 0.1822,
+    "sd": 0.1638,
+    "median": 0.1333,
+    "min": 0.0,
+    "max": 0.7667,
+    "n_zero_recall_classes": 9,
+    "n_never_predicted_classes": 9,
+    "worst5": {
+     "BCL2L11": 0.0,
+     "HOXB9": 0.0,
+     "LYL1": 0.0,
+     "MAP4K3": 0.0,
+     "MAP4K5": 0.0
+    },
+    "best3": {
+     "IRF1": 0.7667,
+     "TMSB4X": 0.7,
+     "SET": 0.6333
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 11.7
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_50",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.111746,
+   "acc_ci": [
+    0.091203,
+    0.13176
+   ],
+   "macro_f1": 0.104258,
+   "macro_f1_ci": [
+    0.100772,
+    0.143015
+   ],
+   "balanced_acc": 0.111746,
+   "balanced_acc_ci": [
+    0.091203,
+    0.13176
+   ],
+   "acc_ci_weighted": [
+    0.088571,
+    0.136056
+   ],
+   "macro_f1_ci_weighted": [
+    0.082384,
+    0.126822
+   ],
+   "balanced_acc_ci_weighted": [
+    0.088571,
+    0.136056
+   ],
+   "gap_macroF1_minus_acc": -0.007488,
+   "macro_precision": 0.137358,
+   "per_class_recall": {
+    "mean": 0.1117,
+    "sd": 0.1356,
+    "median": 0.0667,
+    "min": 0.0,
+    "max": 0.6333,
+    "n_zero_recall_classes": 29,
+    "n_never_predicted_classes": 29,
+    "worst5": {
+     "BAK1": 0.0,
+     "CELF2": 0.0,
+     "ELMSAN1": 0.0,
+     "FOSB": 0.0,
+     "FOXA3": 0.0
+    },
+    "best3": {
+     "MAPK1": 0.6333,
+     "SET": 0.5333,
+     "CEBPA": 0.5
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_50",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.106349,
+   "acc_ci": [
+    0.086495,
+    0.12598
+   ],
+   "macro_f1": 0.099707,
+   "macro_f1_ci": [
+    0.094767,
+    0.137506
+   ],
+   "balanced_acc": 0.106349,
+   "balanced_acc_ci": [
+    0.086495,
+    0.12598
+   ],
+   "acc_ci_weighted": [
+    0.084444,
+    0.129524
+   ],
+   "macro_f1_ci_weighted": [
+    0.077552,
+    0.123609
+   ],
+   "balanced_acc_ci_weighted": [
+    0.084444,
+    0.129524
+   ],
+   "gap_macroF1_minus_acc": -0.006642,
+   "macro_precision": 0.12928,
+   "per_class_recall": {
+    "mean": 0.1063,
+    "sd": 0.1338,
+    "median": 0.0667,
+    "min": 0.0,
+    "max": 0.5667,
+    "n_zero_recall_classes": 33,
+    "n_never_predicted_classes": 33,
+    "worst5": {
+     "AHR": 0.0,
+     "BAK1": 0.0,
+     "BCORL1": 0.0,
+     "C19orf26": 0.0,
+     "CELF2": 0.0
+    },
+    "best3": {
+     "MAPK1": 0.5667,
+     "SET": 0.5333,
+     "CEBPA": 0.5333
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_50",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.171111,
+   "acc_ci": [
+    0.146056,
+    0.19549
+   ],
+   "macro_f1": 0.182466,
+   "macro_f1_ci": [
+    0.174957,
+    0.235644
+   ],
+   "balanced_acc": 0.171111,
+   "balanced_acc_ci": [
+    0.146056,
+    0.19549
+   ],
+   "acc_ci_weighted": [
+    0.140952,
+    0.201119
+   ],
+   "macro_f1_ci_weighted": [
+    0.149508,
+    0.21543
+   ],
+   "balanced_acc_ci_weighted": [
+    0.140952,
+    0.201119
+   ],
+   "gap_macroF1_minus_acc": 0.011354,
+   "macro_precision": 0.200078,
+   "per_class_recall": {
+    "mean": 0.1711,
+    "sd": 0.1669,
+    "median": 0.1333,
+    "min": 0.0,
+    "max": 0.7667,
+    "n_zero_recall_classes": 12,
+    "n_never_predicted_classes": 12,
+    "worst5": {
+     "ELMSAN1": 0.0,
+     "FOXA3": 0.0,
+     "GLB1L2": 0.0,
+     "HK2": 0.0,
+     "HOXB9": 0.0
+    },
+    "best3": {
+     "TBX3": 0.7667,
+     "SET": 0.7333,
+     "TMSB4X": 0.7
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 5.7
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_70",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.119048,
+   "acc_ci": [
+    0.099153,
+    0.139263
+   ],
+   "macro_f1": 0.110548,
+   "macro_f1_ci": [
+    0.10892,
+    0.149493
+   ],
+   "balanced_acc": 0.119048,
+   "balanced_acc_ci": [
+    0.099153,
+    0.139263
+   ],
+   "acc_ci_weighted": [
+    0.094905,
+    0.145429
+   ],
+   "macro_f1_ci_weighted": [
+    0.089047,
+    0.132742
+   ],
+   "balanced_acc_ci_weighted": [
+    0.094905,
+    0.145429
+   ],
+   "gap_macroF1_minus_acc": -0.008499,
+   "macro_precision": 0.131821,
+   "per_class_recall": {
+    "mean": 0.119,
+    "sd": 0.1381,
+    "median": 0.0667,
+    "min": 0.0,
+    "max": 0.5333,
+    "n_zero_recall_classes": 30,
+    "n_never_predicted_classes": 30,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "ATL1": 0.0,
+     "BCL2L11": 0.0,
+     "C19orf26": 0.0,
+     "C3orf72": 0.0
+    },
+    "best3": {
+     "SLC4A1": 0.5333,
+     "CEBPA": 0.5333,
+     "FEV": 0.4667
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_70",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.116508,
+   "acc_ci": [
+    0.098312,
+    0.13594
+   ],
+   "macro_f1": 0.109818,
+   "macro_f1_ci": [
+    0.107118,
+    0.147354
+   ],
+   "balanced_acc": 0.116508,
+   "balanced_acc_ci": [
+    0.098312,
+    0.13594
+   ],
+   "acc_ci_weighted": [
+    0.093786,
+    0.142587
+   ],
+   "macro_f1_ci_weighted": [
+    0.088508,
+    0.131542
+   ],
+   "balanced_acc_ci_weighted": [
+    0.093786,
+    0.142587
+   ],
+   "gap_macroF1_minus_acc": -0.00669,
+   "macro_precision": 0.130997,
+   "per_class_recall": {
+    "mean": 0.1165,
+    "sd": 0.1324,
+    "median": 0.0667,
+    "min": 0.0,
+    "max": 0.5333,
+    "n_zero_recall_classes": 27,
+    "n_never_predicted_classes": 27,
+    "worst5": {
+     "ATL1": 0.0,
+     "BCL2L11": 0.0,
+     "C19orf26": 0.0,
+     "C3orf72": 0.0,
+     "CBL": 0.0
+    },
+    "best3": {
+     "SLC4A1": 0.5333,
+     "CEBPA": 0.5333,
+     "MAPK1": 0.5
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_70",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.159683,
+   "acc_ci": [
+    0.138679,
+    0.178907
+   ],
+   "macro_f1": 0.171233,
+   "macro_f1_ci": [
+    0.166932,
+    0.217311
+   ],
+   "balanced_acc": 0.159683,
+   "balanced_acc_ci": [
+    0.138679,
+    0.178907
+   ],
+   "acc_ci_weighted": [
+    0.134286,
+    0.186532
+   ],
+   "macro_f1_ci_weighted": [
+    0.141321,
+    0.201021
+   ],
+   "balanced_acc_ci_weighted": [
+    0.134286,
+    0.186532
+   ],
+   "gap_macroF1_minus_acc": 0.011551,
+   "macro_precision": 0.19006,
+   "per_class_recall": {
+    "mean": 0.1597,
+    "sd": 0.1398,
+    "median": 0.1,
+    "min": 0.0,
+    "max": 0.5333,
+    "n_zero_recall_classes": 8,
+    "n_never_predicted_classes": 8,
+    "worst5": {
+     "BCL2L11": 0.0,
+     "FOXA1": 0.0,
+     "KMT2A": 0.0,
+     "MAP4K5": 0.0,
+     "MIDN": 0.0
+    },
+    "best3": {
+     "TBX2": 0.5333,
+     "SLC4A1": 0.5333,
+     "IRF1": 0.5333
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 5.5
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_90",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.080635,
+   "acc_ci": [
+    0.064563,
+    0.096354
+   ],
+   "macro_f1": 0.076263,
+   "macro_f1_ci": [
+    0.071095,
+    0.104585
+   ],
+   "balanced_acc": 0.080635,
+   "balanced_acc_ci": [
+    0.064563,
+    0.096354
+   ],
+   "acc_ci_weighted": [
+    0.060937,
+    0.101437
+   ],
+   "macro_f1_ci_weighted": [
+    0.05791,
+    0.095553
+   ],
+   "balanced_acc_ci_weighted": [
+    0.060937,
+    0.101437
+   ],
+   "gap_macroF1_minus_acc": -0.004371,
+   "macro_precision": 0.104924,
+   "per_class_recall": {
+    "mean": 0.0806,
+    "sd": 0.1144,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.5667,
+    "n_zero_recall_classes": 41,
+    "n_never_predicted_classes": 41,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "CBL": 0.0,
+     "CEBPB": 0.0
+    },
+    "best3": {
+     "FEV": 0.5667,
+     "CEBPA": 0.5,
+     "SET": 0.4
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_90",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.085397,
+   "acc_ci": [
+    0.068126,
+    0.101728
+   ],
+   "macro_f1": 0.081865,
+   "macro_f1_ci": [
+    0.076102,
+    0.111919
+   ],
+   "balanced_acc": 0.085397,
+   "balanced_acc_ci": [
+    0.068126,
+    0.101728
+   ],
+   "acc_ci_weighted": [
+    0.063492,
+    0.107635
+   ],
+   "macro_f1_ci_weighted": [
+    0.061681,
+    0.10292
+   ],
+   "balanced_acc_ci_weighted": [
+    0.063492,
+    0.107635
+   ],
+   "gap_macroF1_minus_acc": -0.003532,
+   "macro_precision": 0.111112,
+   "per_class_recall": {
+    "mean": 0.0854,
+    "sd": 0.1177,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.6,
+    "n_zero_recall_classes": 39,
+    "n_never_predicted_classes": 39,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "CDKN1B": 0.0,
+     "CEBPB": 0.0
+    },
+    "best3": {
+     "FEV": 0.6,
+     "CEBPA": 0.5,
+     "SET": 0.4333
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "scf",
+   "condition": "rand_head_90",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.155873,
+   "acc_ci": [
+    0.132329,
+    0.178206
+   ],
+   "macro_f1": 0.169701,
+   "macro_f1_ci": [
+    0.16109,
+    0.217077
+   ],
+   "balanced_acc": 0.155873,
+   "balanced_acc_ci": [
+    0.132329,
+    0.178206
+   ],
+   "acc_ci_weighted": [
+    0.128238,
+    0.185429
+   ],
+   "macro_f1_ci_weighted": [
+    0.138926,
+    0.202302
+   ],
+   "balanced_acc_ci_weighted": [
+    0.128238,
+    0.185429
+   ],
+   "gap_macroF1_minus_acc": 0.013828,
+   "macro_precision": 0.191968,
+   "per_class_recall": {
+    "mean": 0.1559,
+    "sd": 0.1562,
+    "median": 0.1333,
+    "min": 0.0,
+    "max": 0.7667,
+    "n_zero_recall_classes": 14,
+    "n_never_predicted_classes": 14,
+    "worst5": {
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "FOXF1": 0.0,
+     "MAML2": 0.0,
+     "MAP2K6": 0.0
+    },
+    "best3": {
+     "TMSB4X": 0.7667,
+     "TBX2": 0.7,
+     "SET": 0.6333
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 6.8
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "base",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.066667,
+   "acc_ci": [
+    0.051822,
+    0.08
+   ],
+   "macro_f1": 0.062848,
+   "macro_f1_ci": [
+    0.058426,
+    0.089226
+   ],
+   "balanced_acc": 0.066667,
+   "balanced_acc_ci": [
+    0.051822,
+    0.08
+   ],
+   "acc_ci_weighted": [
+    0.050143,
+    0.084611
+   ],
+   "macro_f1_ci_weighted": [
+    0.047543,
+    0.079902
+   ],
+   "balanced_acc_ci_weighted": [
+    0.050143,
+    0.084611
+   ],
+   "gap_macroF1_minus_acc": -0.003819,
+   "macro_precision": 0.078343,
+   "per_class_recall": {
+    "mean": 0.0667,
+    "sd": 0.0968,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.5667,
+    "n_zero_recall_classes": 44,
+    "n_never_predicted_classes": 44,
+    "worst5": {
+     "ARID1A": 0.0,
+     "ARRDC3": 0.0,
+     "BCORL1": 0.0,
+     "C19orf26": 0.0,
+     "CBFA2T3": 0.0
+    },
+    "best3": {
+     "CEBPA": 0.5667,
+     "TP73": 0.4,
+     "MAPK1": 0.3333
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "base",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.060952,
+   "acc_ci": [
+    0.047179,
+    0.073622
+   ],
+   "macro_f1": 0.055249,
+   "macro_f1_ci": [
+    0.051453,
+    0.080083
+   ],
+   "balanced_acc": 0.060952,
+   "balanced_acc_ci": [
+    0.047179,
+    0.073622
+   ],
+   "acc_ci_weighted": [
+    0.045397,
+    0.07873
+   ],
+   "macro_f1_ci_weighted": [
+    0.041261,
+    0.071707
+   ],
+   "balanced_acc_ci_weighted": [
+    0.045397,
+    0.07873
+   ],
+   "gap_macroF1_minus_acc": -0.005704,
+   "macro_precision": 0.072865,
+   "per_class_recall": {
+    "mean": 0.061,
+    "sd": 0.0942,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.5667,
+    "n_zero_recall_classes": 45,
+    "n_never_predicted_classes": 45,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "BCORL1": 0.0,
+     "BPGM": 0.0
+    },
+    "best3": {
+     "CEBPA": 0.5667,
+     "TP73": 0.4333,
+     "MAPK1": 0.3333
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "base",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.105397,
+   "acc_ci": [
+    0.088233,
+    0.120199
+   ],
+   "macro_f1": 0.11323,
+   "macro_f1_ci": [
+    0.108706,
+    0.149411
+   ],
+   "balanced_acc": 0.105397,
+   "balanced_acc_ci": [
+    0.088233,
+    0.120199
+   ],
+   "acc_ci_weighted": [
+    0.0865,
+    0.125881
+   ],
+   "macro_f1_ci_weighted": [
+    0.092011,
+    0.136227
+   ],
+   "balanced_acc_ci_weighted": [
+    0.0865,
+    0.125881
+   ],
+   "gap_macroF1_minus_acc": 0.007833,
+   "macro_precision": 0.124662,
+   "per_class_recall": {
+    "mean": 0.1054,
+    "sd": 0.1108,
+    "median": 0.0667,
+    "min": 0.0,
+    "max": 0.4667,
+    "n_zero_recall_classes": 18,
+    "n_never_predicted_classes": 18,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCORL1": 0.0,
+     "C19orf26": 0.0,
+     "CBL": 0.0
+    },
+    "best3": {
+     "IRF1": 0.4667,
+     "TMSB4X": 0.4333,
+     "MAPK1": 0.4333
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 4.2
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_50",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.047302,
+   "acc_ci": [
+    0.033573,
+    0.058516
+   ],
+   "macro_f1": 0.040485,
+   "macro_f1_ci": [
+    0.035986,
+    0.059206
+   ],
+   "balanced_acc": 0.047302,
+   "balanced_acc_ci": [
+    0.033573,
+    0.058516
+   ],
+   "acc_ci_weighted": [
+    0.030944,
+    0.06381
+   ],
+   "macro_f1_ci_weighted": [
+    0.027377,
+    0.052578
+   ],
+   "balanced_acc_ci_weighted": [
+    0.030944,
+    0.06381
+   ],
+   "gap_macroF1_minus_acc": -0.006817,
+   "macro_precision": 0.047941,
+   "per_class_recall": {
+    "mean": 0.0473,
+    "sd": 0.0873,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.5333,
+    "n_zero_recall_classes": 55,
+    "n_never_predicted_classes": 55,
+    "worst5": {
+     "AHR": 0.0,
+     "ARID1A": 0.0,
+     "ARRDC3": 0.0,
+     "ATL1": 0.0,
+     "BAK1": 0.0
+    },
+    "best3": {
+     "CEBPA": 0.5333,
+     "TP73": 0.4,
+     "CDKN1C": 0.3333
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_50",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.046349,
+   "acc_ci": [
+    0.032564,
+    0.05718
+   ],
+   "macro_f1": 0.039819,
+   "macro_f1_ci": [
+    0.034631,
+    0.057875
+   ],
+   "balanced_acc": 0.046349,
+   "balanced_acc_ci": [
+    0.032564,
+    0.05718
+   ],
+   "acc_ci_weighted": [
+    0.030143,
+    0.063024
+   ],
+   "macro_f1_ci_weighted": [
+    0.027579,
+    0.053658
+   ],
+   "balanced_acc_ci_weighted": [
+    0.030143,
+    0.063024
+   ],
+   "gap_macroF1_minus_acc": -0.00653,
+   "macro_precision": 0.049799,
+   "per_class_recall": {
+    "mean": 0.0463,
+    "sd": 0.0894,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.5667,
+    "n_zero_recall_classes": 57,
+    "n_never_predicted_classes": 57,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "BCORL1": 0.0,
+     "C19orf26": 0.0
+    },
+    "best3": {
+     "CEBPA": 0.5667,
+     "TP73": 0.4333,
+     "HES7": 0.3333
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_50",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.066984,
+   "acc_ci": [
+    0.0544,
+    0.079198
+   ],
+   "macro_f1": 0.073149,
+   "macro_f1_ci": [
+    0.068433,
+    0.100163
+   ],
+   "balanced_acc": 0.066984,
+   "balanced_acc_ci": [
+    0.0544,
+    0.079198
+   ],
+   "acc_ci_weighted": [
+    0.05173,
+    0.08319
+   ],
+   "macro_f1_ci_weighted": [
+    0.055883,
+    0.091897
+   ],
+   "balanced_acc_ci_weighted": [
+    0.05173,
+    0.08319
+   ],
+   "gap_macroF1_minus_acc": 0.006165,
+   "macro_precision": 0.082408,
+   "per_class_recall": {
+    "mean": 0.067,
+    "sd": 0.0859,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.4,
+    "n_zero_recall_classes": 32,
+    "n_never_predicted_classes": 32,
+    "worst5": {
+     "ATL1": 0.0,
+     "BCL2L11": 0.0,
+     "BPGM": 0.0,
+     "C3orf72": 0.0,
+     "CBL": 0.0
+    },
+    "best3": {
+     "IRF1": 0.4,
+     "CEBPA": 0.4,
+     "TP73": 0.3667
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 4.4
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_70",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.046032,
+   "acc_ci": [
+    0.033333,
+    0.056451
+   ],
+   "macro_f1": 0.040492,
+   "macro_f1_ci": [
+    0.037747,
+    0.058484
+   ],
+   "balanced_acc": 0.046032,
+   "balanced_acc_ci": [
+    0.033333,
+    0.056451
+   ],
+   "acc_ci_weighted": [
+    0.031111,
+    0.060635
+   ],
+   "macro_f1_ci_weighted": [
+    0.030112,
+    0.052176
+   ],
+   "balanced_acc_ci_weighted": [
+    0.031111,
+    0.060635
+   ],
+   "gap_macroF1_minus_acc": -0.00554,
+   "macro_precision": 0.049058,
+   "per_class_recall": {
+    "mean": 0.046,
+    "sd": 0.0805,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.4667,
+    "n_zero_recall_classes": 50,
+    "n_never_predicted_classes": 50,
+    "worst5": {
+     "AHR": 0.0,
+     "ARRDC3": 0.0,
+     "ATL1": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0
+    },
+    "best3": {
+     "CEBPA": 0.4667,
+     "TP73": 0.4333,
+     "COL1A1": 0.3667
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_70",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.046349,
+   "acc_ci": [
+    0.033834,
+    0.057353
+   ],
+   "macro_f1": 0.040769,
+   "macro_f1_ci": [
+    0.037543,
+    0.059298
+   ],
+   "balanced_acc": 0.046349,
+   "balanced_acc_ci": [
+    0.033834,
+    0.057353
+   ],
+   "acc_ci_weighted": [
+    0.031746,
+    0.06127
+   ],
+   "macro_f1_ci_weighted": [
+    0.029862,
+    0.05241
+   ],
+   "balanced_acc_ci_weighted": [
+    0.031746,
+    0.06127
+   ],
+   "gap_macroF1_minus_acc": -0.00558,
+   "macro_precision": 0.046849,
+   "per_class_recall": {
+    "mean": 0.0463,
+    "sd": 0.0808,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.5,
+    "n_zero_recall_classes": 49,
+    "n_never_predicted_classes": 49,
+    "worst5": {
+     "AHR": 0.0,
+     "ARRDC3": 0.0,
+     "ATL1": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0
+    },
+    "best3": {
+     "CEBPA": 0.5,
+     "TP73": 0.4667,
+     "COL1A1": 0.3333
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_70",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.080317,
+   "acc_ci": [
+    0.066667,
+    0.094324
+   ],
+   "macro_f1": 0.085365,
+   "macro_f1_ci": [
+    0.082084,
+    0.115901
+   ],
+   "balanced_acc": 0.080317,
+   "balanced_acc_ci": [
+    0.066667,
+    0.094324
+   ],
+   "acc_ci_weighted": [
+    0.06396,
+    0.098444
+   ],
+   "macro_f1_ci_weighted": [
+    0.067012,
+    0.10458
+   ],
+   "balanced_acc_ci_weighted": [
+    0.06396,
+    0.098444
+   ],
+   "gap_macroF1_minus_acc": 0.005047,
+   "macro_precision": 0.094165,
+   "per_class_recall": {
+    "mean": 0.0803,
+    "sd": 0.0977,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.5,
+    "n_zero_recall_classes": 23,
+    "n_never_predicted_classes": 23,
+    "worst5": {
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "C19orf26": 0.0,
+     "CDKN1B": 0.0
+    },
+    "best3": {
+     "IRF1": 0.5,
+     "FEV": 0.4333,
+     "MAPK1": 0.4
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 4.4
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_90",
+   "probe": "centroid",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=0)",
+   "acc": 0.04,
+   "acc_ci": [
+    0.02531,
+    0.051326
+   ],
+   "macro_f1": 0.029958,
+   "macro_f1_ci": [
+    0.025044,
+    0.04619
+   ],
+   "balanced_acc": 0.04,
+   "balanced_acc_ci": [
+    0.02531,
+    0.051326
+   ],
+   "acc_ci_weighted": [
+    0.023492,
+    0.05746
+   ],
+   "macro_f1_ci_weighted": [
+    0.019211,
+    0.040866
+   ],
+   "balanced_acc_ci_weighted": [
+    0.023492,
+    0.05746
+   ],
+   "gap_macroF1_minus_acc": -0.010042,
+   "macro_precision": 0.03239,
+   "per_class_recall": {
+    "mean": 0.04,
+    "sd": 0.0876,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.5667,
+    "n_zero_recall_classes": 64,
+    "n_never_predicted_classes": 64,
+    "worst5": {
+     "AHR": 0.0,
+     "ARID1A": 0.0,
+     "ARRDC3": 0.0,
+     "ATL1": 0.0,
+     "BAK1": 0.0
+    },
+    "best3": {
+     "TP73": 0.5667,
+     "CEBPA": 0.4333,
+     "NIT1": 0.2667
+    }
+   }
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_90",
+   "probe": "centroid_seed123",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123)",
+   "acc": 0.039365,
+   "acc_ci": [
+    0.025696,
+    0.050628
+   ],
+   "macro_f1": 0.03115,
+   "macro_f1_ci": [
+    0.025938,
+    0.047613
+   ],
+   "balanced_acc": 0.039365,
+   "balanced_acc_ci": [
+    0.025696,
+    0.050628
+   ],
+   "acc_ci_weighted": [
+    0.023643,
+    0.056675
+   ],
+   "macro_f1_ci_weighted": [
+    0.019382,
+    0.04363
+   ],
+   "balanced_acc_ci_weighted": [
+    0.023643,
+    0.056675
+   ],
+   "gap_macroF1_minus_acc": -0.008215,
+   "macro_precision": 0.034737,
+   "per_class_recall": {
+    "mean": 0.0394,
+    "sd": 0.0868,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.5667,
+    "n_zero_recall_classes": 59,
+    "n_never_predicted_classes": 59,
+    "worst5": {
+     "AHR": 0.0,
+     "ARRDC3": 0.0,
+     "BAK1": 0.0,
+     "BCL2L11": 0.0,
+     "BCORL1": 0.0
+    },
+    "best3": {
+     "TP73": 0.5667,
+     "CEBPA": 0.4333,
+     "NIT1": 0.3
+    }
+   },
+   "secondary": true
+  },
+  {
+   "axis": "perturbation",
+   "model": "gf",
+   "condition": "rand_head_90",
+   "probe": "logistic",
+   "n_cells": 3150,
+   "n_classes": 105,
+   "cv": "StratifiedKFold(5, shuffle=True, rs=123); LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.049524,
+   "acc_ci": [
+    0.04,
+    0.058883
+   ],
+   "macro_f1": 0.053517,
+   "macro_f1_ci": [
+    0.049703,
+    0.074065
+   ],
+   "balanced_acc": 0.049524,
+   "balanced_acc_ci": [
+    0.04,
+    0.058883
+   ],
+   "acc_ci_weighted": [
+    0.037778,
+    0.061905
+   ],
+   "macro_f1_ci_weighted": [
+    0.039697,
+    0.068264
+   ],
+   "balanced_acc_ci_weighted": [
+    0.037778,
+    0.061905
+   ],
+   "gap_macroF1_minus_acc": 0.003993,
+   "macro_precision": 0.061581,
+   "per_class_recall": {
+    "mean": 0.0495,
+    "sd": 0.0648,
+    "median": 0.0333,
+    "min": 0.0,
+    "max": 0.3333,
+    "n_zero_recall_classes": 39,
+    "n_never_predicted_classes": 39,
+    "worst5": {
+     "ATL1": 0.0,
+     "BCL2L11": 0.0,
+     "BCORL1": 0.0,
+     "C19orf26": 0.0,
+     "CDKN1A": 0.0
+    },
+    "best3": {
+     "IRF1": 0.3333,
+     "MAPK1": 0.3,
+     "TP73": 0.2667
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 6.6
+  },
+  {
+   "axis": "celltype",
+   "model": "scf",
+   "condition": "base",
+   "probe": "centroid",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample",
+   "acc": 0.969143,
+   "acc_ci": [
+    0.950825,
+    0.984
+   ],
+   "macro_f1": 0.969022,
+   "macro_f1_ci": [
+    0.961368,
+    0.987764
+   ],
+   "balanced_acc": 0.969143,
+   "balanced_acc_ci": [
+    0.950825,
+    0.984
+   ],
+   "acc_ci_weighted": [
+    0.945714,
+    0.9883
+   ],
+   "macro_f1_ci_weighted": [
+    0.956222,
+    0.981652
+   ],
+   "balanced_acc_ci_weighted": [
+    0.945714,
+    0.9883
+   ],
+   "gap_macroF1_minus_acc": -0.000121,
+   "macro_precision": 0.969535,
+   "per_class_recall": {
+    "mean": 0.9691,
+    "sd": 0.0291,
+    "median": 0.984,
+    "min": 0.92,
+    "max": 1.0,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "B lymphocytes": 0.92,
+     "Myeloid cells": 0.944,
+     "Fibroblasts": 0.948,
+     "Epithelial cells": 0.984,
+     "MAST cells": 0.992
+    },
+    "best3": {
+     "T/NK cells": 1.0,
+     "Endothelial cells": 0.996,
+     "MAST cells": 0.992
+    }
+   }
+  },
+  {
+   "axis": "celltype",
+   "model": "scf",
+   "condition": "base",
+   "probe": "logistic",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample; LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.974857,
+   "acc_ci": [
+    0.963075,
+    0.98635
+   ],
+   "macro_f1": 0.97479,
+   "macro_f1_ci": [
+    0.967479,
+    0.991998
+   ],
+   "balanced_acc": 0.974857,
+   "balanced_acc_ci": [
+    0.963075,
+    0.98635
+   ],
+   "acc_ci_weighted": [
+    0.9597,
+    0.9883
+   ],
+   "macro_f1_ci_weighted": [
+    0.963419,
+    0.986012
+   ],
+   "balanced_acc_ci_weighted": [
+    0.9597,
+    0.9883
+   ],
+   "gap_macroF1_minus_acc": -6.7e-05,
+   "macro_precision": 0.974794,
+   "per_class_recall": {
+    "mean": 0.9749,
+    "sd": 0.0205,
+    "median": 0.968,
+    "min": 0.948,
+    "max": 1.0,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "Myeloid cells": 0.948,
+     "B lymphocytes": 0.952,
+     "Epithelial cells": 0.964,
+     "Fibroblasts": 0.968,
+     "MAST cells": 0.996
+    },
+    "best3": {
+     "Endothelial cells": 1.0,
+     "T/NK cells": 0.996,
+     "MAST cells": 0.996
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 0.3
+  },
+  {
+   "axis": "celltype",
+   "model": "scf",
+   "condition": "rand_head_90",
+   "probe": "centroid",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample",
+   "acc": 0.902857,
+   "acc_ci": [
+    0.873333,
+    0.936
+   ],
+   "macro_f1": 0.902934,
+   "macro_f1_ci": [
+    0.884362,
+    0.959662
+   ],
+   "balanced_acc": 0.902857,
+   "balanced_acc_ci": [
+    0.873333,
+    0.936
+   ],
+   "acc_ci_weighted": [
+    0.857143,
+    0.943429
+   ],
+   "macro_f1_ci_weighted": [
+    0.865349,
+    0.941601
+   ],
+   "balanced_acc_ci_weighted": [
+    0.857143,
+    0.943429
+   ],
+   "gap_macroF1_minus_acc": 7.7e-05,
+   "macro_precision": 0.904406,
+   "per_class_recall": {
+    "mean": 0.9029,
+    "sd": 0.0559,
+    "median": 0.912,
+    "min": 0.796,
+    "max": 0.956,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "B lymphocytes": 0.796,
+     "Epithelial cells": 0.868,
+     "Myeloid cells": 0.876,
+     "T/NK cells": 0.912,
+     "Endothelial cells": 0.956
+    },
+    "best3": {
+     "MAST cells": 0.956,
+     "Fibroblasts": 0.956,
+     "Endothelial cells": 0.956
+    }
+   }
+  },
+  {
+   "axis": "celltype",
+   "model": "scf",
+   "condition": "rand_head_90",
+   "probe": "logistic",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample; LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.964571,
+   "acc_ci": [
+    0.954,
+    0.976
+   ],
+   "macro_f1": 0.964519,
+   "macro_f1_ci": [
+    0.958206,
+    0.986025
+   ],
+   "balanced_acc": 0.964571,
+   "balanced_acc_ci": [
+    0.954,
+    0.976
+   ],
+   "acc_ci_weighted": [
+    0.948843,
+    0.978857
+   ],
+   "macro_f1_ci_weighted": [
+    0.951772,
+    0.976718
+   ],
+   "balanced_acc_ci_weighted": [
+    0.948843,
+    0.978857
+   ],
+   "gap_macroF1_minus_acc": -5.2e-05,
+   "macro_precision": 0.964513,
+   "per_class_recall": {
+    "mean": 0.9646,
+    "sd": 0.0208,
+    "median": 0.964,
+    "min": 0.932,
+    "max": 0.988,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "Myeloid cells": 0.932,
+     "B lymphocytes": 0.94,
+     "Epithelial cells": 0.96,
+     "Fibroblasts": 0.964,
+     "MAST cells": 0.98
+    },
+    "best3": {
+     "T/NK cells": 0.988,
+     "Endothelial cells": 0.988,
+     "MAST cells": 0.98
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 0.3
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "base",
+   "probe": "centroid",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample",
+   "acc": 0.967429,
+   "acc_ci": [
+    0.95195,
+    0.985
+   ],
+   "macro_f1": 0.967284,
+   "macro_f1_ci": [
+    0.961693,
+    0.989265
+   ],
+   "balanced_acc": 0.967429,
+   "balanced_acc_ci": [
+    0.95195,
+    0.985
+   ],
+   "acc_ci_weighted": [
+    0.944,
+    0.986857
+   ],
+   "macro_f1_ci_weighted": [
+    0.952557,
+    0.9799
+   ],
+   "balanced_acc_ci_weighted": [
+    0.944,
+    0.986857
+   ],
+   "gap_macroF1_minus_acc": -0.000145,
+   "macro_precision": 0.967542,
+   "per_class_recall": {
+    "mean": 0.9674,
+    "sd": 0.0284,
+    "median": 0.98,
+    "min": 0.924,
+    "max": 0.996,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "B lymphocytes": 0.924,
+     "Myeloid cells": 0.924,
+     "Fibroblasts": 0.972,
+     "Epithelial cells": 0.98,
+     "Endothelial cells": 0.984
+    },
+    "best3": {
+     "T/NK cells": 0.996,
+     "MAST cells": 0.992,
+     "Endothelial cells": 0.984
+    }
+   }
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "base",
+   "probe": "logistic",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample; LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.968571,
+   "acc_ci": [
+    0.957,
+    0.979
+   ],
+   "macro_f1": 0.968509,
+   "macro_f1_ci": [
+    0.96184,
+    0.986144
+   ],
+   "balanced_acc": 0.968571,
+   "balanced_acc_ci": [
+    0.957,
+    0.979
+   ],
+   "acc_ci_weighted": [
+    0.952843,
+    0.982857
+   ],
+   "macro_f1_ci_weighted": [
+    0.956375,
+    0.979364
+   ],
+   "balanced_acc_ci_weighted": [
+    0.952843,
+    0.982857
+   ],
+   "gap_macroF1_minus_acc": -6.2e-05,
+   "macro_precision": 0.968538,
+   "per_class_recall": {
+    "mean": 0.9686,
+    "sd": 0.0203,
+    "median": 0.972,
+    "min": 0.94,
+    "max": 0.996,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "Myeloid cells": 0.94,
+     "B lymphocytes": 0.948,
+     "Epithelial cells": 0.952,
+     "Fibroblasts": 0.972,
+     "MAST cells": 0.984
+    },
+    "best3": {
+     "T/NK cells": 0.996,
+     "Endothelial cells": 0.988,
+     "MAST cells": 0.984
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 0.2
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "rand_head_90_s101",
+   "probe": "centroid",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample",
+   "acc": 0.929143,
+   "acc_ci": [
+    0.898,
+    0.972417
+   ],
+   "macro_f1": 0.928646,
+   "macro_f1_ci": [
+    0.90739,
+    0.978906
+   ],
+   "balanced_acc": 0.929143,
+   "balanced_acc_ci": [
+    0.898,
+    0.972417
+   ],
+   "acc_ci_weighted": [
+    0.879129,
+    0.974857
+   ],
+   "macro_f1_ci_weighted": [
+    0.888172,
+    0.96199
+   ],
+   "balanced_acc_ci_weighted": [
+    0.879129,
+    0.974857
+   ],
+   "gap_macroF1_minus_acc": -0.000497,
+   "macro_precision": 0.929014,
+   "per_class_recall": {
+    "mean": 0.9291,
+    "sd": 0.0616,
+    "median": 0.952,
+    "min": 0.824,
+    "max": 0.988,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "B lymphocytes": 0.824,
+     "Myeloid cells": 0.848,
+     "MAST cells": 0.936,
+     "Fibroblasts": 0.952,
+     "Epithelial cells": 0.972
+    },
+    "best3": {
+     "T/NK cells": 0.988,
+     "Endothelial cells": 0.984,
+     "Epithelial cells": 0.972
+    }
+   }
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "rand_head_90_s101",
+   "probe": "logistic",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample; LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.965714,
+   "acc_ci": [
+    0.952,
+    0.9792
+   ],
+   "macro_f1": 0.96563,
+   "macro_f1_ci": [
+    0.959071,
+    0.985864
+   ],
+   "balanced_acc": 0.965714,
+   "balanced_acc_ci": [
+    0.952,
+    0.9792
+   ],
+   "acc_ci_weighted": [
+    0.946857,
+    0.981443
+   ],
+   "macro_f1_ci_weighted": [
+    0.951123,
+    0.979163
+   ],
+   "balanced_acc_ci_weighted": [
+    0.946857,
+    0.981443
+   ],
+   "gap_macroF1_minus_acc": -8.4e-05,
+   "macro_precision": 0.965621,
+   "per_class_recall": {
+    "mean": 0.9657,
+    "sd": 0.0236,
+    "median": 0.976,
+    "min": 0.928,
+    "max": 0.996,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "B lymphocytes": 0.928,
+     "Myeloid cells": 0.936,
+     "Epithelial cells": 0.96,
+     "Fibroblasts": 0.976,
+     "MAST cells": 0.98
+    },
+    "best3": {
+     "Endothelial cells": 0.996,
+     "T/NK cells": 0.984,
+     "MAST cells": 0.98
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 0.2
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "rand_head_90_s456",
+   "probe": "centroid",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample",
+   "acc": 0.852571,
+   "acc_ci": [
+    0.813,
+    0.898
+   ],
+   "macro_f1": 0.854854,
+   "macro_f1_ci": [
+    0.832227,
+    0.923856
+   ],
+   "balanced_acc": 0.852571,
+   "balanced_acc_ci": [
+    0.813,
+    0.898
+   ],
+   "acc_ci_weighted": [
+    0.792543,
+    0.907729
+   ],
+   "macro_f1_ci_weighted": [
+    0.804801,
+    0.911512
+   ],
+   "balanced_acc_ci_weighted": [
+    0.792543,
+    0.907729
+   ],
+   "gap_macroF1_minus_acc": 0.002282,
+   "macro_precision": 0.86634,
+   "per_class_recall": {
+    "mean": 0.8526,
+    "sd": 0.073,
+    "median": 0.868,
+    "min": 0.716,
+    "max": 0.96,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "Myeloid cells": 0.716,
+     "B lymphocytes": 0.792,
+     "Epithelial cells": 0.852,
+     "Endothelial cells": 0.868,
+     "Fibroblasts": 0.876
+    },
+    "best3": {
+     "T/NK cells": 0.96,
+     "MAST cells": 0.904,
+     "Fibroblasts": 0.876
+    }
+   }
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "rand_head_90_s456",
+   "probe": "logistic",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample; LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.967429,
+   "acc_ci": [
+    0.955,
+    0.982
+   ],
+   "macro_f1": 0.967375,
+   "macro_f1_ci": [
+    0.961646,
+    0.986433
+   ],
+   "balanced_acc": 0.967429,
+   "balanced_acc_ci": [
+    0.955,
+    0.982
+   ],
+   "acc_ci_weighted": [
+    0.948571,
+    0.984
+   ],
+   "macro_f1_ci_weighted": [
+    0.952384,
+    0.980864
+   ],
+   "balanced_acc_ci_weighted": [
+    0.948571,
+    0.984
+   ],
+   "gap_macroF1_minus_acc": -5.4e-05,
+   "macro_precision": 0.967412,
+   "per_class_recall": {
+    "mean": 0.9674,
+    "sd": 0.023,
+    "median": 0.976,
+    "min": 0.928,
+    "max": 0.992,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "Myeloid cells": 0.928,
+     "B lymphocytes": 0.94,
+     "Epithelial cells": 0.964,
+     "MAST cells": 0.976,
+     "Fibroblasts": 0.984
+    },
+    "best3": {
+     "T/NK cells": 0.992,
+     "Endothelial cells": 0.988,
+     "Fibroblasts": 0.984
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 0.3
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "rand_head_90_s789",
+   "probe": "centroid",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample",
+   "acc": 0.709143,
+   "acc_ci": [
+    0.614,
+    0.781
+   ],
+   "macro_f1": 0.712205,
+   "macro_f1_ci": [
+    0.691668,
+    0.833201
+   ],
+   "balanced_acc": 0.709143,
+   "balanced_acc_ci": [
+    0.614,
+    0.781
+   ],
+   "acc_ci_weighted": [
+    0.600457,
+    0.810671
+   ],
+   "macro_f1_ci_weighted": [
+    0.652478,
+    0.783943
+   ],
+   "balanced_acc_ci_weighted": [
+    0.600457,
+    0.810671
+   ],
+   "gap_macroF1_minus_acc": 0.003062,
+   "macro_precision": 0.766236,
+   "per_class_recall": {
+    "mean": 0.7091,
+    "sd": 0.1437,
+    "median": 0.78,
+    "min": 0.504,
+    "max": 0.892,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "Myeloid cells": 0.504,
+     "Endothelial cells": 0.556,
+     "Fibroblasts": 0.588,
+     "B lymphocytes": 0.78,
+     "Epithelial cells": 0.808
+    },
+    "best3": {
+     "MAST cells": 0.892,
+     "T/NK cells": 0.836,
+     "Epithelial cells": 0.808
+    }
+   }
+  },
+  {
+   "axis": "celltype",
+   "model": "gf",
+   "condition": "rand_head_90_s789",
+   "probe": "logistic",
+   "n_cells": 1750,
+   "n_classes": 7,
+   "cv": "StratifiedGroupKFold(5, shuffle=True, rs=0) grouped by Sample; LogisticRegression(C=1.0, max_iter=2000)",
+   "acc": 0.966857,
+   "acc_ci": [
+    0.955,
+    0.9808
+   ],
+   "macro_f1": 0.966783,
+   "macro_f1_ci": [
+    0.960596,
+    0.988142
+   ],
+   "balanced_acc": 0.966857,
+   "balanced_acc_ci": [
+    0.955,
+    0.9808
+   ],
+   "acc_ci_weighted": [
+    0.9477,
+    0.982857
+   ],
+   "macro_f1_ci_weighted": [
+    0.950593,
+    0.979816
+   ],
+   "balanced_acc_ci_weighted": [
+    0.9477,
+    0.982857
+   ],
+   "gap_macroF1_minus_acc": -7.4e-05,
+   "macro_precision": 0.966766,
+   "per_class_recall": {
+    "mean": 0.9669,
+    "sd": 0.0238,
+    "median": 0.972,
+    "min": 0.924,
+    "max": 0.992,
+    "n_zero_recall_classes": 0,
+    "n_never_predicted_classes": 0,
+    "worst5": {
+     "Myeloid cells": 0.924,
+     "B lymphocytes": 0.94,
+     "Epithelial cells": 0.968,
+     "Fibroblasts": 0.972,
+     "MAST cells": 0.984
+    },
+    "best3": {
+     "T/NK cells": 0.992,
+     "Endothelial cells": 0.988,
+     "MAST cells": 0.984
+    }
+   },
+   "convergence_warnings": 0,
+   "fit_seconds": 0.3
+  }
+ ],
+ "runtime": {
+  "cpu_seconds": 1023.1,
+  "wall_seconds": 177.1
+ }
+}

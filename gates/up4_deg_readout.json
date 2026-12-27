@@ -1,0 +1,1073 @@
+{
+ "status": "COMPLETE",
+ "stage": "complete",
+ "started_utc": "2026-12-27T11:52:09Z",
+ "task": "up4 DEG / perturbation-effect readout (Panel-R3 BR dimension 3 mitigation)",
+ "note": "written incrementally; INCOMPLETE until status=COMPLETE",
+ "data": {
+  "stepB_rows": 3650,
+  "pert_cells": 3150,
+  "ctrl_cells": 500,
+  "n_pert_classes": 105,
+  "cells_per_class": 30,
+  "classes_head": [
+   "AHR",
+   "ARID1A",
+   "ARRDC3",
+   "ATL1",
+   "BAK1"
+  ],
+  "classes_sorted_block_order_verified": true
+ },
+ "de_signature": {
+  "definition": "delta_p(g) = mean_{30 cells of perturbation p} x - mean_{500 non-targeting controls (types!='pert')} x, from norman_norm.npz rows at stepB idx (3650 = 3150 pert + 500 ctrl); x = log-normalized expression; all 33694 genes; no variance weighting / no FDR filtering",
+  "n_genes": 33694,
+  "class_order": "sorted alphabetical, identical to stepB pert label blocks (30 rows each)",
+  "mean_delta_l2_norm": 7.404464244842529,
+  "median_frac_genes_abs_delta_gt_0.1": 0.035169466373835105,
+  "gate1_crosscheck": {
+   "n_compared": 105,
+   "mean_pearson_row_vs_gate1": 0.6083029447657603,
+   "min_pearson_row_vs_gate1": 0.20984737335768452,
+   "max_abs_diff": 0.6281405687332153,
+   "note": "gate1 delta (105x33694) used only as a sanity cross-check; primary DE here recomputed from norman_norm rows at stepB idx with 500 ctrl"
+  },
+  "saved": "up4_deg_delta.npz"
+ },
+ "de_similarity_variants": {
+  "primary": "pearson_across_genes = cosine on mean-centered DE vectors (Pearson correlation across the 33694 genes)",
+  "variants": {
+   "pearson_across_genes": {
+    "mean_abs_diff_vs_primary_on_upper_tri": null
+   },
+   "raw_cosine": {
+    "mean_abs_diff_vs_primary_on_upper_tri": 0.003554675197173003
+   },
+   "top200_masked_cosine": {
+    "mean_abs_diff_vs_primary_on_upper_tri": 0.07175163301853196
+   },
+   "spearman_across_genes": {
+    "mean_abs_diff_vs_primary_on_upper_tri": 0.07782166294578671
+   }
+  }
+ },
+ "per_condition": {
+  "scf": {
+   "base": {
+    "model": "scF",
+    "de_alignment_spearman": 0.029051624879591034,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": 0.029051624879591034,
+     "raw_cosine": 0.026683580146398427,
+     "top200_masked_cosine": 0.13811681394639289,
+     "spearman_across_genes": -0.024856062984665212
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": 0.029051624879591034,
+     "cell_l2_then_centroid": 0.029738681228083055,
+     "published_prep_pca256": 0.37574612780455313
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.15809523809523812,
+     "top1_in_top5_rate": 0.22857142857142856,
+     "top1_match_rate": 0.12380952380952381
+    },
+    "de_alignment_spearman_ci": {
+     "point": 0.029051624879591034,
+     "boot_mean": 0.06227408395789526,
+     "ci95": [
+      -0.05898866369631896,
+      0.2099095578702976
+     ],
+     "sd": 0.07158312828181371,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.13811681394639289,
+     "ci95": [
+      0.046819891263005044,
+      0.2933841661051364
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.15809523809523812,
+      "ci95": [
+       0.12190476190476189,
+       0.1942857142857143
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.22857142857142856,
+      "ci95": [
+       0.1523809523809524,
+       0.29523809523809524
+      ]
+     },
+     "top1_match": {
+      "point": 0.12380952380952381,
+      "ci95": [
+       0.06666666666666667,
+       0.18095238095238095
+      ]
+     }
+    }
+   },
+   "rand_head_50": {
+    "model": "scF",
+    "de_alignment_spearman": -0.016880819950812944,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": -0.016880819950812944,
+     "raw_cosine": -0.01889177371591448,
+     "top200_masked_cosine": 0.11098970269558872,
+     "spearman_across_genes": -0.09258093030269088
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": -0.016880819950812944,
+     "cell_l2_then_centroid": -0.017515630538507975,
+     "published_prep_pca256": 0.29674408708068056
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.14666666666666667,
+     "top1_in_top5_rate": 0.19047619047619047,
+     "top1_match_rate": 0.10476190476190476
+    },
+    "de_alignment_spearman_ci": {
+     "point": -0.016880819950812944,
+     "boot_mean": 0.015218080599133288,
+     "ci95": [
+      -0.11711228583432519,
+      0.1525937909150393
+     ],
+     "sd": 0.06915226406657028,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.11098970269558872,
+     "ci95": [
+      0.011630655491851001,
+      0.272647086563361
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.14666666666666667,
+      "ci95": [
+       0.10666666666666666,
+       0.18285714285714288
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.19047619047619047,
+      "ci95": [
+       0.11428571428571428,
+       0.2571428571428571
+      ]
+     },
+     "top1_match": {
+      "point": 0.10476190476190476,
+      "ci95": [
+       0.05214285714285716,
+       0.1619047619047619
+      ]
+     }
+    }
+   },
+   "rand_head_70": {
+    "model": "scF",
+    "de_alignment_spearman": -0.07370613419573759,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": -0.07370613419573759,
+     "raw_cosine": -0.07632774982414296,
+     "top200_masked_cosine": 0.05536766285623802,
+     "spearman_across_genes": -0.14290569907385361
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": -0.07370613419573759,
+     "cell_l2_then_centroid": -0.07443488742031634,
+     "published_prep_pca256": 0.28817939894195815
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.15047619047619049,
+     "top1_in_top5_rate": 0.21904761904761905,
+     "top1_match_rate": 0.08571428571428572
+    },
+    "de_alignment_spearman_ci": {
+     "point": -0.07370613419573759,
+     "boot_mean": -0.03589203893221908,
+     "ci95": [
+      -0.15283375743124752,
+      0.1005671990998334
+     ],
+     "sd": 0.0668524195856948,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.05536766285623802,
+     "ci95": [
+      -0.03217178109876158,
+      0.23013051538356544
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.15047619047619049,
+      "ci95": [
+       0.10566666666666667,
+       0.18857142857142858
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.21904761904761905,
+      "ci95": [
+       0.13333333333333333,
+       0.29523809523809524
+      ]
+     },
+     "top1_match": {
+      "point": 0.08571428571428572,
+      "ci95": [
+       0.0380952380952381,
+       0.14285714285714285
+      ]
+     }
+    }
+   },
+   "rand_head_90": {
+    "model": "scF",
+    "de_alignment_spearman": -0.046285817723585955,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": -0.046285817723585955,
+     "raw_cosine": -0.04723523658922595,
+     "top200_masked_cosine": 0.0291215738316714,
+     "spearman_across_genes": -0.08915301732717532
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": -0.046285817723585955,
+     "cell_l2_then_centroid": -0.0462086623427315,
+     "published_prep_pca256": 0.2217191167773322
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.1219047619047619,
+     "top1_in_top5_rate": 0.2,
+     "top1_match_rate": 0.0761904761904762
+    },
+    "de_alignment_spearman_ci": {
+     "point": -0.046285817723585955,
+     "boot_mean": -0.009329619878750283,
+     "ci95": [
+      -0.14609490526660363,
+      0.13414906364724113
+     ],
+     "sd": 0.07144121161663462,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.0291215738316714,
+     "ci95": [
+      -0.05895427813712042,
+      0.18948179425158612
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.1219047619047619,
+      "ci95": [
+       0.09142857142857144,
+       0.15428571428571428
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.2,
+      "ci95": [
+       0.12833333333333335,
+       0.27166666666666645
+      ]
+     },
+     "top1_match": {
+      "point": 0.0761904761904762,
+      "ci95": [
+       0.02857142857142857,
+       0.12380952380952381
+      ]
+     }
+    }
+   },
+   "rand_ffn_90": {
+    "model": "scF",
+    "de_alignment_spearman": -0.026680749918258917,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": -0.026680749918258917,
+     "raw_cosine": -0.02925907241895794,
+     "top200_masked_cosine": 0.08460893535926244,
+     "spearman_across_genes": -0.08749688017387143
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": -0.026680749918258917,
+     "cell_l2_then_centroid": -0.029280936465827825,
+     "published_prep_pca256": 0.3334165361182161
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.14476190476190476,
+     "top1_in_top5_rate": 0.21904761904761905,
+     "top1_match_rate": 0.05714285714285714
+    },
+    "de_alignment_spearman_ci": {
+     "point": -0.026680749918258917,
+     "boot_mean": 0.008713322554581786,
+     "ci95": [
+      -0.1194564933951793,
+      0.14651274767324513
+     ],
+     "sd": 0.06733141437359265,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.08460893535926244,
+     "ci95": [
+      -0.003374930989741709,
+      0.24415773813120065
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.14476190476190476,
+      "ci95": [
+       0.10857142857142855,
+       0.1819523809523809
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.21904761904761905,
+      "ci95": [
+       0.13785714285714287,
+       0.2907142857142855
+      ]
+     },
+     "top1_match": {
+      "point": 0.05714285714285714,
+      "ci95": [
+       0.014047619047619062,
+       0.10476190476190476
+      ]
+     }
+    }
+   }
+  },
+  "gf": {
+   "base": {
+    "model": "GF",
+    "de_alignment_spearman": 0.07156195431564358,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": 0.07156195431564358,
+     "raw_cosine": 0.07026514953251792,
+     "top200_masked_cosine": 0.15658351386233008,
+     "spearman_across_genes": 0.023469614724696344
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": 0.07156195431564358,
+     "cell_l2_then_centroid": 0.07638201596530367,
+     "published_prep_pca256": 0.37242621807470544
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.14095238095238094,
+     "top1_in_top5_rate": 0.18095238095238095,
+     "top1_match_rate": 0.08571428571428572
+    },
+    "de_alignment_spearman_ci": {
+     "point": 0.07156195431564358,
+     "boot_mean": 0.1035338789201403,
+     "ci95": [
+      -0.04202056731883398,
+      0.26433258889853284
+     ],
+     "sd": 0.07859664456859672,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.15658351386233008,
+     "ci95": [
+      0.05090805359022426,
+      0.32628484974462113
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.14095238095238094,
+      "ci95": [
+       0.09995238095238096,
+       0.18195238095238092
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.18095238095238095,
+      "ci95": [
+       0.11428571428571428,
+       0.24761904761904763
+      ]
+     },
+     "top1_match": {
+      "point": 0.08571428571428572,
+      "ci95": [
+       0.0380952380952381,
+       0.13333333333333333
+      ]
+     }
+    }
+   },
+   "rand_head_50": {
+    "model": "GF",
+    "de_alignment_spearman": -0.007394245632858731,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": -0.007394245632858731,
+     "raw_cosine": -0.008152523762001804,
+     "top200_masked_cosine": 0.049088054914169774,
+     "spearman_across_genes": -0.03656108608473626
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": -0.007394245632858731,
+     "cell_l2_then_centroid": -0.006073279887314485,
+     "published_prep_pca256": 0.2588223280121625
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.1219047619047619,
+     "top1_in_top5_rate": 0.1523809523809524,
+     "top1_match_rate": 0.047619047619047616
+    },
+    "de_alignment_spearman_ci": {
+     "point": -0.007394245632858731,
+     "boot_mean": 0.02661623596753784,
+     "ci95": [
+      -0.1158367490773538,
+      0.18080252424595628
+     ],
+     "sd": 0.0788999978496343,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.049088054914169774,
+     "ci95": [
+      -0.04415894338646847,
+      0.21236731224354505
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.1219047619047619,
+      "ci95": [
+       0.09142857142857143,
+       0.15719047619047613
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.1523809523809524,
+      "ci95": [
+       0.08571428571428572,
+       0.21904761904761905
+      ]
+     },
+     "top1_match": {
+      "point": 0.047619047619047616,
+      "ci95": [
+       0.009523809523809525,
+       0.08571428571428572
+      ]
+     }
+    }
+   },
+   "rand_head_70": {
+    "model": "GF",
+    "de_alignment_spearman": 0.0480833660942316,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": 0.0480833660942316,
+     "raw_cosine": 0.046593856097626764,
+     "top200_masked_cosine": 0.09518238857298462,
+     "spearman_across_genes": 0.01998477781810974
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": 0.0480833660942316,
+     "cell_l2_then_centroid": 0.04818776118606765,
+     "published_prep_pca256": 0.3323021215871177
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.11619047619047618,
+     "top1_in_top5_rate": 0.14285714285714285,
+     "top1_match_rate": 0.06666666666666667
+    },
+    "de_alignment_spearman_ci": {
+     "point": 0.0480833660942316,
+     "boot_mean": 0.07912498444936644,
+     "ci95": [
+      -0.06299819216554683,
+      0.22928185713539045
+     ],
+     "sd": 0.07843066141020898,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.09518238857298462,
+     "ci95": [
+      -0.0007118746479350918,
+      0.2568263089251721
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.11619047619047618,
+      "ci95": [
+       0.08571428571428572,
+       0.14857142857142858
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.14285714285714285,
+      "ci95": [
+       0.08571428571428572,
+       0.2
+      ]
+     },
+     "top1_match": {
+      "point": 0.06666666666666667,
+      "ci95": [
+       0.01904761904761905,
+       0.11428571428571428
+      ]
+     }
+    }
+   },
+   "rand_head_90": {
+    "model": "GF",
+    "de_alignment_spearman": -0.026517555823132487,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": -0.026517555823132487,
+     "raw_cosine": -0.027259736227993853,
+     "top200_masked_cosine": 0.021846435095191057,
+     "spearman_across_genes": -0.05088901607254749
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": -0.026517555823132487,
+     "cell_l2_then_centroid": -0.02626599152207188,
+     "published_prep_pca256": 0.22312261880217962
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.10095238095238095,
+     "top1_in_top5_rate": 0.10476190476190476,
+     "top1_match_rate": 0.0380952380952381
+    },
+    "de_alignment_spearman_ci": {
+     "point": -0.026517555823132487,
+     "boot_mean": 0.008619764778347125,
+     "ci95": [
+      -0.12602513332585913,
+      0.1516918940219951
+     ],
+     "sd": 0.07607371936596975,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.021846435095191057,
+     "ci95": [
+      -0.06382309771262336,
+      0.18417193980881302
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.10095238095238095,
+      "ci95": [
+       0.07238095238095238,
+       0.13333333333333333
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.10476190476190476,
+      "ci95": [
+       0.05214285714285716,
+       0.1619047619047619
+      ]
+     },
+     "top1_match": {
+      "point": 0.0380952380952381,
+      "ci95": [
+       0.009523809523809525,
+       0.0761904761904762
+      ]
+     }
+    }
+   },
+   "rand_ffn_90": {
+    "model": "GF",
+    "de_alignment_spearman": 0.027196011934743997,
+    "de_alignment_by_de_variant": {
+     "pearson_across_genes": 0.027196011934743997,
+     "raw_cosine": 0.026774652965861293,
+     "top200_masked_cosine": 0.06253016418944117,
+     "spearman_across_genes": -0.001207882686390431
+    },
+    "de_alignment_by_embed_variant": {
+     "raw_centroid_cosine": 0.027196011934743997,
+     "cell_l2_then_centroid": 0.02655069890786432,
+     "published_prep_pca256": 0.2533145422305645
+    },
+    "neighbor_top5": {
+     "top5_overlap_mean": 0.10095238095238096,
+     "top1_in_top5_rate": 0.09523809523809523,
+     "top1_match_rate": 0.047619047619047616
+    },
+    "de_alignment_spearman_ci": {
+     "point": 0.027196011934743997,
+     "boot_mean": 0.058337086161855976,
+     "ci95": [
+      -0.09409462535461457,
+      0.2159658463256509
+     ],
+     "sd": 0.08291927747286616,
+     "n_boot": 500,
+     "seed": 0,
+     "scheme": "class-level bootstrap: draw 105 perturbation classes with replacement; same draws across conditions (paired); Spearman recomputed over resampled upper-triangle pairs"
+    },
+    "de_alignment_top200_ci": {
+     "point": 0.06253016418944117,
+     "ci95": [
+      -0.03666055036800025,
+      0.23027601411236814
+     ]
+    },
+    "neighbor_top5_ci": {
+     "overlap": {
+      "point": 0.10095238095238096,
+      "ci95": [
+       0.07238095238095238,
+       0.1305238095238095
+      ]
+     },
+     "top1_in_top5": {
+      "point": 0.09523809523809523,
+      "ci95": [
+       0.047619047619047616,
+       0.1523809523809524
+      ]
+     },
+     "top1_match": {
+      "point": 0.047619047619047616,
+      "ci95": [
+       0.009523809523809525,
+       0.09523809523809523
+      ]
+     }
+    }
+   }
+  }
+ },
+ "deltas": {
+  "scf": {
+   "rand_head_50": {
+    "point_ablation": -0.016880819950812944,
+    "point_base": 0.029051624879591034,
+    "delta_point": -0.04593244483040398,
+    "delta_boot_mean": -0.047056003358761964,
+    "delta_ci95": [
+     -0.13100690222914924,
+     0.038987865531211675
+    ],
+    "p_boot_delta_lt_0": 0.87,
+    "call": "no_clear_change"
+   },
+   "rand_head_70": {
+    "point_ablation": -0.07370613419573759,
+    "point_base": 0.029051624879591034,
+    "delta_point": -0.10275775907532862,
+    "delta_boot_mean": -0.09816612289011434,
+    "delta_ci95": [
+     -0.1861460887332824,
+     -0.0005452060453546975
+    ],
+    "p_boot_delta_lt_0": 0.978,
+    "call": "degrades"
+   },
+   "rand_head_90": {
+    "point_ablation": -0.046285817723585955,
+    "point_base": 0.029051624879591034,
+    "delta_point": -0.07533744260317699,
+    "delta_boot_mean": -0.07160370383664554,
+    "delta_ci95": [
+     -0.1526134290369714,
+     0.008613802457397209
+    ],
+    "p_boot_delta_lt_0": 0.952,
+    "call": "no_clear_change"
+   },
+   "rand_ffn_90": {
+    "point_ablation": -0.026680749918258917,
+    "point_base": 0.029051624879591034,
+    "delta_point": -0.055732374797849954,
+    "delta_boot_mean": -0.053560761403313464,
+    "delta_ci95": [
+     -0.09917812034019648,
+     -0.005068868498721868
+    ],
+    "p_boot_delta_lt_0": 0.984,
+    "call": "degrades"
+   }
+  },
+  "gf": {
+   "rand_head_50": {
+    "point_ablation": -0.007394245632858731,
+    "point_base": 0.07156195431564358,
+    "delta_point": -0.07895619994850231,
+    "delta_boot_mean": -0.07691764295260245,
+    "delta_ci95": [
+     -0.13547443153127356,
+     -0.029842228610604916
+    ],
+    "p_boot_delta_lt_0": 0.998,
+    "call": "degrades"
+   },
+   "rand_head_70": {
+    "point_ablation": 0.0480833660942316,
+    "point_base": 0.07156195431564358,
+    "delta_point": -0.02347858822141198,
+    "delta_boot_mean": -0.024408894470773854,
+    "delta_ci95": [
+     -0.08532467323936012,
+     0.029972232387789604
+    ],
+    "p_boot_delta_lt_0": 0.792,
+    "call": "no_clear_change"
+   },
+   "rand_head_90": {
+    "point_ablation": -0.026517555823132487,
+    "point_base": 0.07156195431564358,
+    "delta_point": -0.09807951013877607,
+    "delta_boot_mean": -0.09491411414179317,
+    "delta_ci95": [
+     -0.1654894530936376,
+     -0.03360066411359952
+    ],
+    "p_boot_delta_lt_0": 1.0,
+    "call": "degrades"
+   },
+   "rand_ffn_90": {
+    "point_ablation": 0.027196011934743997,
+    "point_base": 0.07156195431564358,
+    "delta_point": -0.04436594238089958,
+    "delta_boot_mean": -0.04519679275828432,
+    "delta_ci95": [
+     -0.1151836433490394,
+     0.01961345594365996
+    ],
+    "p_boot_delta_lt_0": 0.92,
+    "call": "no_clear_change"
+   }
+  }
+ },
+ "verdict": {
+  "de_alignment_mean": {
+   "scf": {
+    "base": 0.029051624879591034,
+    "rand_head_50": -0.016880819950812944,
+    "rand_head_70": -0.07370613419573759,
+    "rand_head_90": -0.046285817723585955,
+    "rand_ffn_90": -0.026680749918258917,
+    "mean_over_conditions": -0.026900379381760875
+   },
+   "gf": {
+    "base": 0.07156195431564358,
+    "rand_head_50": -0.007394245632858731,
+    "rand_head_70": 0.0480833660942316,
+    "rand_head_90": -0.026517555823132487,
+    "rand_ffn_90": 0.027196011934743997,
+    "mean_over_conditions": 0.02258590617772559
+   }
+  },
+  "per_condition_deltas": {
+   "scf": {
+    "rand_head_50": {
+     "delta": -0.04593244483040398,
+     "ci95": [
+      -0.13100690222914924,
+      0.038987865531211675
+     ],
+     "p_lt_0": 0.87,
+     "call": "no_clear_change"
+    },
+    "rand_head_70": {
+     "delta": -0.10275775907532862,
+     "ci95": [
+      -0.1861460887332824,
+      -0.0005452060453546975
+     ],
+     "p_lt_0": 0.978,
+     "call": "degrades"
+    },
+    "rand_head_90": {
+     "delta": -0.07533744260317699,
+     "ci95": [
+      -0.1526134290369714,
+      0.008613802457397209
+     ],
+     "p_lt_0": 0.952,
+     "call": "no_clear_change"
+    },
+    "rand_ffn_90": {
+     "delta": -0.055732374797849954,
+     "ci95": [
+      -0.09917812034019648,
+      -0.005068868498721868
+     ],
+     "p_lt_0": 0.984,
+     "call": "degrades"
+    }
+   },
+   "gf": {
+    "rand_head_50": {
+     "delta": -0.07895619994850231,
+     "ci95": [
+      -0.13547443153127356,
+      -0.029842228610604916
+     ],
+     "p_lt_0": 0.998,
+     "call": "degrades"
+    },
+    "rand_head_70": {
+     "delta": -0.02347858822141198,
+     "ci95": [
+      -0.08532467323936012,
+      0.029972232387789604
+     ],
+     "p_lt_0": 0.792,
+     "call": "no_clear_change"
+    },
+    "rand_head_90": {
+     "delta": -0.09807951013877607,
+     "ci95": [
+      -0.1654894530936376,
+      -0.03360066411359952
+     ],
+     "p_lt_0": 1.0,
+     "call": "degrades"
+    },
+    "rand_ffn_90": {
+     "delta": -0.04436594238089958,
+     "ci95": [
+      -0.1151836433490394,
+      0.01961345594365996
+     ],
+     "p_lt_0": 0.92,
+     "call": "no_clear_change"
+    }
+   }
+  },
+  "notes": {},
+  "scf_head90": {
+   "base": 0.029051624879591034,
+   "rand_head_90": -0.046285817723585955,
+   "delta": -0.07533744260317699,
+   "delta_ci95": [
+    -0.1526134290369714,
+    0.008613802457397209
+   ],
+   "p_lt_0": 0.952,
+   "ablation_degrades": false,
+   "call": "no_clear_change"
+  },
+  "gf_head90": {
+   "base": 0.07156195431564358,
+   "rand_head_90": -0.026517555823132487,
+   "delta": -0.09807951013877607,
+   "delta_ci95": [
+    -0.1654894530936376,
+    -0.03360066411359952
+   ],
+   "p_lt_0": 1.0,
+   "ablation_degrades": true,
+   "call": "degrades"
+  },
+  "degrades_rule": "degrades iff point delta (ablation - base) < 0 and paired class-bootstrap 95% CI upper bound < 0 (500 draws, seed 0, same resample across conditions). No multiple-comparison correction; exploratory."
+ },
+ "method": {
+  "step1_de_signature": "delta_p(g) = mean over the 30 perturbed cells of class p minus mean over the 500 control cells (types!='pert') in norman_norm.npz (log-normalized expression, CSR), rows restricted to stepB idx (3650 = 105x30 pert + 500 ctrl). All 33694 genes. No per-gene variance weighting.",
+  "step2_embedding_centroids": "per condition: 105 centroids = mean of 30 perturbed-cell embeddings (rows in the same stepB order); 105x105 cosine similarity matrix of centroids. scF: base = stepB C, ablations = compress_*.npy; GF: base = gf_base_emb.npy, ablations = gf_*.npy.",
+  "step3_de_similarity": "105x105 DE-signature similarity; primary = Pearson correlation across the 33694 genes between delta vectors (= cosine on mean-centered DE vectors). Variants: raw cosine; top-200 |delta| masked cosine (per perturbation); Spearman across genes.",
+  "step4_alignment": "Spearman rank correlation between the 5460 upper-triangle entries of the DE-similarity matrix and the embedding-centroid similarity matrix (no diagonal). Also neighbour metrics: per p, top-5 DE neighbours vs top-5 embedding-centroid neighbours -> mean overlap fraction (top5_overlap), rate that the DE top-1 neighbour is in the embedding top-5 (top1_in_top5 = hit@1 as specified), exact top-1 match rate.",
+  "step5_ci": "bootstrap: 105 perturbation classes resampled with replacement, 500 draws, seed 0; same resamples reused across conditions (paired delta CI). 95% CI = 2.5/97.5 percentiles. Spearman recomputed on the resampled pair entries using average ranks for ties.",
+  "step6_sensitivity": "embedding variants (raw centroid cosine [primary]; cell-level L2 then centroid; study published prep = StandardScaler -> PCA-256 (rs=0, fit on all 3650 rows) -> L2 -> centroid cosine) and DE variants cross-tabulated (point estimates).",
+  "not_done": "no new model forward passes; no new training; cell-type axis out of scope."
+ },
+ "sensitivity_summary": {
+  "de_variant_alignment_scf": {
+   "base": {
+    "pearson_across_genes": 0.029051624879591034,
+    "raw_cosine": 0.026683580146398427,
+    "top200_masked_cosine": 0.13811681394639289,
+    "spearman_across_genes": -0.024856062984665212
+   },
+   "rand_head_50": {
+    "pearson_across_genes": -0.016880819950812944,
+    "raw_cosine": -0.01889177371591448,
+    "top200_masked_cosine": 0.11098970269558872,
+    "spearman_across_genes": -0.09258093030269088
+   },
+   "rand_head_70": {
+    "pearson_across_genes": -0.07370613419573759,
+    "raw_cosine": -0.07632774982414296,
+    "top200_masked_cosine": 0.05536766285623802,
+    "spearman_across_genes": -0.14290569907385361
+   },
+   "rand_head_90": {
+    "pearson_across_genes": -0.046285817723585955,
+    "raw_cosine": -0.04723523658922595,
+    "top200_masked_cosine": 0.0291215738316714,
+    "spearman_across_genes": -0.08915301732717532
+   },
+   "rand_ffn_90": {
+    "pearson_across_genes": -0.026680749918258917,
+    "raw_cosine": -0.02925907241895794,
+    "top200_masked_cosine": 0.08460893535926244,
+    "spearman_across_genes": -0.08749688017387143
+   }
+  },
+  "de_variant_alignment_gf": {
+   "base": {
+    "pearson_across_genes": 0.07156195431564358,
+    "raw_cosine": 0.07026514953251792,
+    "top200_masked_cosine": 0.15658351386233008,
+    "spearman_across_genes": 0.023469614724696344
+   },
+   "rand_head_50": {
+    "pearson_across_genes": -0.007394245632858731,
+    "raw_cosine": -0.008152523762001804,
+    "top200_masked_cosine": 0.049088054914169774,
+    "spearman_across_genes": -0.03656108608473626
+   },
+   "rand_head_70": {
+    "pearson_across_genes": 0.0480833660942316,
+    "raw_cosine": 0.046593856097626764,
+    "top200_masked_cosine": 0.09518238857298462,
+    "spearman_across_genes": 0.01998477781810974
+   },
+   "rand_head_90": {
+    "pearson_across_genes": -0.026517555823132487,
+    "raw_cosine": -0.027259736227993853,
+    "top200_masked_cosine": 0.021846435095191057,
+    "spearman_across_genes": -0.05088901607254749
+   },
+   "rand_ffn_90": {
+    "pearson_across_genes": 0.027196011934743997,
+    "raw_cosine": 0.026774652965861293,
+    "top200_masked_cosine": 0.06253016418944117,
+    "spearman_across_genes": -0.001207882686390431
+   }
+  },
+  "embed_variant_alignment_scf": {
+   "base": {
+    "raw_centroid_cosine": 0.029051624879591034,
+    "cell_l2_then_centroid": 0.029738681228083055,
+    "published_prep_pca256": 0.37574612780455313
+   },
+   "rand_head_50": {
+    "raw_centroid_cosine": -0.016880819950812944,
+    "cell_l2_then_centroid": -0.017515630538507975,
+    "published_prep_pca256": 0.29674408708068056
+   },
+   "rand_head_70": {
+    "raw_centroid_cosine": -0.07370613419573759,
+    "cell_l2_then_centroid": -0.07443488742031634,
+    "published_prep_pca256": 0.28817939894195815
+   },
+   "rand_head_90": {
+    "raw_centroid_cosine": -0.046285817723585955,
+    "cell_l2_then_centroid": -0.0462086623427315,
+    "published_prep_pca256": 0.2217191167773322
+   },
+   "rand_ffn_90": {
+    "raw_centroid_cosine": -0.026680749918258917,
+    "cell_l2_then_centroid": -0.029280936465827825,
+    "published_prep_pca256": 0.3334165361182161
+   }
+  },
+  "embed_variant_alignment_gf": {
+   "base": {
+    "raw_centroid_cosine": 0.07156195431564358,
+    "cell_l2_then_centroid": 0.07638201596530367,
+    "published_prep_pca256": 0.37242621807470544
+   },
+   "rand_head_50": {
+    "raw_centroid_cosine": -0.007394245632858731,
+    "cell_l2_then_centroid": -0.006073279887314485,
+    "published_prep_pca256": 0.2588223280121625
+   },
+   "rand_head_70": {
+    "raw_centroid_cosine": 0.0480833660942316,
+    "cell_l2_then_centroid": 0.04818776118606765,
+    "published_prep_pca256": 0.3323021215871177
+   },
+   "rand_head_90": {
+    "raw_centroid_cosine": -0.026517555823132487,
+    "cell_l2_then_centroid": -0.02626599152207188,
+    "published_prep_pca256": 0.22312261880217962
+   },
+   "rand_ffn_90": {
+    "raw_centroid_cosine": 0.027196011934743997,
+    "cell_l2_then_centroid": 0.02655069890786432,
+    "published_prep_pca256": 0.2533145422305645
+   }
+  }
+ },
+ "not_assessed": [
+  "cell-type axis (out of scope by task; perturb axis only)",
+  "per-gene statistical significance / FDR of DE (no p-values; mean-difference signatures only)",
+  "generalization to held-out perturbations / unseen perturbations (no model training or prediction; descriptive readout of existing embeddings)",
+  "external DEG validation (e.g., L1000 / independent Perturb-seq signature concordance)",
+  "basis of the embedding differences under ablation (no mechanistic claim about attention/FFN)",
+  "robustness across ablation random seeds (embeddings from one seed, rs=123 in compress_sweep)",
+  "alternative control handling (e.g., gemgroup-centered, batch-corrected DE)"
+ ],
+ "risks": [
+  "DE definition sensitivity: mean difference on log-normalized data with 30 pert cells vs 500 shared controls; no variance weighting, no FDR; the 500 controls are shared across all 105 signatures so DE-signature similarity has correlated noise; all 33,694 genes included (many unexpressed -> correlations diluted). top200 variant reported as sensitivity; direction of base-vs-ablation effect must be checked across variants.",
+  "top-200 masked cosine keeps only each perturbation's own top-200 |delta| genes -> sparse overlap -> similarity mostly reflects shared top genes; treat as sensitivity only, not primary.",
+  "embedding centroid cosine anisotropy: raw embeddings have large mean-norm structure; centroid cosine can be dominated by common direction. Sensitivity: cell-L2 and the study's prep (StandardScaler->PCA-256->L2) centroid cosine reported at point level.",
+  "CI interpretation: bootstrap resamples 105 perturbations, but the 5460 pair entries are dependent; the class-level bootstrap treats perturbations as independent units and is the natural unit, but pair-level dependence is not modelled -> CI is heuristic, not a formal test. No multiple-comparison correction across conditions (exploratory).",
+  "n=105 perturbations from one Perturb-seq dataset (Norman); single cell line (K562) -> external validity limited.",
+  "scF ablations use compress_* embeddings computed in a separate sweep (same seed 123), while GF ablations come from geneformer_sweep.py; both assumed aligned to stepB row order (verified shapes 3650 and label block structure only)."
+ ],
+ "budget": {
+  "wall_sec": 58.2,
+  "n_boot": 500,
+  "boot_seed": 0,
+  "cpu_only": true,
+  "gpu": "not used"
+ },
+ "finished_utc": "2026-12-27T11:53:07Z",
+ "files": {
+  "script": {
+   "path": "/home/ubuntu/bior/work/up4_deg_readout.py",
+   "md5": "05d9ee042589d44bb1e307a76213256a"
+  },
+  "de_delta": {
+   "path": "/home/ubuntu/bior/work/up4_deg_delta.npz",
+   "md5": "377bc3353c98aaf2d24c0895bb1c1ae3"
+  },
+  "gate_json": {
+   "path": "/home/ubuntu/BioRSC/gates/up4_deg_readout.json"
+  }
+ }
+}

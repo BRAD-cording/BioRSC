@@ -1,0 +1,1321 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{Weight-ablation sensitivity in two single-cell foundation
+models is probe-conditional: a validation practice and a
+diagnostic}\label{weight-ablation-sensitivity-in-two-single-cell-foundation-models-is-probe-conditional-a-validation-practice-and-a-diagnostic}
+
+\textbf{Manuscript assembly v3.3} (2026-12-27). Experimental-upgrade
+batch applied: five post-hoc upgrade analyses (probe robustness
+grid/seed/probe-family; macro-F1/balanced-accuracy; GSE161824
+strong-probe replication; perturbation-effect DEG readout; official
+Geneformer pipeline anchor), plus a same-pipeline correction of the §4.1
+strong-probe table (base 0.1794 → 0.1832; gates up1--up5 include
+up1b\_strong\_table.json). Prior version v3.2 (2026-12-27): Panel-R3
+nine-item cross-validation batch applied (three-seat panel RT/NV/BR +
+coordinator mechanical layer; reports in review\_panel\_r3/): conclusion
+and discussion demoted to protocol-conditional wording (RT
+F1/F3/F8/F11), post-hoc framing stated up front (RT F2), novelty hedge
+at claim site (RT F5), per-claim seed bookkeeping (RT F14/NV D3),
+per-seed effect disclosure (RT F7), citation identifiers completed (RT
+F13), figure citations inserted (item 5), control-exclusion clarified
+(BR HIGH-1), probe-coupling limitation added (BR HIGH-2/NV D1), ref 4
+subtitle completed, VCBench added (ref 26). Evidence base unchanged (no
+new experiments). Prior version v3.1 (2026-12-26): Panel-R2 revision
+batch applied (five-seat independent panel, 2026-12-26; decision
+package: review\_panel\_r2/EDITORIAL\_DECISION.md): claim scoping in
+title/abstract/headings/conclusion (R1); ``framework'' restated as a
+recommended validation practice (R2); honest-pending-publication
+availability with archive kit prepared (R3); Methods reconstructability
+--- preprocessing deviations specified, strong-probe and bootstrap specs
+added (R4); Wu et al.~2025 and Nasef Gaballa et al.~2026 cited, gap
+claim scoped (R5); numeric-consistency fixes --- H1 scope corrected,
+one-third denominators stated, rho per-pair values, section-4.2 range
+disambiguation (R6); deviations-log reframed as transparency practice
+(R7). Evidence base unchanged (no new experiments). Prior version v3.0
+(2026-12-26): repositioning integrated per the approved restructuring
+blueprint (2026-12-25): probe-conditionality elevated to the headline
+methodological contribution; the diagnostic evidence base is unchanged
+(no new experiments). Review-fix batch applied 2026-12-26: contribution
+wording aligned with the completed seed re-verification; Jiang (2026)
+and Heredia-Aguado et al.~(2026) cited and positioned; the
+compression-toolchain sentence re-weighted to verifiable anchors;
+GSE161824 class bookkeeping aligned with the exp4 subset manifest.
+Sources: protocol draft v6.2 + Step 8/9 logs
+(docs/BioRSC\_新题\_预注册\_draft.md), results and fix\_* JSONs
+(gates/). Language discipline: no priority claims; claims scoped to the
+two model-task pairs examined; the contribution is stated as a
+validation practice, not a new algorithm. All references verified or
+status-noted. Supersedes v2.0 (2026-12-23 five-seat pre-submission
+review; 4 CRITICAL + 7 RED closed with fix\_* artifact evidence - see
+BioRSC\_投稿评审包\_20261226.md).
+
+\subsection{1. Abstract}\label{abstract}
+
+Single-cell foundation models (scFMs) are increasingly used as default
+encoders, and structured weight removal (ablation, pruning) is used to
+probe which biological information they carry. \textbf{Such conclusions
+are typically read out with a single probe --- yet we demonstrate, on a
+pre-registered two-model diagnostic, that ablation-based claims can be
+probe-conditional: the same weight removal can appear beneficial under a
+weak centroid probe and costly under a strong probe, and an apparent
+gain can be an artifact of the probe rather than a property of the
+representation.} We formalize this as a \textbf{Probe-Conditional
+Ablation Validation} practice with five components (V1--V5, Section 3.7:
+dual-probe read-out; weak-probe gain adjudication; seed-robust
+replication; an external expression-space reference; probe-scoped
+claims), and demonstrate it on two public scFMs --- scFoundation
+(119.25M) and Geneformer V2-104M --- across two task axes (105-way
+perturbation identity; 7-way cell type) and three datasets --- the
+third, a KRAS point-mutation set, serving as a protocol-portability
+boundary rather than a testable contrast (Section 4.5). \textbf{Within
+the pairs examined}, a 50--70\% attention-head-removal ``accuracy gain''
+(+0.018, 7/7 seeds, weak probe) is adjudicated a weak-probe-specific
+artifact by a logistic strong probe (no gain; monotonic mild cost), and
+the finding that raw expression exceeds both foundation models (0.1663
+vs 0.0889 / 0.0667) reverses under the strong probe, though the
+bootstrap intervals overlap and the reversal is not statistically
+separated (Section 4.4). Sensitivity profiles diverge between the two
+models (scFoundation diffuse; Geneformer head-sensitive at 90\% removal,
+mean −0.024 perturbation (ten selection seeds) and −0.149 cell-type
+(four selection seeds, sign-consistent)) but were not shown to transfer.
+We argue that probe choice is part of the measurement:
+\textbf{sensitivity claims that omit a probe-robust read-out risk
+attributing probe artifacts to biology}, and we provide the validation
+practice and evidence for probe-robust read-out of ablation-based
+claims. \emph{{[}Scope: n = 2 models; claims scoped to the pairs
+examined; no priority claimed.{]}}
+
+\subsection{2. Introduction}\label{introduction}
+
+Single-cell foundation models --- scFoundation, Geneformer, scGPT, and
+UCE --- are pretrained on millions of cells and are increasingly used as
+default encoders for perturbation screening, cell-type annotation, and
+downstream diagnostic pipelines. Adoption carries a deployment cost:
+tens to hundreds of millions of parameters per model, with inference
+budgets that grow with every atlas-scale dataset. A matching toolchain
+is emerging for single-cell models --- low-rank decomposition (scHLC,
+index-verified), alongside distillation- and token-level efforts at
+preprint or submission status (scPACK, MicroSC, scREBOUND; status noted
+per reference entry), and quantization approaches --- but task-level
+evidence about which biological information survives structured unit
+removal, at the level of attention heads and FFN channels under
+perturbation and cell-type read-outs, remains missing, and the
+evaluations behind most of that toolchain rest on
+cell-type-classification and integration metrics. What remains missing,
+in the weight-ablation setting specifically, is task-level evidence
+about which biological information survives structured weight removal
+--- and whether that survival is a property of the model, of the task,
+or of the probe used to read it out. Adjacent benchmark studies have
+established that scFM embeddings do not consistently beat simple,
+well-normalized linear baselines (Kedzierska et al.~2025, ref 10; Wu et
+al.~2025, ref 24; Souza \& Mehta 2026, ref 7; zero-shot follow-ons
+incl.~Nasef Gaballa et al.~2026, ref 25; a seven-dimension capability
+benchmark extends this across task families, Weidener et al.~2026, ref
+26), but the probe-conditional validity of ablation read-outs ---
+whether a removal effect belongs to the representation or to the probe
+--- remains unaddressed by them. Without such evidence, pruning budgets
+for single-cell encoders are set by analogy with vision and language
+transformers rather than by measurement on the tasks those encoders
+serve.
+
+Recent work has begun to probe the structural redundancy of scFM
+representations, and we position this study against it directly.
+Kendiukhov et al.~(2026, BMC Genomics; doi:10.1186/s12864-026-12965-8;
+arXiv:2602.17532) performed causal head ablation on scGPT and Geneformer
+V2-316M in perturbation-target prediction, ranking heads by importance
+and reporting distributed redundancy with no degradation ---
+establishing that head-level ablation on perturbation tasks is prior art
+that this paper builds on rather than anticipates. Complementary
+feature-level evidence comes from sparse-autoencoder studies: massive
+redundancy in Geneformer representations (Kendiukhov 2026,
+arXiv:2603.11940), cross-model causal circuit tracing (Kendiukhov 2026,
+Bioinformatics btag379, doi:10.1093/bioinformatics/btag379;
+arXiv:2603.01752), and SAE-based causal ablation (Kendiukhov 2026,
+Scientific Reports, doi:10.1038/s41598-026-82660-x); separately, Huang
+2026 (arXiv:2610.00373) critiques attention-head ablation methodology
+itself --- projection-level confounds, floor effects, and the need for
+matched controls --- and our protocol responds to each critique
+(whole-head zeroing across in\_proj/out\_proj pairs, dual probes against
+floor effects, permutation-label and seed-matched controls). Two further
+2026 studies bear directly on how ablation conclusions should be read
+out: Jiang (arXiv:2606.00926) shows that a probe refitted on ablated
+activations recovers its original accuracy, so neither a large nor a
+near-zero task drop establishes necessity without probe-robust
+validation; and Heredia-Aguado et al.~(arXiv:2612.38964;
+arXiv:2612.38976) quantify how training-run variability can misrank
+conclusions drawn from single runs. Our dual-probe, seed-robust
+validation practice (Section 3.7) responds to both, and Section 4.1
+documents a weight-ablation case in which a single-weak-probe read-out
+would have produced an artifactual conclusion. What remains uncovered by
+this literature is specific: scFoundation has not been tested under
+structural removal in these studies; only attention heads --- not FFN
+channels --- have been ablated; random versus magnitude-based unit
+selection has not been contrasted; retention has not been quantified as
+curves at 50/70/90\% removal; the cell-type task axis has not been
+compared against the perturbation axis; results have not been reported
+under two probe families; and no study anchors ablation effects to a
+no-foundation-model baseline. Each of these gaps is a design axis of the
+present diagnostic. Stated compactly: where prior head-level causal
+ablation on scGPT and Geneformer-V2-316M reported distributed redundancy
+with no degradation (Kendiukhov 2026), we show that structured-removal
+sensitivity is model-, task-, and probe-specific --- quantified as
+retention curves on scFoundation (a model that work did not test), on
+FFN channels as well as heads, under random versus magnitude selectors,
+across a second task axis, under dual probes, and anchored to a no-FM
+expression baseline whose dual-probe adjudication downgrades apparent
+ablation benefits to probe-specific artifacts.
+
+Two insights follow from these gaps. Ablation sensitivity cannot be
+assumed to transfer: it must be measured per (model × task) pair, with
+explicit selection seeds and retention curves, rather than inferred from
+a single architecture or a single task. And the reference frame and the
+read-out probe are part of the measurement itself. Foundation-model
+representations may already be lossy relative to raw expression, so
+ablation effects read only against an FM baseline can mislead; and probe
+choice can flip the sign of a result --- a weak centroid probe can make
+weight removal appear beneficial when a strong probe shows only cost, as
+we document below. Sensitivity claims that omit either safeguard risk
+misattribution --- of probe artifacts to biology, or of reference-frame
+artifacts to models --- which is why our protocol pairs every ablation
+condition with dual probes, seed replication, and an expression-space
+reference.
+
+Within these constraints, this study makes three contributions, each
+worded to the strength of its evidence:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \textbf{(Methodological --- headline)} A \textbf{Probe-Conditional
+  Ablation Validation} practice --- dual-probe read-out, weak-probe gain
+  adjudication, seed-robust replication, an external expression-space
+  reference, and probe-scoped claims (V1--V5, Section 3.7) ---
+  recommended and demonstrated on the pairs examined; it is a validation
+  practice, not a new learning algorithm. We show on real data that a
+  single-weak-probe read-out would have reported an artifactual
+  ``gain.''
+\item
+  \textbf{(Demonstration)} A pre-registered diagnostic applying the
+  practice to two scFMs across two task axes and three datasets,
+  documenting probe-conditionality end-to-end (a three-act adjudication:
+  noise → replication → weak-probe artifact) and divergent,
+  model-specific sensitivity profiles --- scFoundation diffuse under
+  both probes; Geneformer head-sensitive at 90\% removal on both axes
+  (sign-consistent on cell type across four selection seeds: mean
+  −0.149, per-seed −0.038 to −0.258); removal budgets not shown to
+  transfer between the two models examined.
+\item
+  \textbf{(Negative-result chain, scoped)} Under the matched weak probe,
+  foundation-model representations are lossy relative to raw expression
+  on perturbation identity --- a probe-conditional comparison that
+  itself reverses under the strong probe; the originally proposed
+  ``biologically-constrained pruning'' thesis is not supported within
+  the examined frozen-weight, zeroing-only conditions --- structured
+  removal exposed no protectable structural resource to constrain, and
+  repair dynamics were not testable by design (Section 5).
+\end{enumerate}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio]{figures/fig1_protocol.png}}
+\caption{Fig 1: protocol pipeline and sensitivity matrix}
+\end{figure}
+
+\subsection{3. Methods}\label{methods}
+
+\subsubsection{3.1 Foundation models}\label{foundation-models}
+
+We examined two publicly available single-cell foundation models
+(scFMs): \textbf{scFoundation} (119.25M parameters), which we used to
+obtain 3,072-dimensional cell embeddings, and \textbf{Geneformer
+V2-104M}, from which we extracted mean-pooled
+\texttt{last\_hidden\_state} embeddings. Both checkpoints were loaded
+from their public Hugging Face repositories. For both models, the
+forward pass used in our pipeline deviates from the model's official
+preprocessing conventions, and no results are claimed relative to the
+official pipelines. Specifically: scFoundation embeddings were extracted
+from log1p(10\^{}4)-normalized counts through the backbone repository's
+MMF loader (token/position-embedding path) rather than the model card's
+inference convention; Geneformer inputs were mapped from gene symbols to
+the V2-104M token dictionary with gene-median references, without the
+official rank-gene transformation or cellxgene H5AD packaging
+(unavailable in our environment; Section 5). These deviations are
+revisited in Limitations and Discussion.
+
+Our motivation for studying structured weight removal is practical ---
+pruning and compression budgets for scFM deployment currently lack
+task-level evidence --- but throughout we describe the intervention as
+\emph{weight-ablation sensitivity} rather than compression: zeroing
+weights in place is not physical removal, no retraining or repair
+follows the surgery, and we measured no latency or memory effects.
+
+\subsubsection{3.2 Datasets and task
+structure}\label{datasets-and-task-structure}
+
+Three public GEO datasets defined the tasks:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Norman et al.~2019 (GSE133344), perturbation identity task.}
+  K562 cells, CRISPRa (gain-of-function) Perturb-seq. 3,650 cells: 105
+  single-gene perturbations × 30 cells plus 500 non-targeting control
+  cells (sampling random state 7). Classification over 105 perturbation
+  classes; chance level 1/105 \(\approx\) 0.0095. The 500 non-targeting control
+  cells are excluded from the classification evaluation: the probe runs
+  on the 3,150 perturbation cells only, in a balanced design of 30 cells
+  per class, so the constant-predictor rate equals the stated chance
+  level. \textbf{Gene alignment:} scFoundation's 19,264-gene index
+  intersects the 33,694 Norman gene symbols at 18,114 genes; both models
+  map 101 of the 105 perturbation targets into their vocabulary. The
+  four targets unmapped in the Geneformer V2-104M dictionary (C19orf26,
+  C3orf72, ELMSAN1, KIAA1804) are invisible in its token space; we
+  retain all 105 classes in the denominator for comparability with the
+  pre-registered chance level, and note that one of them, C3orf72, is
+  also among scFoundation's five zero-accuracy classes (Section 4.4), so
+  that class's floor may be partly structural (vocabulary coverage)
+  rather than biological (see Limitations).
+\item
+  \textbf{GSE131907, cell-type task.} Metastatic lung adenocarcinoma
+  (LUAD) tumor microenvironment (Kim et al.~2020). 1,750 cells: 7 cell
+  types × 250 cells (cell-type taxonomy as annotated in the source).
+  Cross-validation was performed with StratifiedGroupKFold grouped by
+  sample to prevent cell-level leakage between folds; chance level 1/7 \(\approx\)
+  0.143.
+\item
+  \textbf{GSE161824 (A549 KRAS Perturb-seq), second perturbation
+  dataset.} The subset carries 99 labels --- 97 single KRAS variant
+  substitutions (including synonymous labels), a multi-perturbation
+  ``multiple'' class, and a wild-type (WT) control --- sampled at 30
+  cells per label (2,970 cells; 2,940 perturbation cells plus 30 control
+  cells); chance level \(\approx\) 1/99 \(\approx\) 0.0101 (label composition per the
+  exp4\_subset\_labels.csv manifest). Inputs were processed as raw
+  counts → log1p(CP10K) before embedding. Norman served as the primary
+  perturbation task for both models; GSE131907 supplied the cell-type
+  axis; GSE161824 was used only as a secondary perturbation dataset for
+  protocol portability.
+\end{itemize}
+
+\subsubsection{3.3 Structured weight-ablation
+protocol}\label{structured-weight-ablation-protocol}
+
+For each condition we zeroed, in place and under \texttt{no\_grad}, one
+structural unit class at a time: \textbf{attention heads} (rows of the
+attention \texttt{in\_proj} weights for Q/K/V together with the
+corresponding columns of \texttt{out\_proj}) or \textbf{FFN channels}
+(rows of \texttt{linear1} together with the corresponding columns of
+\texttt{linear2}). Units were selected either at \textbf{random} or by
+\textbf{magnitude} (smallest squared weight norm ‖W‖²), and ablated at
+\textbf{50\%, 70\%, or 90\%} of units within the selected class.
+Selection randomness was governed by explicit selection seeds: a primary
+seed (123), two confirmation seeds (456, 789), and a later extension of
+seven new selection seeds (101--707). Fixed sanity anchors were required
+before any sweep was accepted: the scFoundation arm's baseline at seed
+123 had to reproduce the canonical value 0.0889 exactly, or the run was
+rejected (see Deviations). Ablations were applied to the frozen,
+pre-trained weights; embeddings for every condition were produced with
+the identical forward pass, so condition-to-condition differences are
+attributable to the zeroed structural units alone, and no fine-tuning or
+retraining intervened between conditions. The protocol and the measured
+sensitivity matrix are shown in Fig. 1.
+
+\subsubsection{3.4 Linear probing and
+statistics}\label{linear-probing-and-statistics}
+
+Class separability of a (possibly ablated) embedding matrix was measured
+with a fixed weak linear probe: StandardScaler → PCA to 256 dimensions →
+cosine nearest-centroid classification, with 5-fold stratified
+cross-validation (grouped by sample for GSE131907). We disclose that the
+scaler and PCA are fit on all cells before the fold split (a
+transductive, label-free step), so reported absolute accuracies are
+mildly optimistic; a sensitivity check refitting the scaler+PCA inside
+each fold (sklearn Pipeline) changed the scFoundation perturbation base
+by −0.0019 (0.0889 → 0.0870) and the Geneformer cell-type base by
+−0.0006 (0.9674 → 0.9669), both within the bootstrap confidence
+intervals, so the leakage does not materially affect any comparison or
+conclusion. Uncertainty was summarized by 500 class-level bootstrap
+resamples (classes drawn with replacement, n = number of classes;
+percentile 2.5/97.5 interval; RNG seed 0; implementation in the archived
+sweep scripts), yielding 95\% confidence intervals. The 256-dimensional
+reduction was the primary analysis choice; a post-hoc dimensionality and
+C sensitivity sweep (PCA 64/128/256/512 × C \(\in\) \{0.01, 0.1, 1, 10, 100\};
+10 fold seeds; additional probe families) is reported in Section 4.8.
+Because the centroid probe can be dominated by a few strong-phenotype
+classes, we paired it with a stronger-probe counterpart --- logistic
+regression (C = 1.0, max\_iter = 2000) on the same StandardScaler →
+PCA-256 representation (scaler/PCA fit on all cells, carrying the same
+transductive caveat), with the classifier fit inside each of five
+stratified folds (StratifiedKFold, shuffle, random\_state = 123) and
+accuracy pooled over held-out predictions; the strong-probe
+hyperparameters were fixed, not tuned per condition; a post-hoc sweep
+over C × PCA dimension, 10 fold seeds and three additional probe
+families (Section 4.8) qualifies the adjudication: it holds at 70--90\%
+removal across the tested logistic grid and the MLP/Ridge probes but not
+for kNN-15 at 50--70\%, so the artifact adjudication is
+probe-family-conditional --- plus a strong-20 subset accuracy and
+per-class accuracy distributions. Two controls were run: permutation of
+labels yielded accuracy at chance (0.0079, previously verified), and
+batch-driven explanations were excluded by gemgroup centering, which
+left results unchanged. Signal retention is reported as (accuracy −
+chance) / (base − chance).
+
+\subsubsection{3.5 No-foundation-model
+baseline}\label{no-foundation-model-baseline}
+
+To interpret ablation effects against an external reference, we computed
+a no-FM baseline: centroid classification on raw normalized expression
+reduced by SVD to 256 dimensions, using the same probe pipeline.
+
+\subsubsection{3.6 Pre-registration and
+deviations}\label{pre-registration-and-deviations}
+
+This study was executed against a written, falsifiable pre-registration
+drafted before result read-out (protocol draft dated 2026-12-21),
+including a priori thresholds (e.g., H1: perturbation separability drop
+\textless{} 0.02 with bootstrap lower bound \(\geq\) base − 0.02 under \(\leq\)50\%
+random removal, while cell-type separability drops \textgreater{} 0.05
+with a CI excluding zero), decision rules for downgrading or abandoning
+hypotheses, and an honest deviations log. We disclose that the protocol
+underwent documented \textbf{post-hoc revisions from v1 to v6.2}, and we
+record the substantive ones here rather than presenting the study as a
+pristine prospective registration:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Indexing bug in the exp1 scFoundation arm.} The seed-extension
+  run indexed embeddings with \texttt{arange(len(sel))}, which selected
+  the first 3,650 rows of the full 111,668-cell matrix rather than the
+  intended subset rows, misaligning features and labels; all exp1
+  scFoundation numbers were invalidated and excluded from every
+  conclusion. The fix (exp1b, indexing by \texttt{sel} directly) was
+  gated by a sanity anchor requiring exact reproduction of the canonical
+  seed-123 baseline (0.0889), which passed.
+\item
+  \textbf{Reversal of a judgment about the seed-123 anomaly --- and its
+  adjudication.} Four ablation conditions at seed 123 initially scored
+  \emph{above} baseline (+0.022 to +0.030). When two confirmation seeds
+  failed to reproduce the gain, we judged the anomaly to be
+  selection/probe noise. The corrected exp1b run reversed this judgment:
+  all 7/7 new selection seeds showed positive deltas at 50\% and 70\%
+  random head removal (sign test p \(\approx\) 2\(^{-7}\) \(\approx\) 0.008), so we reclassified
+  the effect as a real mean-level mild improvement. The arc completed
+  with a third beat in v6.2: the logistic strong probe, run on the same
+  seed-123 embeddings, adjudicated the effect as a
+  \textbf{weak-probe-specific artifact} --- the strong probe shows no
+  gain, only a monotonic mild cost (Section 4.1). Final framing: the
+  apparent 50--70\% head-removal gain is probe-specific; all three
+  judgments (noise → replication → probe-specific artifact) are reported
+  in order, and only the last is the paper's position.
+\item
+  \textbf{Hypothesis downgrades.} The pre-registered H2 direction
+  (perturbation information more ablation-robust than cell-type
+  information) was not supported and the universal claim ``single-cell
+  foundation models are broadly diffuse'' was withdrawn after the second
+  backbone was tested. A planned novelty-priority phrasing (``first
+  structural-removal scan'') was also withdrawn following prior work
+  (Kendiukhov et al.~2026, BMC Genomics). Finally, the primary framing
+  was changed from ``compression'' to ``weight-ablation sensitivity''
+  after adversarial review.
+\item
+  \textbf{Post-review repositioning (v3.0, 2026-12-26).} After the
+  2026-12-23 review closed all CRITICAL and RED items, the manuscript
+  was repositioned to foreground probe-conditionality as the headline
+  methodological contribution, per an approved restructuring blueprint
+  (2026-12-25). No new experiments were run and the evidence base is
+  unchanged; logged here, and as Step 9 in the pre-registration, per
+  honest post-hoc labeling practice.
+\end{enumerate}
+
+\subsubsection{3.7 Probe-Conditional Ablation Validation
+(practice)}\label{probe-conditional-ablation-validation-practice}
+
+Weight-ablation sensitivity is not a property of a model alone: it is
+read out through a probe, and we show (Sections 4.1, 4.4) that the
+read-out probe can change the sign of a conclusion. We therefore treat
+probe choice as part of the measurement and formalize a five-component
+validation practice. We recommend that any weight-ablation sensitivity
+claim satisfy:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{(V1) Dual-probe read-out.} Every ablation condition is read
+  with both a weak probe (cosine nearest-centroid on PCA/SVD-256
+  representations) and a strong probe (logistic regression on the same
+  representations), reported side by side.
+\item
+  \textbf{(V2) Weak-probe gain adjudication.} An apparent accuracy
+  \emph{gain} under removal is interpreted only if it survives the
+  strong probe; a weak-probe gain not confirmed by the strong probe is
+  adjudicated a probe-specific artifact and is not reported as a benefit
+  of removal.
+\item
+  \textbf{(V3) Seed-robust replication.} Selection randomness is
+  controlled by explicit seeds (\(\geq\)3, preferably more); claims rest on
+  mean-level, seed-reproducible deltas, never on single-seed values;
+  per-seed sign variability is reported.
+\item
+  \textbf{(V4) External expression-space reference.} Ablation effects
+  are interpreted against a no-foundation-model baseline (raw normalized
+  expression, same probe pipeline), because foundation-model
+  representations may already be lossy relative to the input;
+  reference-frame conclusions are stated probe-conditionally.
+\item
+  \textbf{(V5) Probe-scoped claims.} Every sensitivity statement is
+  scoped to the probe under which it holds (``under the weak/strong
+  probe, \ldots{}''); probe-agnostic sensitivity claims are not made.
+\end{itemize}
+
+Sections 4.1 and 4.4 document two cases in which a single-weak-probe
+read-out would have produced an artifactual conclusion (a head-removal
+``gain''; a raw-expression advantage), and Section 4.6 summarizes seed
+robustness. It is a validation practice, not a new learning algorithm,
+demonstrated on the two-model, two-task benchmark below.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{4. Results}\label{results}
+
+\subsubsection{4.1 scFoundation: perturbation identity is diffuse under
+both probes; the apparent 50--70\% head-removal gain is a weak-probe
+artifact}\label{scfoundation-perturbation-identity-is-diffuse-under-both-probes-the-apparent-5070-head-removal-gain-is-a-weak-probe-artifact}
+
+Across seven selection seeds, the scFoundation baseline perturbation
+accuracy was 0.0899 (\(\sigma\) = 0.0038; \(\approx\) 9.4× chance, canonical single-seed
+value 0.0889). Random removal of 50\% of attention heads produced a mean
+delta of \textbf{+0.0185} (7/7 seeds positive, range +0.005 to +0.028),
+and 70\% removal \textbf{+0.0188} (7/7 seeds positive, range +0.004 to
++0.034). These gains were not selection noise: pooling all ten selection
+seeds (123/456/789 plus 101--707), head\_50 averaged +0.014 and head\_70
++0.018, each non-negative in 9/10 seeds (Fig. 2A).
+
+The logistic strong probe adjudicated their interpretation, and we
+report both probes side by side (Fig. 2B). Under the strong probe
+(seed-123 base 0.1832) there is \textbf{no gain}: rand\_head\_50 0.1717
+(Δ −0.011), rand\_head\_70 0.1613 (Δ −0.022), rand\_head\_90 0.1565 (Δ
+−0.027), rand\_ffn\_90 0.1514 (Δ −0.032), mag\_ffn\_70 0.1362 (Δ −0.047)
+--- a monotonic mild cost. This adjudication was originally single-seed;
+we extended it to three selection seeds (123/456/789), and the pattern
+holds: every ablation condition scored below base in every seed (mean
+base 0.180, range 0.178--0.181), no condition ever reversed above base,
+and strict 50→70→90\% monotonicity held in two of three seeds (one
+70\%/90\% swap in the third, inside overlapping bootstrap intervals).
+The weak-probe gain at 50--70\% head removal is therefore a
+probe-specific artifact: the removed heads carried
+perturbation-irrelevant, technically or batch-oriented variation that
+inflated the centroid probe's baseline error rate; the strong probe does
+not rely on those dimensions, so removing them leaves only the real
+(mild) cost. The diffuseness claim survives the strong probe and is
+stated more precisely: 50\% head removal loses \textasciitilde5\% of the
+signal range (0.008/0.169) and 90\% removal \textasciitilde14\%
+(0.024/0.169). The ``+0.018 improvement'' itself is not a finding about
+the representation; it is reported as a methodological observation about
+weak probes.
+
+At 90\% random head removal the mean delta was −0.0008 (4/7 seeds
+negative, range −0.032 to +0.018): even extreme head removal imposed no
+measurable cost on 105-way perturbation separability under the weak
+probe. Magnitude-guided FFN removal, in contrast, imposed a small but
+real cost that was consistent across four independent seed sets: −0.017
+at the canonical seed 123 (mag\_ffn\_70), −0.012/−0.016 at seeds
+456/789, and, in the now-complete seven-seed exp1c sweep, values 0.0759,
+0.0771, 0.0797, 0.0775, 0.0724, 0.0756, 0.0765 (mean 0.0764; Δ mean
+−0.0135 vs the pooled base 0.0899; 7/7 seeds negative; against each
+seed's own base --- range 0.0841--0.0965 --- the per-seed deltas span
+−0.019 to −0.008); mag\_ffn\_50 at seed 123 gave −0.014. In short, in
+this model--task pair, perturbation information is structurally diffuse
+--- robust to \(\leq\)70\% random head removal and to \(\leq\)90\% random FFN removal
+(seed-123 rand\_ffn\_90: −0.015) --- but not cost-free under
+magnitude-guided removal. Seed-123 bootstrap lower bounds for the
+heavier conditions were 0.0577 (mag\_ffn\_70) and 0.0604
+(rand\_ffn\_90); the pre-registered H1 criterion (drop \textless{} 0.02
+with bootstrap lower bound \(\geq\) base − 0.02) was registered for the \(\leq\)50\%
+random-removal conditions and is not extended here to the 70/90\%
+magnitude- and FFN-removal conditions, whose bounds are reported
+descriptively.
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio]{figures/fig2_scfoundation.png}}
+\caption{Fig 2: scFoundation dual-axis sensitivity}
+\end{figure}
+
+\subsubsection{4.2 scFoundation: cell-type information is likewise
+diffuse below 70\%, with a real cost at
+90\%}\label{scfoundation-cell-type-information-is-likewise-diffuse-below-70-with-a-real-cost-at-90}
+
+On GSE131907 (sample-grouped CV), scFoundation's cell-type baseline
+accuracy was 0.9691 {[}95\% CI 0.9508, 0.9840{]}. Up to 70\% removal of
+either structural class, changes were negligible (\textbar Δ\textbar{} \(\leq\)
+0.005: rand\_head\_50 0.000, rand\_head\_70 −0.005, rand\_ffn\_50
+−0.001, rand\_ffn\_70 −0.002). At 90\% removal a cost appeared that is
+sign-consistent across selection seeds: rand\_head\_90 dropped by −0.066
+at seed 123 and by −0.049 on average across the two confirmation seeds;
+the stated range −0.049 to −0.066 spans all three seeds (seed 123 at the
+deep end; Fig. 2C); rand\_ffn\_90 dropped by −0.041 (range −0.038 to
+−0.043 across seeds). Because the baseline is near ceiling, normalized
+signal retention at 90\% removal nonetheless remained high (92--95\%),
+but the absolute drop confirms that cell-type information is not
+infinitely redundant. The pre-registered prediction that perturbation
+identity would prove comparatively robust to structural removal (H1/H2)
+did not hold on this axis: normalized retention at 90\% removal was
+higher for cell type (92--95\%) than for the perturbation task
+(\textasciitilde85\% under random head removal), and we report this
+ordering as a falsified hypothesis rather than evidence that
+perturbation identity is specially diffuse.
+
+\subsubsection{4.3 Geneformer: a different, protocol-conditional
+sensitivity profile on both task
+axes}\label{geneformer-a-different-protocol-conditional-sensitivity-profile-on-both-task-axes}
+
+On the same 3,650-cell perturbation data, Geneformer V2-104M's baseline
+accuracy was 0.0667 {[}95\% CI 0.0518, 0.0800{]} (\(\approx\) 7.0× chance) (Fig.
+3A). At 90\% random head removal, accuracy fell below baseline in
+\textbf{all ten seeds} (deltas −0.018 to −0.034 across the seven
+extension seeds, mean −0.024; the three original seeds gave
+−0.027/−0.027/−0.022), a stable loss equal to \(\approx\)42\% of the above-chance
+linearly decodable signal (mean −0.024 on an above-chance base of 0.0572
+under the Section 3.4 retention formula; \(\approx\)36\% of raw baseline
+accuracy). At 50--70\% removal the effect is \textbf{weak-negative and
+within the noise band}: mean deltas of −0.016 (head\_50) and −0.017
+(head\_70), with unstable per-seed signs --- including a single-seed
+sign flip to +0.011 at seed 789 --- so we explicitly do not claim
+sensitivity at 50\% removal. Notably, magnitude-guided head removal
+(targeting the smallest-norm heads) preserved 88\% and 81\% of the
+signal at 50\% and 70\% (mag\_head\_50/70), consistent with
+high-magnitude heads carrying the sensitive signal. A batch control
+(gemgroup centering) left all conditions essentially unchanged (base
+0.0667 → 0.0670), arguing against a gemgroup-captured batch explanation.
+In normalized terms, mean-delta-implied retention fell from \(\approx\)72\% (50\%
+removal) to \(\approx\)58\% (90\% removal) under the Section 3.4 formula, versus
+retention of \(\geq\)85\% at \(\leq\)70\% removal for scFoundation --- between the two
+models examined, the retention curves diverge well before the 90\% mark.
+
+The cell-type axis showed a cross-model contrast that is sign-consistent
+at 90\% removal but seed-dependent at 50\%. With seed re-verification
+now available (four selection seeds: 123/456/789/101), Geneformer's
+cell-type accuracy at 90\% head removal was negative in every seed ---
+mean delta −0.149 (range −0.038 to −0.258; per-seed
+−0.038/−0.115/−0.185/−0.258, median −0.150; artifact
+gates/fix\_exp3b\_seeds.json; Fig. 3B) --- versus scFoundation's −0.049
+to −0.066. The weakest Geneformer seed (−0.038) does not exceed the
+strongest scFoundation delta (−0.066) in magnitude, so the cross-model
+magnitude difference is mean-level, not seed-separated; the cell-type
+result is the sign-consistent half of the cross-model contrast. At 50\%
+head removal, by contrast, the previously reported single-seed delta of
+−0.131 (seed 123) proved not robust: across the four seeds the mean
+delta is −0.072 (range −0.131 to +0.003), and one seed (789) showed
+essentially no cost (+0.003). We therefore report the 50\% cell-type
+effect as seed-variable and trend-level rather than a firm contrast, and
+rest the Geneformer cell-type sensitivity claim on the sign-consistent
+90\% result. Both task axes still point in the same direction within the
+two model--task pairs examined --- Geneformer more ablation-sensitive
+than scFoundation --- but the cell-type contrast is now stated at 90\%
+removal, where it is sign-consistent across four seeds, rather than at
+50\%.
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio]{figures/fig3_geneformer.png}}
+\caption{Fig 3: Geneformer dual-axis sensitivity}
+\end{figure}
+
+\subsubsection{4.4 The no-FM baseline exceeds both foundation models
+under the weak probe; under the logistic strong probe the ordering
+reverses without statistical
+separation}\label{the-no-fm-baseline-exceeds-both-foundation-models-under-the-weak-probe-under-the-logistic-strong-probe-the-ordering-reverses-without-statistical-separation}
+
+Centroid classification on raw normalized expression (SVD-256) reached
+0.1663 on the perturbation task (Fig. 4) --- above scFoundation (0.0889)
+and Geneformer (0.0667) --- so, under this matched weak probe, the
+foundation-model representations retain roughly half of the
+perturbation-discriminable signal present in the input expression space
+(raw expression \(\approx\) 1.9× scFoundation). This reading is strictly
+probe-conditional, and the strong probe reverses it: under the logistic
+probe scFoundation's representation (0.1832 under the Section 3.4
+protocol; 0.1794 under the variant pipeline used for the raw-expression
+comparison) exceeds the raw-expression reference, and a logistic probe
+run directly on raw SVD-256 expression reached only 0.156 (95\% CI
+0.125--0.188; 0.171, CI 0.144--0.196, under the pipeline that produced
+the 0.1794 anchor). Raw expression was therefore not observed to exceed
+the scFoundation representation under the strong probe, although the
+bootstrap intervals overlap and the gap is not statistically separated.
+The weak-probe statement that foundation-model representations are lossy
+relative to raw expression thus holds only under the matched weak probe
+and does not survive the strong probe; probe choice materially moves the
+reference frame, which is itself an evaluation-sensitivity point. A
+per-arm ``strong-20'' subset selected by each representation's own
+top-20 classes is selection-biased --- the three arms' top-20 sets
+overlap in only 10--15 classes --- so we also report a label-side subset
+defined independently of any arm's accuracy: the 20 perturbation classes
+with the highest total target-gene expression. On that unbiased subset
+the weak-probe ordering is preserved (raw expression 0.188; scFoundation
+0.120; Geneformer 0.067), and per-class accuracies correlate across arms
+(Spearman \(\rho\) over the 20 label-side classes: 0.71
+scFoundation--Geneformer, 0.66 Geneformer--no-FM, 0.56
+scFoundation--no-FM; artifact gates/fix\_c2\_shared20.json), so the
+ordering is not merely a selection artifact. Per-class inspection
+confirmed a floor effect: scFoundation's five worst classes (BAK1,
+BCL2L11, C3orf72, CBFA2T3, CBL) had zero per-class accuracy while top
+classes (CEBPA, MAPK1) reached 0.5, so centroid accuracy is driven by
+strong-phenotype classes; we accordingly demote overall centroid
+accuracy to a secondary metric alongside the label-side subset accuracy
+and per-class distributions. One of these five, C3orf72, is also a
+perturbation target unmapped in the Geneformer V2-104M vocabulary
+(Section 3.2), so its zero-accuracy floor may be partly structural
+(vocabulary coverage) rather than biological. The practical consequence
+for interpretation is that ablation sensitivity must be read relative to
+the (already lossy) foundation-model baseline, not relative to
+expression space. This direction converges with independent reports that
+simple models and closed-form operators can match or exceed pre-trained
+scFMs on perturbation-prediction tasks, so the negative-result chain
+established here is corroborating rather than isolated evidence.
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio]{figures/fig4_nofm_baseline.png}}
+\caption{Fig 4: weak-probe no-FM ordering reverses under the strong
+probe}
+\end{figure}
+
+\subsubsection{4.5 Second perturbation dataset: a signal floor, reported
+as a boundary
+condition}\label{second-perturbation-dataset-a-signal-floor-reported-as-a-boundary-condition}
+
+On GSE161824 KRAS Perturb-seq (99-class task; Section 3.2), both models
+sat near chance --- scFoundation base 0.0209 and Geneformer base 0.0236
+against a chance level of \(\approx\) 0.0101, i.e., 2.0--2.3× chance --- and
+ablation effects were buried in noise (scFoundation head\_90 −0.007;
+Geneformer head\_90 −0.005; no seed re-verification was run). A post-hoc
+strong-probe replication (Section 4.8) gave base accuracies of 0.0263
+(scFoundation) and 0.0236 (Geneformer) with every ablated condition's CI
+overlapping base (all deltas within ±0.01) --- the dataset remains
+boundary-only under the logistic probe. We report this experiment as a
+boundary condition on point-mutation Perturb-seq data and as evidence
+that the protocol is portable to a second dataset; its numbers are
+deliberately \textbf{not} merged into the main conclusions. Its
+legitimate roles are threefold: demonstrating protocol portability,
+recording the signal floor that scFM perturbation separability reaches
+on point-mutation Perturb-seq, and leaving open --- without resolving
+--- whether cross-model differences would emerge on stronger-signal
+perturbations such as combinatorial perturbations or knockouts.
+
+\subsubsection{4.6 Seed robustness
+summary}\label{seed-robustness-summary}
+
+Pooling selection seeds: for scFoundation on the perturbation axis (10
+seeds, 123/456/789 + 101--707), head\_50 and head\_70 removals were
+non-negative in 9/10 seeds with mean deltas of +0.014 and +0.018, and
+head\_90 showed no cost (mean −0.0008). For Geneformer (10 seeds),
+head\_90 was negative in all seeds (mean −0.024), while head\_50/70 were
+weak-negative (means −0.016/−0.017) at the edge of the noise band. On
+the cell-type axis, the 90\% removal cost was confirmed across seeds for
+scFoundation (head −0.049 to −0.066; FFN −0.038 to −0.043) and, after
+the exp3b seed extension, for Geneformer as well (head\_90 negative in
+all four seeds, mean −0.149, range −0.038 to −0.258), whereas the
+Geneformer 50\%-removal cell-type delta is seed-variable (mean −0.072,
+range −0.131 to +0.003). The strong-probe adjudication of the weak-probe
+artifact likewise extends to three selection seeds, with no ablation
+condition reversing above base in any seed. The most instructive episode
+is the seed-123 anomaly: the +0.022 to +0.030 head-removal gains were
+first judged noise when two confirmation seeds did not reproduce them,
+reversed when the corrected seven-seed run showed 7/7 positive deltas at
+both 50\% and 70\% (sign test p \(\approx\) 0.008), and finally adjudicated by the
+logistic strong probe as a weak-probe-specific artifact (Section 4.1).
+We report all three judgments in order; the last is the paper's
+position. A single-seed sign flip for Geneformer head\_50 (seed 789,
++0.011) likewise cautions against single-seed claims and is why the
+mean-level weak-negative characterization is used there.
+
+\subsubsection{4.7 Limitations}\label{limitations}
+
+Several limitations bound these findings. \textbf{Zeroing is not
+physical removal}: ablated weights are not pruned-and-retrained, so no
+repair dynamics are captured, and magnitude-based selection carries a
+weight-norm-proxy bias. \textbf{The primary probe is a linear weak
+probe}; a logistic counterpart was run (Section 4.4) and the strong-20
+subset mitigates but does not eliminate class-imbalance effects. A
+post-hoc probe-family sweep (Section 4.8) shows that the weak-probe-gain
+adjudication is itself probe-family-conditional: MLP and Ridge probes
+sit below base, but kNN-15 reproduces a small gain like the centroid
+probe. \textbf{Each main claim rests on one dataset per task.} The
+\textbf{input conventions deviate from the official pipelines for both
+models}, so absolute accuracies are pipeline-specific --- and because
+the two deviations are not matched across models, the observed
+cross-model divergence may itself be partly protocol-driven; we do not
+attribute it to model properties alone. For Geneformer, an
+official-pipeline anchor (Section 4.8) reproduced the 90\% head-removal
+sensitivity in direction (weak-centroid base 0.0667 → 0.0546 under the
+official anchoring convention; Δ −0.0117 official layer, −0.0219 final
+layer), while scFoundation's official inference convention remains
+untested. The \textbf{literature-search coverage is bounded}: Scopus,
+Web of Science, CNKI, and Google Scholar were unreachable, so novelty
+positioning rests on open indexes plus hand-checked neighbors.
+\textbf{exp3b (Geneformer cell-type arm) now carries four-seed
+re-verification}: its 90\%-removal cost is sign-consistent across four
+seeds (mean −0.149, range −0.038 to −0.258), but its 50\%-removal delta
+is seed-variable (mean −0.072, range −0.131 to +0.003, one seed near
+zero), so only the 90\% cell-type contrast is claimed as firm and the
+50\% effect remains trend-level; and \textbf{exp4 (GSE161824) lacked
+discriminating power} and is reported only as a boundary condition.
+\textbf{Statistical and design bounds remain as well.} Per-class sample
+sizes are small (30 cells per class for the 105 perturbation classes;
+250 per class for the 7 cell-type classes), and no subset-size
+sensitivity analysis or formal power analysis was run, so absolute
+accuracies are diagnostic rather than powered estimates. No multiplicity
+correction was applied across the full condition family (removal
+conditions × selection seeds × probes); comparisons are reported
+descriptively with bootstrap confidence intervals and seed-level
+replication rather than family-wise error control. The deviations log
+distinguishes the pre-specified analyses (diagnostic protocol, H1--H2
+thresholds, decision rules) from the emergent ones (the strong-probe
+adjudication arm and the probe-conditionality synthesis, Sections 3.6
+and 4.1); the emergent analyses carry no pre-specified predictive
+validity and are labeled as such wherever they are claimed. The four
+perturbation targets unmapped in the model vocabularies (Section 3.2)
+contribute structurally zero-accuracy classes, which deflate absolute
+accuracy and retention normalization. And the proposed batch/technical
+mechanism of the weak-probe artifact (Discussion) is a hypothesis that
+was not directly measured. Finally, with \textbf{n = 2 models}, model,
+task, dataset, and tokenization factors are mutually confounded: the
+differing sensitivity profiles are descriptive of the two model--task
+pairs examined, and variance attribution across them requires a third
+model and further replication.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsubsection{4.8 Post-hoc robustness upgrades (after the initial
+review)}\label{post-hoc-robustness-upgrades-after-the-initial-review}
+
+Five upgrade analyses were run after the initial review round; all
+result artifacts are in
+\texttt{gates/up1\_*.json}--\texttt{gates/up5\_*.json} and
+\texttt{gates/up1b\_strong\_table.json}.
+
+\textbf{(i) Probe robustness (up1).} A C × PCA-dimension grid (C \(\in\)
+\{0.01, 0.1, 1, 10, 100\} × PCA \(\in\) \{64, 128, 256, 512\}; 5-fold
+stratified CV, fold seed 123) over both models shows the strong-probe
+adjudication of Section 4.1 holds at 70--90\% removal: Geneformer deltas
+are negative in all 20/20 configurations at every condition;
+scFoundation rand\_head\_70/90 deltas are negative in all 20/20
+configurations (most negative −0.032 / −0.043). At 50\% removal, 4 of 20
+scFoundation configurations gave small positive deltas (+0.0010 to
++0.0041; one config above 0.003); across 10 fold seeds at the default
+configuration, 3/10 seeds were positive at rand\_head\_50 (max +0.0041)
+and 0/10 at 70/90. Additional probe families at the default
+configuration: kNN-15 reproduced a gain at 50--70\% in scFoundation
+(+0.013/+0.006), while MLP-128 and Ridge were below base at 70--90\%
+(MLP at 50\%: +0.0003); all Geneformer probe-family deltas were below
+base. The artifact adjudication is therefore robust across logistic
+hyperparameters and MLP/Ridge, but probe-family-conditional (kNN behaves
+like the centroid probe) --- consistent with the probe-conditionality
+thesis.
+
+\textbf{(ii) Metric robustness (up2).} Balanced accuracy equals accuracy
+by construction (30 cells per class), and macro-F1 tracks accuracy
+closely (scF logistic base 0.1822 vs macro-F1 0.1937; scF centroid base
+0.0889 vs 0.0839; Geneformer centroid base 0.0667 vs 0.0628). No
+ordering or adjudication changes under either metric.
+
+\textbf{(iii) Second-dataset strong probe (up3).} On GSE161824 (A549
+KRAS; 99 classes, 30 cells/class, chance 0.0101) the weak-probe anchors
+replicate exactly; under the logistic strong probe (seed 123) base
+accuracies are 0.0263 (scFoundation) and 0.0236 (Geneformer), at most
+2.7× chance, and every ablated condition's CI overlaps base (scF Δ
++0.0010/−0.0024/−0.0091; GF Δ −0.0034/−0.0007/0.0000 for
+rand\_head\_50/rand\_head\_90/mag\_head\_50) --- the dataset remains
+boundary-only.
+
+\textbf{(iv) Perturbation-effect (DEG) readout (up4).} The 105 DE
+signatures (mean difference vs the 500 control cells across 33,694
+genes) give a 105×105 similarity matrix; its Spearman alignment with the
+embedding-centroid similarity matrix falls under several ablations
+(base: scF 0.029, GF 0.072; GF head\_90 Δ −0.098, CI −0.165 to −0.034;
+GF head\_50 −0.079; scF head\_70 −0.103; scF ffn\_90 −0.056) ---
+directionally consistent with the classification-axis ranking but
+exploratory (weak base alignment; no per-gene significance, no FDR).
+
+\textbf{(v) Official-pipeline anchor (up5).} Re-deriving Geneformer
+embeddings through the official TranscriptomeTokenizer V2 (rank-gene
+transform, gc104M tokenizer, 4096 tokens) and the official EmbExtractor
+(cell mean-pool excluding CLS/EOS; \texttt{quant\_layers\ +\ emb\_layer}
+= \texttt{hidden\_states{[}11{]}} for the default
+\texttt{emb\_layer\ =\ −1}) reproduces the 90\% random-head-removal
+sensitivity in direction: weak centroid 0.0546 → 0.0429 (Δ −0.0117),
+strong logistic 0.0838 → 0.0511 (Δ −0.0327); with the final-layer mean
+pool of the main text, 0.0651 → 0.0432 (Δ −0.0219; strong 0.1025 →
+0.0524, Δ −0.0502). Absolute base accuracy is protocol-specific
+(published weak 0.0667 vs official 0.0546), but the head-sensitivity
+direction is not an artifact of the deviating input pipeline.
+
+\subsection{5. Discussion}\label{discussion}
+
+The central message of this study is methodological: within the two
+model--task pairs examined, ablation-based conclusions were
+probe-conditional --- the same removal scored differently under
+different probes. The probe-conditionality synthesis is a post-hoc
+integration of pre-registered components: the diagnostic protocol, its
+thresholds, and its decision rules were pre-registered (H1--H2, Section
+3.6), while the probe-conditionality lesson and the strong-probe
+adjudication arm emerged from the analysis and are logged as such
+(Section 3.6, item 4; preregistration Step 9) --- the pre-registered
+asset is the protocol; the lesson is an emergent, logged finding. The
+same 50--70\% head removal that appeared beneficial under a weak
+centroid probe (+0.018, 7/7 seeds) was adjudicated a probe-specific
+artifact by a logistic strong probe, and the raw-expression advantage
+over foundation-model representations reversed under the strong probe,
+though without statistical separation (Section 4.4); a single-weak-probe
+read-out would have reported both as findings about the biology rather
+than about the probe. The validation practice of Section 3.7 codifies
+the safeguards whose absence produces such artifacts, and we recommend
+probe-robust read-out as standard practice for weight-ablation, pruning,
+and interpretability claims in this domain. This places the study within
+a 2026 methodological wave on evaluation validity --- evaluation
+sensitivity in scFM benchmarks (Chi et al.~2026, Advanced Science,
+doi:10.1002/advs.79375), the necessity limits of single-direction
+ablation (Jiang 2026, arXiv:2606.00926), and the fragility of single-run
+conclusions (Heredia-Aguado et al.~2026, arXiv:2612.38964;
+arXiv:2612.38976) --- while addressing, to our knowledge within the
+indexes searched (open indexes only; see Limitations), the
+weight-ablation setting that none of them covers. The diagnostic
+evidence below demonstrates the practice within the two model--task
+pairs examined.
+
+The two task axes point in the same direction within the pairs examined:
+on both perturbation identity and cell type, Geneformer was more
+ablation-sensitive than scFoundation. This profile consistency is
+encouraging but not yet explanatory. With n = 2 models, model identity,
+task definition, dataset provenance, tokenization scheme, and deviation
+from official preprocessing pipelines are mutually confounded --- the
+two models differ in all five simultaneously --- so the observed
+divergence cannot be attributed to any single factor, and we refrain
+from doing so. A third model (e.g., scGPT or UCE) would begin to break
+the confound: if it patterned with scFoundation on both axes, dataset-
+and tokenization-level explanations gain weight; if it patterned with
+Geneformer, architecture-level explanations gain weight; a split profile
+would confirm that sensitivity is pair-specific by construction.
+
+For practice, the study supports one operational conclusion within the
+pairs examined: removal budgets were not shown to transfer between the
+two models studied, and each candidate encoder should be measured per
+task before any budget decision. Two caveats bound that conclusion. Our
+sweeps measure the robustness of frozen weights to structural removal
+--- a post-hoc structural perturbation inside the model's own
+computation, not an input-distribution shift; zeroing is not physical
+removal, no fine-tuning follows the surgery, and no latency or memory
+gains are claimed --- so they characterize what survives structural
+removal in place, not what a retrained pruned model would achieve. The
+distinction matters because the two questions --- ``what survives'' and
+``what can be rebuilt'' --- have different answers by construction, and
+the obvious next experiment is a fine-tune-repair arm: retrain after
+each removal level and re-measure retention, which would convert these
+sensitivity curves into genuine compression guarantees.
+
+The study also began as a positive thesis and ended as a chain of
+falsifications. The original ``biologically-constrained pruning''
+program was halted because, under frozen-weight zeroing on the two
+models examined, no protectable structural resource was detectable ---
+and the fine-tune-repair arm flagged above is the test that could
+falsify this reading. The no-foundation-model baseline then showed that
+FM representations are themselves lossy on perturbation identity
+relative to raw expression under the matched weak probe (a comparison
+the strong probe reverses; Section 4.4), so even unconstrained removal
+is measured against a partially degraded reference. This chain converges
+with independent evidence that foundation-model representations
+under-deliver on perturbation-relevant tasks: simple linear pipelines
+can match or exceed pretrained scFMs on downstream benchmarks (Souza \&
+Mehta 2026, bioRxiv, doi:10.64898/2026.02.11.705358), zero-shot
+evaluation reveals systematic limitations across scFMs (Kedzierska et
+al.~2025, Genome Biology, doi:10.1186/s13059-025-03574-x), comprehensive
+benchmarking of six scFMs against established baselines finds no
+consistent winner (Wu et al.~2025, Genome Biology,
+doi:10.1186/s13059-025-03781-6), and a 0.52M-parameter closed-form
+retrieval operator leads on perturbation prediction (Zo-1,
+arXiv:2612.04139) --- positioning our results as corroborating rather
+than isolated. For practice, the recommendation is conditional: when a
+weak probe is used for anchoring, its ordering must be confirmed under a
+strong probe before expression-space anchoring is preferred; the
+label-side 20-class ordering (Section 4.4) is strong-probe-compatible
+evidence for dual anchoring, while the raw-versus-FM weak-probe contrast
+alone is not.
+
+One point of tension with the closest prior work deserves explicit
+reconciliation. Kendiukhov (2026, BMC Genomics) reported that causal
+ablation of TRRUST-ranked attention heads on Geneformer V2-316M produced
+no degradation on perturbation-target prediction, whereas here 90\%
+random head removal lowers Geneformer V2-104M perturbation-identity
+accuracy in all ten seeds (mean −0.024, \(\approx\)42\% of the above-chance
+decodable signal). The two are not in direct contradiction --- they
+differ in model checkpoint (V2-104M vs V2-316M), in task
+(perturbation-identity classification vs perturbation-target
+prediction), and in unit selection (random and magnitude selectors vs
+TRRUST-importance ranking) --- but they share a caveat we state plainly:
+our Geneformer forward pass deviates from the official inference
+pipeline (Section 4.7), so absolute Geneformer accuracies are
+protocol-specific; the official-pipeline anchor was subsequently run
+(Section 4.8; gates/up5\_c4\_official\_anchor.json): with the official
+TranscriptomeTokenizer V2 (rank-gene transform, gc104M tokenizer) and
+the official EmbExtractor cell embedding (mean over non-padding tokens
+excluding CLS/EOS, hidden\_states{[}11{]} = quant\_layers + emb\_layer),
+90\% random head removal still lowered Geneformer perturbation accuracy
+(weak centroid 0.0546 → 0.0429, Δ −0.0117; strong logistic 0.0838 →
+0.0511, Δ −0.0327; final-layer mean-pool 0.0651 → 0.0432, Δ −0.0219).
+The directional finding is therefore not an artifact of the deviating
+input pipeline, although absolute accuracies are protocol-specific (weak
+base 0.0667 published → 0.0546 official).
+
+The weak-probe artifact episode is, in its own way, the most
+methodologically instructive finding here. A centroid probe read
+apparent accuracy improvements of +0.0185/+0.0188 from 50/70\% head
+removal, replicated across seven selection seeds --- and a logistic
+strong probe on the same embeddings showed no gain, only a monotonic
+mild cost. We hypothesize a mundane mechanism --- that the removed heads
+carried perturbation-irrelevant technical and batch-oriented variation
+that inflated the weak probe's baseline error rate, so removing them
+``cleaned'' the input for a linear read-out --- but we did not directly
+measure the batch or technical load of the removed heads: the gemgroup
+control argues against a gemgroup-captured batch explanation for the
+Geneformer signal without verifying this mechanism --- variation outside
+the gemgroup label (donor, sequencing depth, cycle) remains a candidate
+mechanism --- so we state it as a hypothesis rather than a finding. We
+therefore recommend dual-probe reporting as standard practice in
+ablation studies: a benefit that survives only under a weak probe should
+be reported as a property of the probe, and any claimed improvement
+should be confirmed by a strong probe that does not rely on noise
+dimensions.
+
+Finally, we state the boundaries of the evidence. The GSE161824 KRAS
+point-mutation data sat at 2.0--2.3× chance for both models (1.7--2.7×
+under the strong probe, Section 4.8), so that second perturbation
+dataset records a signal floor and protocol portability rather than a
+testable contrast; cross-model differences may only emerge on
+stronger-signal perturbations such as combinatorial perturbations or
+knockouts. Our literature positioning is bounded by search coverage ---
+Scopus, Web of Science, CNKI, and Google Scholar were unreachable --- so
+novelty statements rest on open indexes plus hand-checked nearest
+neighbors. And the study's pre-registration underwent documented
+post-hoc revisions (v1 → v6.2), including a falsified directional
+hypothesis, a withdrawn priority phrasing (the planned ``first
+structural-removal scan'' framing, dropped after Kendiukhov et al.~2026,
+Section 3.6 item 3), an indexing bug that invalidated one run, and the
+probe-artifact episode reported above; every deviation is logged rather
+than smoothed over. We present that log as a transparency practice, not
+as evidence of pre-specified prediction: the probe-conditionality
+framing itself emerged from the analysis and was repositioned post-hoc
+(Section 3.6, item 4; preregistration Step 9).
+
+\subsection{6. Conclusion}\label{conclusion}
+
+This study pre-registered a structural weight-ablation sensitivity
+diagnostic and applied it to two publicly available single-cell
+foundation models, scFoundation and Geneformer V2-104M, across a 105-way
+perturbation-identity task and a 7-way cell-type task, under random and
+magnitude selectors, 50/70/90\% removal, dual probes, and per-claim
+replication of 3--10 selection seeds (7 for the scFoundation weak-probe
+sweep, 10 for Geneformer 90\% perturbation, 4 for Geneformer cell type,
+3 for the strong-probe extension). Three conclusions follow, each worded
+to the strength of its evidence. First, the protocol itself ---
+frozen-weight zeroing with dual-probe read-out, seed-robust replication,
+a no-FM expression anchor, and a documented deviations log --- is a
+documented, version-controlled measurement procedure for asking which
+biological information survives structural removal (all implementations
+and result artifacts are archived; see Code availability). Second,
+within the two model--task pairs examined and under our
+matched-but-deviating protocol, sensitivity profiles diverge:
+scFoundation's perturbation separability is diffuse under both probes,
+whereas Geneformer is head-sensitive at 90\% removal on both task axes
+under this protocol (sign-consistent across four selection seeds on cell
+type, mean −0.149; perturbation across ten seeds); with n = 2 we
+explicitly leave attribution across model, task, dataset, tokenization,
+and pipeline deviation open; for Geneformer, an official-pipeline anchor
+reproduced the 90\% head-removal sensitivity in direction (Section 4.8),
+and the probe-robustness sweep leaves the artifact adjudication
+probe-family-conditional. Third, the negative-result chain holds but is
+probe-conditional: under the matched weak probe, raw expression exceeded
+both foundation-model representations, yet under the logistic strong
+probe the ordering reverses without statistical separation
+(raw-expression logistic 0.156 vs scFoundation 0.179), so ``foundation
+models are lossy'' is a statement about the probe as much as the model,
+and the originally proposed biologically-constrained pruning thesis is
+not supported within the examined frozen-weight, zeroing-only conditions
+--- structured removal exposed no protectable structural resource to
+constrain, and whether a retrained pruned model could recover the lost
+signal remains untested by design (Section 5). The operational
+implication, supported within the examined pairs: removal budgets were
+not shown to transfer between the two models examined, and any
+structural-budget decision for a single-cell encoder should be preceded
+by per-model, per-task measurement under dual probes.
+
+\subsection{Data / Code Availability}\label{data-code-availability}
+
+\textbf{Data}: All analyses use three public GEO datasets --- GSE133344
+(Norman et al.~2019, ref 11), GSE131907 (Kim et al.~2020, ref 12),
+GSE161824 (Ursu et al.~2022, ref 13). No new data were generated. Exact
+cell subsets (sampling random states, per-class counts, group structure)
+are documented in the pre-registration and subset manifests
+(\texttt{step2\_subset\_labels.csv}, \texttt{exp4\_subset\_labels.csv},
+\texttt{exp4\_kras\_matrix.npz}), enabling exact reconstruction of every
+evaluation set.
+
+\textbf{Code}: All analysis scripts (embedding pipelines, ablation
+surgery, probes, statistics), pre-registration versions with the
+deviations log, and every result JSON are archived in the BioRSC
+repository (\texttt{docs/} --- pre-registration v6.2, manuscript drafts,
+figures; \texttt{scripts/} --- all sweep implementations
+incl.~\texttt{compress\_sweep.py}, \texttt{geneformer\_sweep.py},
+\texttt{exp1b\_scf\_fix.py}, \texttt{exp1c\_magffn.py},
+\texttt{exp1d\_logistic\_probe.py}, \texttt{make\_figures.py},
+\texttt{make\_fig1.py}; \texttt{gates/} --- all result JSONs, incl.~the
+upgrade gates \texttt{up1\_probe\_robustness.json},
+\texttt{up1b\_strong\_table.json}, \texttt{up2\_metrics.json},
+\texttt{up3\_gse161824\_strong.json}, \texttt{up4\_deg\_readout.json},
+\texttt{up5\_c4\_official\_anchor.json}; upgrade scripts
+\texttt{up1\_probe\_robustness.py}, \texttt{up2\_metrics.py},
+\texttt{up3\_kras\_strong.py}, \texttt{up4\_deg\_readout.py},
+\texttt{up5\_prep.py}, \texttt{up5\_ablate\_eval3.py}). A public URL/DOI
+will be deposited at submission; reviewer copies are available from the
+corresponding author upon request. Model checkpoints are public:
+scFoundation (Hao et al.~2024, ref 14) and Geneformer V2-104M (ref 20)
+via Hugging Face.
+
+\textbf{Pre-registration}: The protocol was frozen before each step's
+read-out; all post-hoc revisions (v1 → v6.2), including two judgment
+reversals and one invalidated run, are disclosed in the deviations log;
+we treat that log as a transparency practice, and note that the headline
+probe-conditionality framing was repositioned post-hoc (Section 3.6,
+item 4).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References (verified 2026-12-23 against
+OpenAlex/Crossref/arXiv/Europe PMC/PubMed unless noted; refs 21--23
+verified 2026-12-26 via arXiv/OpenAlex/Semantic Scholar; refs 24--25
+verified 2026-12-26 via OpenAlex/Crossref/Europe PMC/arXiv; ref 26
+verified 2026-12-27 via OpenAlex/Crossref/Europe
+PMC)}\label{references-verified-2026-12-23-against-openalexcrossrefarxiveurope-pmcpubmed-unless-noted-refs-2123-verified-2026-12-26-via-arxivopenalexsemantic-scholar-refs-2425-verified-2026-12-26-via-openalexcrossrefeurope-pmcarxiv-ref-26-verified-2026-12-27-via-openalexcrossrefeurope-pmc}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Kendiukhov I. (2026). Systematic evaluation of single-cell foundation
+  model interpretability: attention-derived edge scores add no
+  incremental value over gene-level features for perturbation-target
+  prediction. \emph{BMC Genomics}. doi:10.1186/s12864-026-12965-8 (PMID
+  42482180).
+\item
+  Kendiukhov I. (2026). Systematic Evaluation of Single-Cell Foundation
+  Model Interpretability Reveals Attention Captures Co-Expression Rather
+  Than Unique Regulatory Signal. arXiv:2602.17532.
+\item
+  Kendiukhov I. (2026). Exhaustive Circuit Mapping of a Single-Cell
+  Foundation Model Reveals Massive Redundancy, Heavy-Tailed Hub
+  Architecture, and Layer-Dependent Differentiation Control.
+  arXiv:2603.11940.
+\item
+  Kendiukhov I. (2026). Causal Circuit Tracing Reveals Distinct
+  Computational Architectures in Single-Cell Foundation Models:
+  Inhibitory Dominance, Biological Coherence, and Cross-Model
+  Convergence. \emph{Bioinformatics} btag379.
+  doi:10.1093/bioinformatics/btag379 (arXiv:2603.01752).
+\item
+  Kendiukhov I. (2026). Sparse autoencoders reveal organized biological
+  knowledge but minimal regulatory logic in single-cell foundation
+  models. \emph{Scientific Reports}. doi:10.1038/s41598-026-82660-x.
+\item
+  Huang J. (2026). When Do Attention-Head Ablations Support Causal
+  Claims? Projection-Level Confounds, Floor Effects, and Matched
+  Controls. arXiv:2610.00373.
+\item
+  Souza H, Mehta P. (2026). Simple models outperform single-cell
+  foundation models on downstream benchmarks. bioRxiv.
+  doi:10.64898/2026.02.11.705358 (arXiv twin: arXiv:2602.16696; same
+  paper, verified 2026-12-26).
+\item
+  Brilli D, Georgila M. (2026). Retrieval, not pretraining: Zo-1 sets
+  the state of the art in single-cell perturbation prediction.
+  arXiv:2612.04139.
+\item
+  Chi H, Chen S, Yang H, Deng Y. (2026). Study Provenance and Evaluation
+  Sensitivity in Single-Cell Foundation Model Benchmarks. \emph{Advanced
+  Science}. doi:10.1002/advs.79375.
+\item
+  Kedzierska K, Crawford LA, Amini AP, Lu AX. (2025). Zero-shot
+  evaluation reveals limitations of single-cell foundation models.
+  \emph{Genome Biology}. doi:10.1186/s13059-025-03574-x.
+\item
+  Norman TM, Horlbeck MA, Replogle JM, Ge AY, Xu A, Jost M, Gilbert LA,
+  Weissman JS. (2019). Exploring genetic interaction manifolds
+  constructed from rich single-cell phenotypes. \emph{Science}.
+  doi:10.1126/science.aax4438. {[}GSE133344 source{]}
+\item
+  Kim N, et al.~(2020). Single-cell RNA sequencing demonstrates the
+  molecular and cellular reprogramming of metastatic lung
+  adenocarcinoma. \emph{Nature Communications}.
+  doi:10.1038/s41467-020-16164-1. {[}GSE131907 source{]}
+\item
+  Ursu O, et al.~(2022). Massively parallel phenotyping of coding
+  variants in cancer with Perturb-seq. \emph{Nature Biotechnology}.
+  doi:10.1038/s41587-021-01160-7. {[}GSE161824 source{]}
+\item
+  Hao M, et al.~(2024). Large-scale foundation model on single-cell
+  transcriptomics. \emph{Nature Methods}.
+  doi:10.1038/s41592-024-02305-7. {[}scFoundation checkpoint{]}
+\item
+  Cui H, et al.~(2024). scGPT: toward building a foundation model for
+  single-cell multi-omics using generative AI. \emph{Nature Methods}.
+  doi:10.1038/s41592-024-02201-0. {[}scGPT; third-model arm blocked on
+  official-checkpoint availability --- see prereg Step 7{]}
+\item
+  Shi E, et al.~(2026). scHLC: Exploring the compressibility of
+  single-cell foundation models with heterogeneous low-rank compression.
+  \emph{PLoS Computational Biology}. doi:10.1371/journal.pcbi.1015027.
+\item
+  Denvis O. (2026). MicroSC: A Tiny, Performant Single-Cell Foundation
+  Model. SSRN. doi:10.2139/ssrn.7142698. {[}preprint/mirror{]}
+\item
+  scREBOUND (Zhang Z, et al.). OpenReview forum uA8BcIuZc4 (ICLR 2026
+  submission). {[}not Crossref/OpenAlex/arXiv-verifiable; status
+  noted{]}
+\item
+  scPACK (Liu Z, Li L, Shi Y, Li H). Compressing Single-Cell Foundation
+  Models via Sparse Multi-Level Distillation. OpenReview forum
+  0MnsKOxcn0 (ICLR 2027 submission; marked withdrawn by third party).
+  {[}not major-index verifiable; status noted{]}
+\item
+  Geneformer V2-104M. HuggingFace model card:
+  Geneformer/Geneformer-V2-104M. {[}original description not verifiable
+  in accessible indexes; manual completion required at submission{]}
+\item
+  Jiang Y. (2026). Refit the Probe: Single-Direction Ablation Is Not a
+  Necessity Test. arXiv:2606.00926. doi:10.48550/arXiv.2606.00926.
+  {[}verified via arXiv/OpenAlex 2026-12-26{]}
+\item
+  Heredia-Aguado E, Rujano A, Ballesta M, et al.~(2026). The Impact of
+  Performance Variability on Neural Network Evaluation and its
+  Implications for Model Design. arXiv:2612.38964. {[}verified via
+  Semantic Scholar 2026-12-26{]}
+\item
+  Heredia-Aguado E, Rujano A, Valiente D, et al.~(2026). Training
+  Variability as a Threat to Conclusion Validity: A Variance-Aware
+  Evaluation Methodology Illustrated on the CPC18 Choice Prediction
+  Benchmark. arXiv:2612.38976. {[}verified via Semantic Scholar
+  2026-12-26{]}
+\item
+  Wu J, Ye Q, Wang Y, Hu R, Zhu Y, Yin M, Wang T, Wang J, Hsieh C-Y, Hou
+  T. (2025). Biology-driven insights into the power of single-cell
+  foundation models. \emph{Genome Biology}.
+  doi:10.1186/s13059-025-03781-6 (PMID 41044630). {[}verified via
+  OpenAlex/Crossref/Europe PMC 2026-12-26{]}
+\item
+  Nasef Gaballa Y, Ahmed S, Abdelaal T. (2026). Benchmarking single-cell
+  foundation models in a zero-shot setting. bioRxiv.
+  doi:10.64898/2026.08.03.739553. {[}preprint; verified via
+  OpenAlex/Crossref/Europe PMC 2026-12-26{]}
+\item
+  Weidener L, Brkić M, Jovanović M, Ulgac E, Meduri A. (2026). VCBench:
+  A Multi-Dimensional Benchmark for Single-Cell Foundation Models.
+  bioRxiv. doi:10.64898/2026.06.18.733146 (cited 10 via OpenAlex).
+  {[}preprint; verified via OpenAlex/Crossref/Europe PMC 2026-12-27{]}
+\end{enumerate}
+
+\textbf{Datasets}: GSE133344 (ref 11); GSE131907 (ref 12); GSE161824
+(ref 13). \textbf{Checkpoints}: scFoundation (ref 14); Geneformer
+V2-104M (ref 20); scGPT (ref 15).
+
+\subsection{Figures (cited in text as Fig. 1--4; programmatic,
+matplotlib 3.11.2, Okabe-Ito palette; files in
+docs/figures/)}\label{figures-cited-in-text-as-fig.-14-programmatic-matplotlib-3.11.2-okabe-ito-palette-files-in-docsfigures}
+
+\textbf{Fig. 1} (fig1\_protocol.png, 2700×1040; cited in Section 3.3).
+Protocol schematic --- A: pipeline (datasets → scFM embedding →
+structured weight removal → dual-probe read-out); B: model × task
+sensitivity matrix with seed-coverage cells.
+
+\textbf{Fig. 2} (fig2\_scfoundation.png, 3000×920; cited in Sections
+4.1--4.2). scFoundation dual-axis --- A: perturbation weak-probe curves
+(seed-123 bootstrap CIs + 7-seed means); B: strong-probe bars (no gain
+at 50--70\%); C: cell-type axis.
+
+\textbf{Fig. 3} (fig3\_geneformer.png, 2100×920; cited in Sections
+4.3--4.4). Geneformer dual-axis --- A: 10-seed perturbation scatter
+(head 90\% negative in all); B: cell-type grouped bars vs scFoundation
+(per-seed deltas −0.038/−0.115/−0.185/−0.258).
+
+\textbf{Fig. 4} (fig4\_nofm\_baseline.png, 1500×920; cited in Section
+4.4). no-FM baseline grouped bars (weak/logistic/strong-20),
+probe-conditional annotation.
+
+\emph{Visual layout check pending: current model route lacks image
+input; figures verified programmatically (valid PNG, dimensions,
+byte-identical local/remote copies).}
+
+\end{document}
