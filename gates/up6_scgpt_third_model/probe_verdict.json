@@ -1,0 +1,125 @@
+{
+ "started": "2026-12-28T06:00:58Z",
+ "stages": [
+  {
+   "stage": "probe_anchor",
+   "t_s": 5.7,
+   "reproduced": {
+    "weak_centroid_cv0": 0.054603174603174605,
+    "strong_logistic_cv123": 0.0838095238095238
+   },
+   "recorded": {
+    "weak": 0.054603174603174605,
+    "strong": 0.0838095238095238
+   },
+   "anchor_ok": true
+  },
+  {
+   "stage": "scgpt_import",
+   "t_s": 9.5,
+   "torch": "2.6.0+cu124",
+   "lightning": "2.6.6",
+   "flash_attn": false,
+   "vocab_len": 60697,
+   "pad": 60694,
+   "cls": 60695,
+   "tp53": 33921,
+   "cuda": true
+  },
+  {
+   "stage": "data",
+   "t_s": 9.8,
+   "shape": [
+    3650,
+    33694
+   ],
+   "X_dtype": "float32",
+   "align": true,
+   "types": {
+    "ctrl": 500,
+    "pert": 3150
+   },
+   "n_labels": 106,
+   "vocab_match_raw": 0.8874,
+   "vocab_match_upper": 0.8756,
+   "use_upper": false,
+   "X_stats": {
+    "min": 0.0,
+    "max": 2138.0,
+    "mean": 0.4348
+   }
+  },
+  {
+   "stage": "ckpt_gate",
+   "t_s": 9.9,
+   "n_keys": 173,
+   "style": "Wqkv",
+   "emb_keys": {
+    "encoder.embedding.weight": [
+     60697,
+     512
+    ]
+   },
+   "emb_rows": 60697,
+   "vocab_len": 60697,
+   "gate_ok": true
+  },
+  {
+   "stage": "mini_embed",
+   "t_s": 11.1,
+   "shape": [
+    32,
+    512
+   ],
+   "std": 0.044189,
+   "maxabs": 0.5047,
+   "ok": true
+  },
+  {
+   "stage": "full_embed",
+   "t_s": 18.3,
+   "shape": [
+    3650,
+    512
+   ],
+   "seconds": 7.1,
+   "finite": true,
+   "std": 0.044189
+  },
+  {
+   "stage": "probe",
+   "t_s": 23.9,
+   "weak_centroid_cv0": 0.03968253968253968,
+   "strong_logistic_cv123": 0.04825396825396826,
+   "interpretation": "SIGNAL_PRESENT"
+  }
+ ],
+ "verdict": {
+  "scgpt": {
+   "weak_centroid_cv0": 0.03968253968253968,
+   "strong_logistic_cv123": 0.04825396825396826
+  },
+  "geneformer_official_base": {
+   "weak_centroid_cv0": 0.054603174603174605,
+   "strong_logistic_cv123": 0.0838095238095238
+  },
+  "published_gf_base_weak": 0.0667,
+  "n_classes": 105,
+  "chance_level": 0.00952,
+  "signal_ratio_weak": 4.17,
+  "delta_weak_vs_gf": -0.0149,
+  "delta_strong_vs_gf": -0.0356,
+  "interpretation": "SIGNAL_PRESENT",
+  "bands_preregistered": {
+   "NO_SIGNAL": "<1.5x chance",
+   "WEAK_SIGNAL": "1.5-3x",
+   "SIGNAL_PRESENT": ">=3x"
+  },
+  "protocol": "identical to up5_ablate_eval3.probe(): StandardScaler -> PCA(256,rs=0); weak=centroid-cos on L2-normed, StratifiedKFold(5,shuffle,rs=0); strong=LogReg(C=1,max_iter=2000), StratifiedKFold(5,shuffle,rs=123); pert n=3150",
+  "input_note": "same X matrix as Geneformer arm (up5_norman_3650.h5ad); official scGPT embed_data pipeline; model_dir=/home/ubuntu/bior/scgpt_ckpt (TDC census-vocab checkpoint); sampling seed 0 for reproducibility",
+  "use_fast_transformer": false,
+  "vocab_upper_cased": false
+ },
+ "status": "DONE",
+ "elapsed_s": 23.9
+}

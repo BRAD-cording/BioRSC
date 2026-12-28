@@ -1,0 +1,27 @@
+{
+ "observed_weak": {
+  "scgpt": 0.03968253968253968,
+  "geneformer_base": 0.054603174603174605
+ },
+ "n_perm": 20,
+ "perm_seeds": "1000..1019",
+ "models": {
+  "scgpt": {
+   "null_mean": 0.0101,
+   "null_max": 0.01365,
+   "null_std": 0.00212,
+   "observed": 0.03968,
+   "z_vs_null": 13.96,
+   "empirical_p": 0.0476
+  },
+  "geneformer_base": {
+   "null_mean": 0.00914,
+   "null_max": 0.01365,
+   "null_std": 0.00203,
+   "observed": 0.0546,
+   "z_vs_null": 22.43,
+   "empirical_p": 0.0476
+  }
+ },
+ "elapsed_s": 5.6
+}

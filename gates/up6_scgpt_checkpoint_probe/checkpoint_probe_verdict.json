@@ -1,0 +1,31 @@
+{
+  "probe": "up6_scgpt_checkpoint_availability",
+  "timestamp": "2026-12-28T04:21:33.028733",
+  "source": "hf-mirror tdc/scGPT (TDC institutional mirror; chain tdc<-apliko<-MohamedMabrouk; README claims gh-repo original)",
+  "official_release_status": "no public official weight channel found (repo tree: 0 weight files; 9 releases all 0 assets; zenodo 10466117 = code only 2.1MB; tutorial: no download URL)",
+  "file": "scgpt_gh_repo_original_model.bin",
+  "bytes": 207861754,
+  "sha256": "ad0252a1971e0cd619b7116dbab3177432236c4537225d54280a2aa7e5fe402a",
+  "arch": {
+    "d_model": 512,
+    "nhead": 8,
+    "d_hid": 512,
+    "nlayers": 12,
+    "ntoken": 60697,
+    "max_seq_len": 1536,
+    "input_emb_style": "continuous",
+    "n_cls_head": 177
+  },
+  "load_route": "D: standard MultiOmicTransformerModel + Wqkv->in_proj conversion (24 keys), flag_encoder.weight dropped (scgpt 0.2.4 has no FlagEncoder)",
+  "strict_load": true,
+  "fidelity_caveat": "flag token-type bias (2x512, std=0.9223, absmax=2.7670 \u2014 NOT small) dropped under route D; embeddings deviate from the trained model until the original FlagEncoder application is recovered from repo history and re-applied (or a version-matched scgpt build is used)",
+  "phase2b_pending": "chance-level task probe (tokenization route TBD: torchtext broken in main venv)",
+  "flag_stats": {
+    "shape": [
+      2,
+      512
+    ],
+    "std": 0.9223494529724121,
+    "absmax": 2.7669849395751953
+  }
+}
