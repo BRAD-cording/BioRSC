@@ -1,0 +1,503 @@
+{
+ "started_utc": "2026-12-28T23:18:00Z",
+ "task": "E2 seed-robust official-pipeline Geneformer anchor (BioRSC R6)",
+ "status": "completed",
+ "design": {
+  "selection_seeds": [
+   123,
+   456,
+   789
+  ],
+  "cv_weak": [
+   0,
+   1,
+   2
+  ],
+  "cv_strong": [
+   123,
+   456,
+   789
+  ],
+  "layers": {
+   "official": 11,
+   "finallayer": -1
+  },
+  "gpu": "CUDA_VISIBLE_DEVICES=1",
+  "note": "cell subset (3650) fixed from up5_prep RandomState(0); labels from stepB_scf_embeddings.npz; PCA rs=0 fitted on full matrix per original protocol; surgery = zero 90% heads by ascending L2^2 importance, RandomState(seed).choice"
+ },
+ "sanity": {
+  "base_npy_reprobe": {
+   "weak_centroid": {
+    "0": 0.054603174603174605,
+    "1": 0.049206349206349205,
+    "2": 0.05015873015873016
+   },
+   "strong_logistic": {
+    "123": 0.0838095238095238,
+    "456": 0.08444444444444445,
+    "789": 0.0853968253968254
+   }
+  },
+  "expected_base_npy": {
+   "weak_centroid_cv0": 0.054603174603174605,
+   "strong_logistic_cv123": 0.0838095238095238
+  },
+  "expected_finallayer_prevrun": {
+   "weak_centroid_cv0": 0.06507936507936508,
+   "strong_logistic_cv123": 0.10253968253968254
+  },
+  "base_layer11_fresh_vs_npy_maxabs": 9.5367431640625e-07,
+  "base_finallayer_fresh_probe": {
+   "weak_centroid": {
+    "0": 0.06507936507936508,
+    "1": 0.06603174603174604,
+    "2": 0.06761904761904762
+   },
+   "strong_logistic": {
+    "123": 0.10253968253968254,
+    "456": 0.09746031746031746,
+    "789": 0.10698412698412699
+   }
+  },
+  "seed123_ablation_reprobe": {
+   "official": {
+    "weak_centroid": {
+     "0": 0.04285714285714286,
+     "1": 0.040317460317460314,
+     "2": 0.040634920634920635
+    },
+    "strong_logistic": {
+     "123": 0.051111111111111114,
+     "456": 0.05523809523809524,
+     "789": 0.05523809523809524
+    }
+   },
+   "finallayer": {
+    "weak_centroid": {
+     "0": 0.04317460317460318,
+     "1": 0.0419047619047619,
+     "2": 0.03968253968253968
+    },
+    "strong_logistic": {
+     "123": 0.05238095238095238,
+     "456": 0.05333333333333334,
+     "789": 0.05619047619047619
+    }
+   },
+   "expected_official": {
+    "weak_centroid_cv0": 0.04285714285714286,
+    "strong_logistic_cv123": 0.051111111111111114
+   },
+   "expected_finallayer": {
+    "weak_centroid_cv0": 0.04317460317460318,
+    "strong_logistic_cv123": 0.05238095238095238
+   }
+  },
+  "pass": true
+ },
+ "elapsed_sec": 5932.6,
+ "per_seed": {
+  "123": {
+   "official": {
+    "weak_centroid": {
+     "0": 0.04285714285714286,
+     "1": 0.040317460317460314,
+     "2": 0.040634920634920635
+    },
+    "strong_logistic": {
+     "123": 0.051111111111111114,
+     "456": 0.05523809523809524,
+     "789": 0.05523809523809524
+    }
+   },
+   "finallayer": {
+    "weak_centroid": {
+     "0": 0.04317460317460318,
+     "1": 0.0419047619047619,
+     "2": 0.03968253968253968
+    },
+    "strong_logistic": {
+     "123": 0.05238095238095238,
+     "456": 0.05333333333333334,
+     "789": 0.05619047619047619
+    }
+   },
+   "base_official": {
+    "weak_centroid": {
+     "0": 0.054603174603174605,
+     "1": 0.049206349206349205,
+     "2": 0.05015873015873016
+    },
+    "strong_logistic": {
+     "123": 0.0838095238095238,
+     "456": 0.08444444444444445,
+     "789": 0.0853968253968254
+    }
+   },
+   "base_finallayer": {
+    "weak_centroid": {
+     "0": 0.06507936507936508,
+     "1": 0.06603174603174604,
+     "2": 0.06761904761904762
+    },
+    "strong_logistic": {
+     "123": 0.10253968253968254,
+     "456": 0.09746031746031746,
+     "789": 0.10698412698412699
+    }
+   },
+   "surgery": {
+    "selection_seed": 123,
+    "note": "existing up5 artifacts, re-probed"
+   }
+  },
+  "456": {
+   "surgery": {
+    "n_heads_total": 144,
+    "n_heads_zeroed": 129,
+    "selection_seed": 456
+   },
+   "official": {
+    "weak_centroid": {
+     "0": 0.04317460317460318,
+     "1": 0.040634920634920635,
+     "2": 0.042222222222222223
+    },
+    "strong_logistic": {
+     "123": 0.05396825396825397,
+     "456": 0.04698412698412698,
+     "789": 0.045714285714285714
+    }
+   },
+   "finallayer": {
+    "weak_centroid": {
+     "0": 0.04285714285714286,
+     "1": 0.04285714285714286,
+     "2": 0.045714285714285714
+    },
+    "strong_logistic": {
+     "123": 0.049206349206349205,
+     "456": 0.05206349206349206,
+     "789": 0.047619047619047616
+    }
+   },
+   "base_official": {
+    "weak_centroid": {
+     "0": 0.054603174603174605,
+     "1": 0.049206349206349205,
+     "2": 0.05015873015873016
+    },
+    "strong_logistic": {
+     "123": 0.0838095238095238,
+     "456": 0.08444444444444445,
+     "789": 0.0853968253968254
+    }
+   },
+   "base_finallayer": {
+    "weak_centroid": {
+     "0": 0.06507936507936508,
+     "1": 0.06603174603174604,
+     "2": 0.06761904761904762
+    },
+    "strong_logistic": {
+     "123": 0.10253968253968254,
+     "456": 0.09746031746031746,
+     "789": 0.10698412698412699
+    }
+   }
+  },
+  "789": {
+   "surgery": {
+    "n_heads_total": 144,
+    "n_heads_zeroed": 129,
+    "selection_seed": 789
+   },
+   "official": {
+    "weak_centroid": {
+     "0": 0.04126984126984127,
+     "1": 0.039047619047619046,
+     "2": 0.04
+    },
+    "strong_logistic": {
+     "123": 0.05555555555555555,
+     "456": 0.05523809523809524,
+     "789": 0.05523809523809524
+    }
+   },
+   "finallayer": {
+    "weak_centroid": {
+     "0": 0.04126984126984127,
+     "1": 0.03841269841269841,
+     "2": 0.04317460317460318
+    },
+    "strong_logistic": {
+     "123": 0.05587301587301587,
+     "456": 0.059365079365079364,
+     "789": 0.05396825396825397
+    }
+   },
+   "base_official": {
+    "weak_centroid": {
+     "0": 0.054603174603174605,
+     "1": 0.049206349206349205,
+     "2": 0.05015873015873016
+    },
+    "strong_logistic": {
+     "123": 0.0838095238095238,
+     "456": 0.08444444444444445,
+     "789": 0.0853968253968254
+    }
+   },
+   "base_finallayer": {
+    "weak_centroid": {
+     "0": 0.06507936507936508,
+     "1": 0.06603174603174604,
+     "2": 0.06761904761904762
+    },
+    "strong_logistic": {
+     "123": 0.10253968253968254,
+     "456": 0.09746031746031746,
+     "789": 0.10698412698412699
+    }
+   }
+  }
+ },
+ "deltas": {
+  "123": {
+   "official": {
+    "weak_centroid": {
+     "0": -0.011746,
+     "1": -0.008889,
+     "2": -0.009524
+    },
+    "strong_logistic": {
+     "123": -0.032698,
+     "456": -0.029206,
+     "789": -0.030159
+    }
+   },
+   "finallayer": {
+    "weak_centroid": {
+     "0": -0.021905,
+     "1": -0.024127,
+     "2": -0.027937
+    },
+    "strong_logistic": {
+     "123": -0.050159,
+     "456": -0.044127,
+     "789": -0.050794
+    }
+   }
+  },
+  "456": {
+   "official": {
+    "weak_centroid": {
+     "0": -0.011429,
+     "1": -0.008571,
+     "2": -0.007937
+    },
+    "strong_logistic": {
+     "123": -0.029841,
+     "456": -0.03746,
+     "789": -0.039683
+    }
+   },
+   "finallayer": {
+    "weak_centroid": {
+     "0": -0.022222,
+     "1": -0.023175,
+     "2": -0.021905
+    },
+    "strong_logistic": {
+     "123": -0.053333,
+     "456": -0.045397,
+     "789": -0.059365
+    }
+   }
+  },
+  "789": {
+   "official": {
+    "weak_centroid": {
+     "0": -0.013333,
+     "1": -0.010159,
+     "2": -0.010159
+    },
+    "strong_logistic": {
+     "123": -0.028254,
+     "456": -0.029206,
+     "789": -0.030159
+    }
+   },
+   "finallayer": {
+    "weak_centroid": {
+     "0": -0.02381,
+     "1": -0.027619,
+     "2": -0.024444
+    },
+    "strong_logistic": {
+     "123": -0.046667,
+     "456": -0.038095,
+     "789": -0.053016
+    }
+   }
+  }
+ },
+ "summary": {
+  "official|weak_centroid|cv0": {
+   "deltas": [
+    -0.011746,
+    -0.011429,
+    -0.013333
+   ],
+   "all_negative": true,
+   "mean": -0.012169,
+   "min": -0.013333,
+   "max": -0.011429
+  },
+  "official|weak_centroid|cv1": {
+   "deltas": [
+    -0.008889,
+    -0.008571,
+    -0.010159
+   ],
+   "all_negative": true,
+   "mean": -0.009206,
+   "min": -0.010159,
+   "max": -0.008571
+  },
+  "official|weak_centroid|cv2": {
+   "deltas": [
+    -0.009524,
+    -0.007937,
+    -0.010159
+   ],
+   "all_negative": true,
+   "mean": -0.009207,
+   "min": -0.010159,
+   "max": -0.007937
+  },
+  "official|strong_logistic|cv123": {
+   "deltas": [
+    -0.032698,
+    -0.029841,
+    -0.028254
+   ],
+   "all_negative": true,
+   "mean": -0.030264,
+   "min": -0.032698,
+   "max": -0.028254
+  },
+  "official|strong_logistic|cv456": {
+   "deltas": [
+    -0.029206,
+    -0.03746,
+    -0.029206
+   ],
+   "all_negative": true,
+   "mean": -0.031957,
+   "min": -0.03746,
+   "max": -0.029206
+  },
+  "official|strong_logistic|cv789": {
+   "deltas": [
+    -0.030159,
+    -0.039683,
+    -0.030159
+   ],
+   "all_negative": true,
+   "mean": -0.033334,
+   "min": -0.039683,
+   "max": -0.030159
+  },
+  "finallayer|weak_centroid|cv0": {
+   "deltas": [
+    -0.021905,
+    -0.022222,
+    -0.02381
+   ],
+   "all_negative": true,
+   "mean": -0.022646,
+   "min": -0.02381,
+   "max": -0.021905
+  },
+  "finallayer|weak_centroid|cv1": {
+   "deltas": [
+    -0.024127,
+    -0.023175,
+    -0.027619
+   ],
+   "all_negative": true,
+   "mean": -0.024974,
+   "min": -0.027619,
+   "max": -0.023175
+  },
+  "finallayer|weak_centroid|cv2": {
+   "deltas": [
+    -0.027937,
+    -0.021905,
+    -0.024444
+   ],
+   "all_negative": true,
+   "mean": -0.024762,
+   "min": -0.027937,
+   "max": -0.021905
+  },
+  "finallayer|strong_logistic|cv123": {
+   "deltas": [
+    -0.050159,
+    -0.053333,
+    -0.046667
+   ],
+   "all_negative": true,
+   "mean": -0.050053,
+   "min": -0.053333,
+   "max": -0.046667
+  },
+  "finallayer|strong_logistic|cv456": {
+   "deltas": [
+    -0.044127,
+    -0.045397,
+    -0.038095
+   ],
+   "all_negative": true,
+   "mean": -0.04254,
+   "min": -0.045397,
+   "max": -0.038095
+  },
+  "finallayer|strong_logistic|cv789": {
+   "deltas": [
+    -0.050794,
+    -0.059365,
+    -0.053016
+   ],
+   "all_negative": true,
+   "mean": -0.054392,
+   "min": -0.059365,
+   "max": -0.050794
+  }
+ },
+ "verdict": {
+  "n_combos": 12,
+  "n_all_negative": 12,
+  "sign_consistency": true,
+  "continuity_seed123_official_weak_cv0": -0.011746,
+  "note": "delta = ablated - base within same layer and cv seed; base finallayer from fresh e2 embed (prevrun continuity checked in sanity)"
+ },
+ "provenance": {
+  "script": "e2_seedrobust.py",
+  "env": "venv py3.12 torch 2.6.0+cu124",
+  "input_npy": [
+   "up5_official_base_reordered.npy",
+   "up5_official_rand_head_90.npy",
+   "up5_official_rand_head_90_finallayer.npy"
+  ],
+  "new_npy": [
+   "e2_official_base_finallayer.npy",
+   "e2_rh90_s456_official.npy",
+   "e2_rh90_s456_finallayer.npy",
+   "e2_rh90_s789_official.npy",
+   "e2_rh90_s789_finallayer.npy"
+  ],
+  "anchor_source": "BioRSC/gates/up5_c4_official_anchor.json + up5_official_eval3.json"
+ }
+}
